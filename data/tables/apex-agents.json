@@ -16,9 +16,9 @@
   "https://www.mercor.com/apex/apex-agents-leaderboard/",
   "https://www.mercor.com/blog/introducing-apex-agents-1-1"
  ],
- "retrieved": "2026-11-11",
- "newest_row_date": "2026-11-09",
- "snapshot": "sources/apex-agents/leaderboard_data_2026-11-11.json",
+ "retrieved": "2026-12-02",
+ "newest_row_date": "2026-11-15",
+ "snapshot": "sources/apex-agents/leaderboard_data_2026-12-02.json",
  "paper": "https://arxiv.org/abs/2601.14242",
  "repo": "https://github.com/Mercor-Intelligence/apex_loop_truncated_tools_agent",
  "notes_ja": "ボードの FAQ は Mean Score(ルーブリック基準の平均達成率)を順位付けの主指標としているので score はそれにし、Mean Score 降順で rank を振った。ページの切替の初期表示は Pass@1(全基準達成率)で、score_extra に入れた。date はデータ上のモデルのリリース日で評価日ではない。system はボード表示名(Opus 5 など、ベンダー名を省いた表記)。",
@@ -49,6 +49,54 @@
   },
   {
    "rank": 2,
+   "system": "Gemini 4 Neon",
+   "agent": "Loop",
+   "model_raw": [
+    "Gemini 4 Neon"
+   ],
+   "model_ids": [
+    "gemini-4-neon"
+   ],
+   "model_config": "effort: xhigh; model_id: gemini-4-neon",
+   "score": 88.9,
+   "score_extra": {
+    "pass_at_1": 82.9,
+    "mean_score_error": 3.6,
+    "pass_at_1_error": 4.6,
+    "n_samples": 960
+   },
+   "date": null,
+   "verified": null,
+   "open_source": null,
+   "org": "Google",
+   "row_url": null
+  },
+  {
+   "rank": 3,
+   "system": "Gemini 4 Neon",
+   "agent": "Loop",
+   "model_raw": [
+    "Gemini 4 Neon"
+   ],
+   "model_ids": [
+    "gemini-4-neon"
+   ],
+   "model_config": "effort: high; model_id: gemini-4-neon-high",
+   "score": 88.8,
+   "score_extra": {
+    "pass_at_1": 82.7,
+    "mean_score_error": 3.6,
+    "pass_at_1_error": 4.6,
+    "n_samples": 960
+   },
+   "date": null,
+   "verified": null,
+   "open_source": null,
+   "org": "Google",
+   "row_url": null
+  },
+  {
+   "rank": 4,
    "system": "Fable 5.2",
    "agent": "Loop",
    "model_raw": [
@@ -72,7 +120,7 @@
    "row_url": null
   },
   {
-   "rank": 3,
+   "rank": 5,
    "system": "Gemini 4 Argon",
    "agent": "Loop",
    "model_raw": [
@@ -96,7 +144,7 @@
    "row_url": null
   },
   {
-   "rank": 4,
+   "rank": 6,
    "system": "Hy4",
    "agent": "Loop",
    "model_raw": [
@@ -120,7 +168,55 @@
    "row_url": null
   },
   {
-   "rank": 5,
+   "rank": 7,
+   "system": "Gemini 4 Hydrogen",
+   "agent": "Loop",
+   "model_raw": [
+    "Gemini 4 Hydrogen"
+   ],
+   "model_ids": [
+    "gemini-4-hydrogen"
+   ],
+   "model_config": "effort: xhigh; model_id: gemini/gemini-4-hydrogen-eap",
+   "score": 84,
+   "score_extra": {
+    "pass_at_1": 78,
+    "mean_score_error": 4,
+    "pass_at_1_error": 4.8,
+    "n_samples": 960
+   },
+   "date": null,
+   "verified": null,
+   "open_source": null,
+   "org": "Google",
+   "row_url": null
+  },
+  {
+   "rank": 8,
+   "system": "GPT-6.2 Astra",
+   "agent": "Loop",
+   "model_raw": [
+    "GPT-6.2 Astra"
+   ],
+   "model_ids": [
+    "gpt-6.2-astra"
+   ],
+   "model_config": "effort: max; model_id: responses/aurora-alpha",
+   "score": 83.9,
+   "score_extra": {
+    "pass_at_1": 72.2,
+    "mean_score_error": 3.6,
+    "pass_at_1_error": 5.2,
+    "n_samples": 960
+   },
+   "date": null,
+   "verified": null,
+   "open_source": null,
+   "org": "OpenAI",
+   "row_url": null
+  },
+  {
+   "rank": 9,
    "system": "Sonnet 5.5",
    "agent": "Loop",
    "model_raw": [
@@ -144,7 +240,7 @@
    "row_url": null
   },
   {
-   "rank": 6,
+   "rank": 10,
    "system": "Opus 5.5",
    "agent": "Loop",
    "model_raw": [
@@ -168,7 +264,31 @@
    "row_url": null
   },
   {
-   "rank": 7,
+   "rank": 11,
+   "system": "Grok 4.7",
+   "agent": "Loop",
+   "model_raw": [
+    "Grok 4.7"
+   ],
+   "model_ids": [
+    "grok-4.7"
+   ],
+   "model_config": "effort: xhigh; model_id: grok-4.7",
+   "score": 80.4,
+   "score_extra": {
+    "pass_at_1": 70,
+    "mean_score_error": 4,
+    "pass_at_1_error": 5.1,
+    "n_samples": 960
+   },
+   "date": "2026-09-21",
+   "verified": null,
+   "open_source": null,
+   "org": "xAI",
+   "row_url": null
+  },
+  {
+   "rank": 12,
    "system": "Gemini 3.7 Flash",
    "agent": "Loop",
    "model_raw": [
@@ -192,7 +312,7 @@
    "row_url": null
   },
   {
-   "rank": 8,
+   "rank": 13,
    "system": "DeepSeek-V4.1-Flash-1017",
    "agent": "Loop",
    "model_raw": [
@@ -216,7 +336,7 @@
    "row_url": null
   },
   {
-   "rank": 9,
+   "rank": 14,
    "system": "GPT-6.1 Terra",
    "agent": "Loop",
    "model_raw": [
@@ -240,7 +360,55 @@
    "row_url": null
   },
   {
-   "rank": 10,
+   "rank": 15,
+   "system": "GPT-6.2 Sol",
+   "agent": "Loop",
+   "model_raw": [
+    "GPT-6.2 Sol"
+   ],
+   "model_ids": [
+    "gpt-6.2-sol"
+   ],
+   "model_config": "effort: max; model_id: responses/halo-alpha",
+   "score": 78.1,
+   "score_extra": {
+    "pass_at_1": 66.6,
+    "mean_score_error": 4.2,
+    "pass_at_1_error": 5.3,
+    "n_samples": 960
+   },
+   "date": null,
+   "verified": null,
+   "open_source": null,
+   "org": "OpenAI",
+   "row_url": null
+  },
+  {
+   "rank": 16,
+   "system": "Qwen4-Max",
+   "agent": "Loop",
+   "model_raw": [
+    "Qwen4-Max"
+   ],
+   "model_ids": [
+    "qwen4-max"
+   ],
+   "model_config": "effort: xhigh; model_id: qwen4-max",
+   "score": 77.6,
+   "score_extra": {
+    "pass_at_1": 67.4,
+    "mean_score_error": 3.8,
+    "pass_at_1_error": 4.7,
+    "n_samples": 960
+   },
+   "date": "2026-11-15",
+   "verified": null,
+   "open_source": null,
+   "org": "Alibaba",
+   "row_url": null
+  },
+  {
+   "rank": 17,
    "system": "Grok 4.6",
    "agent": "Loop",
    "model_raw": [
@@ -264,7 +432,7 @@
    "row_url": null
   },
   {
-   "rank": 11,
+   "rank": 18,
    "system": "Fable 5.1",
    "agent": "Loop",
    "model_raw": [
@@ -288,7 +456,7 @@
    "row_url": null
   },
   {
-   "rank": 12,
+   "rank": 19,
    "system": "Opus 5",
    "agent": "Loop",
    "model_raw": [
@@ -312,7 +480,7 @@
    "row_url": null
   },
   {
-   "rank": 13,
+   "rank": 20,
    "system": "Muse Wonder 1.0",
    "agent": "Loop",
    "model_raw": [
@@ -336,7 +504,7 @@
    "row_url": null
   },
   {
-   "rank": 14,
+   "rank": 21,
    "system": "Kimi K3.1 Pro",
    "agent": "Loop",
    "model_raw": [
@@ -360,7 +528,7 @@
    "row_url": null
   },
   {
-   "rank": 15,
+   "rank": 22,
    "system": "Muse Ember",
    "agent": "Loop",
    "model_raw": [
@@ -384,7 +552,7 @@
    "row_url": null
   },
   {
-   "rank": 16,
+   "rank": 23,
    "system": "GPT-6 Astra",
    "agent": "Loop",
    "model_raw": [
@@ -408,7 +576,31 @@
    "row_url": null
   },
   {
-   "rank": 17,
+   "rank": 24,
+   "system": "Hy4 Flash",
+   "agent": "Loop",
+   "model_raw": [
+    "Hy4 Flash"
+   ],
+   "model_ids": [
+    "hy4-flash"
+   ],
+   "model_config": "effort: high; model_id: tencent/hy4-flash",
+   "score": 74.8,
+   "score_extra": {
+    "pass_at_1": 62.4,
+    "mean_score_error": 3.9,
+    "pass_at_1_error": 5,
+    "n_samples": 960
+   },
+   "date": null,
+   "verified": null,
+   "open_source": null,
+   "org": "Tencent",
+   "row_url": null
+  },
+  {
+   "rank": 25,
    "system": "Fable 5",
    "agent": "Loop",
    "model_raw": [
@@ -432,7 +624,7 @@
    "row_url": null
   },
   {
-   "rank": 18,
+   "rank": 26,
    "system": "Qwen3.8-Max",
    "agent": "Loop",
    "model_raw": [
@@ -456,7 +648,7 @@
    "row_url": null
   },
   {
-   "rank": 19,
+   "rank": 27,
    "system": "GPT-6.1 Sol",
    "agent": "Loop",
    "model_raw": [
@@ -480,7 +672,7 @@
    "row_url": null
   },
   {
-   "rank": 20,
+   "rank": 28,
    "system": "Gemini 3.8 Flash",
    "agent": "Loop",
    "model_raw": [
@@ -504,7 +696,7 @@
    "row_url": null
   },
   {
-   "rank": 21,
+   "rank": 29,
    "system": "GPT-5.6 Terra",
    "agent": "Loop",
    "model_raw": [
@@ -528,7 +720,7 @@
    "row_url": null
   },
   {
-   "rank": 22,
+   "rank": 30,
    "system": "Fable 5.1",
    "agent": "Loop",
    "model_raw": [
@@ -552,7 +744,7 @@
    "row_url": null
   },
   {
-   "rank": 23,
+   "rank": 31,
    "system": "Grok 4.5",
    "agent": "Loop",
    "model_raw": [
@@ -576,7 +768,7 @@
    "row_url": null
   },
   {
-   "rank": 24,
+   "rank": 32,
    "system": "Muse Spark 1.3",
    "agent": "Loop",
    "model_raw": [
@@ -600,7 +792,7 @@
    "row_url": null
   },
   {
-   "rank": 25,
+   "rank": 33,
    "system": "MiMo V2.6 Flash RL",
    "agent": "Loop",
    "model_raw": [
@@ -624,7 +816,7 @@
    "row_url": null
   },
   {
-   "rank": 26,
+   "rank": 34,
    "system": "GPT-5.5",
    "agent": "Loop",
    "model_raw": [
@@ -648,31 +840,7 @@
    "row_url": null
   },
   {
-   "rank": 27,
-   "system": "Grok 4.7",
-   "agent": "Loop",
-   "model_raw": [
-    "Grok 4.7"
-   ],
-   "model_ids": [
-    "grok-4.7"
-   ],
-   "model_config": "effort: xhigh; model_id: grok-4.7",
-   "score": 68.7,
-   "score_extra": {
-    "pass_at_1": 54.6,
-    "mean_score_error": 4.2,
-    "pass_at_1_error": 5.1,
-    "n_samples": 960
-   },
-   "date": "2026-09-21",
-   "verified": null,
-   "open_source": null,
-   "org": "xAI",
-   "row_url": null
-  },
-  {
-   "rank": 28,
+   "rank": 35,
    "system": "GPT-6 Sol",
    "agent": "Loop",
    "model_raw": [
@@ -696,7 +864,7 @@
    "row_url": null
   },
   {
-   "rank": 29,
+   "rank": 36,
    "system": "Haiku 5.5",
    "agent": "Loop",
    "model_raw": [
@@ -720,7 +888,7 @@
    "row_url": null
   },
   {
-   "rank": 30,
+   "rank": 37,
    "system": "GPT-5.4",
    "agent": "Loop",
    "model_raw": [
@@ -744,7 +912,7 @@
    "row_url": null
   },
   {
-   "rank": 31,
+   "rank": 38,
    "system": "MiniMax-M3.1-Flash",
    "agent": "Loop",
    "model_raw": [
@@ -768,7 +936,7 @@
    "row_url": null
   },
   {
-   "rank": 32,
+   "rank": 39,
    "system": "DeepSeek-V4-Flash",
    "agent": "Loop",
    "model_raw": [
@@ -792,7 +960,7 @@
    "row_url": null
   },
   {
-   "rank": 33,
+   "rank": 40,
    "system": "Sonnet 5",
    "agent": "Loop",
    "model_raw": [
@@ -816,7 +984,7 @@
    "row_url": null
   },
   {
-   "rank": 34,
+   "rank": 41,
    "system": "GLM-5.3-Flash",
    "agent": "Loop",
    "model_raw": [
@@ -840,7 +1008,7 @@
    "row_url": null
   },
   {
-   "rank": 35,
+   "rank": 42,
    "system": "GLM-5.3",
    "agent": "Loop",
    "model_raw": [
@@ -864,7 +1032,7 @@
    "row_url": null
   },
   {
-   "rank": 36,
+   "rank": 43,
    "system": "Opus 5.5",
    "agent": "Loop",
    "model_raw": [
@@ -888,7 +1056,7 @@
    "row_url": null
   },
   {
-   "rank": 37,
+   "rank": 44,
    "system": "MiMo V2.6 Pro",
    "agent": "Loop",
    "model_raw": [
@@ -912,7 +1080,7 @@
    "row_url": null
   },
   {
-   "rank": 38,
+   "rank": 45,
    "system": "GPT-5.6 Sol",
    "agent": "Loop",
    "model_raw": [
@@ -936,7 +1104,7 @@
    "row_url": null
   },
   {
-   "rank": 39,
+   "rank": 46,
    "system": "Opus 4.8",
    "agent": "Loop",
    "model_raw": [
@@ -960,7 +1128,7 @@
    "row_url": null
   },
   {
-   "rank": 40,
+   "rank": 47,
    "system": "Mistral Large 4",
    "agent": "Loop",
    "model_raw": [
@@ -984,7 +1152,31 @@
    "row_url": null
   },
   {
-   "rank": 41,
+   "rank": 48,
+   "system": "Inkling 2 Mini",
+   "agent": "Loop",
+   "model_raw": [
+    "Inkling 2 Mini"
+   ],
+   "model_ids": [
+    "inkling-2-mini"
+   ],
+   "model_config": "effort: max; model_id: thinkingmachines/inkling-2-mini",
+   "score": 63.5,
+   "score_extra": {
+    "pass_at_1": 50.9,
+    "mean_score_error": 4.5,
+    "pass_at_1_error": 5.1,
+    "n_samples": 960
+   },
+   "date": null,
+   "verified": null,
+   "open_source": null,
+   "org": "Thinking Machines",
+   "row_url": null
+  },
+  {
+   "rank": 49,
    "system": "Gemini 3.6 Flash",
    "agent": "Loop",
    "model_raw": [
@@ -1008,7 +1200,7 @@
    "row_url": null
   },
   {
-   "rank": 42,
+   "rank": 50,
    "system": "Opus 4.7",
    "agent": "Loop",
    "model_raw": [
@@ -1032,7 +1224,7 @@
    "row_url": null
   },
   {
-   "rank": 43,
+   "rank": 51,
    "system": "Mercury 3",
    "agent": "Loop",
    "model_raw": [
@@ -1056,7 +1248,7 @@
    "row_url": null
   },
   {
-   "rank": 44,
+   "rank": 52,
    "system": "Beam",
    "agent": "Loop",
    "model_raw": [
@@ -1080,7 +1272,7 @@
    "row_url": null
   },
   {
-   "rank": 45,
+   "rank": 53,
    "system": "DeepSeek-V4-Pro-0813",
    "agent": "Loop",
    "model_raw": [
@@ -1104,7 +1296,7 @@
    "row_url": null
   },
   {
-   "rank": 46,
+   "rank": 54,
    "system": "Kimi K3",
    "agent": "Loop",
    "model_raw": [
@@ -1128,7 +1320,7 @@
    "row_url": null
   },
   {
-   "rank": 47,
+   "rank": 55,
    "system": "Qwen 3.8 27B",
    "agent": "Loop",
    "model_raw": [
@@ -1152,7 +1344,7 @@
    "row_url": null
   },
   {
-   "rank": 48,
+   "rank": 56,
    "system": "Opus 4.6",
    "agent": "Loop",
    "model_raw": [
@@ -1176,7 +1368,7 @@
    "row_url": null
   },
   {
-   "rank": 49,
+   "rank": 57,
    "system": "Muse Spark 1.3",
    "agent": "Loop",
    "model_raw": [
@@ -1200,7 +1392,7 @@
    "row_url": null
   },
   {
-   "rank": 50,
+   "rank": 58,
    "system": "GLM-5.2",
    "agent": "Loop",
    "model_raw": [
@@ -1224,7 +1416,7 @@
    "row_url": null
   },
   {
-   "rank": 51,
+   "rank": 59,
    "system": "Inkling 2 Small",
    "agent": "Loop",
    "model_raw": [
@@ -1248,7 +1440,7 @@
    "row_url": null
   },
   {
-   "rank": 52,
+   "rank": 60,
    "system": "Muse Spark 1.2",
    "agent": "Loop",
    "model_raw": [
@@ -1272,7 +1464,7 @@
    "row_url": null
   },
   {
-   "rank": 53,
+   "rank": 61,
    "system": "Sonnet 5.5",
    "agent": "Loop",
    "model_raw": [
@@ -1296,7 +1488,7 @@
    "row_url": null
   },
   {
-   "rank": 54,
+   "rank": 62,
    "system": "GPT-6 Luna",
    "agent": "Loop",
    "model_raw": [
@@ -1320,7 +1512,7 @@
    "row_url": null
   },
   {
-   "rank": 55,
+   "rank": 63,
    "system": "GPT-5.6 Luna",
    "agent": "Loop",
    "model_raw": [
@@ -1344,7 +1536,7 @@
    "row_url": null
   },
   {
-   "rank": 56,
+   "rank": 64,
    "system": "Sonnet 4.6",
    "agent": "Loop",
    "model_raw": [
@@ -1368,7 +1560,7 @@
    "row_url": null
   },
   {
-   "rank": 57,
+   "rank": 65,
    "system": "GLM-5.1",
    "agent": "Loop",
    "model_raw": [
@@ -1392,7 +1584,7 @@
    "row_url": null
   },
   {
-   "rank": 58,
+   "rank": 66,
    "system": "MiniMax-M3",
    "agent": "Loop",
    "model_raw": [
@@ -1416,7 +1608,7 @@
    "row_url": null
   },
   {
-   "rank": 59,
+   "rank": 67,
    "system": "Kimi K2.7 Code",
    "agent": "Loop",
    "model_raw": [
@@ -1440,7 +1632,7 @@
    "row_url": null
   },
   {
-   "rank": 60,
+   "rank": 68,
    "system": "Gemini 3.1 Pro",
    "agent": "Loop",
    "model_raw": [
@@ -1464,7 +1656,7 @@
    "row_url": null
   },
   {
-   "rank": 61,
+   "rank": 69,
    "system": "DeepSeek-V4.1-Flash",
    "agent": "Loop",
    "model_raw": [
@@ -1488,7 +1680,7 @@
    "row_url": null
   },
   {
-   "rank": 62,
+   "rank": 70,
    "system": "Inkling",
    "agent": "Loop",
    "model_raw": [
@@ -1512,7 +1704,7 @@
    "row_url": null
   },
   {
-   "rank": 63,
+   "rank": 71,
    "system": "Muse Spark Open",
    "agent": "Loop",
    "model_raw": [
@@ -1536,7 +1728,7 @@
    "row_url": null
   },
   {
-   "rank": 64,
+   "rank": 72,
    "system": "Muse Spark 1.1",
    "agent": "Loop",
    "model_raw": [
@@ -1560,7 +1752,7 @@
    "row_url": null
   },
   {
-   "rank": 65,
+   "rank": 73,
    "system": "Gemini 3.5 Flash Lite",
    "agent": "Loop",
    "model_raw": [
@@ -1584,7 +1776,7 @@
    "row_url": null
   },
   {
-   "rank": 66,
+   "rank": 74,
    "system": "Nemotron 3.5 Super VL",
    "agent": "Loop",
    "model_raw": [
@@ -1608,7 +1800,7 @@
    "row_url": null
   },
   {
-   "rank": 67,
+   "rank": 75,
    "system": "Gemini 3.5 Flash",
    "agent": "Loop",
    "model_raw": [
@@ -1632,7 +1824,7 @@
    "row_url": null
   },
   {
-   "rank": 68,
+   "rank": 76,
    "system": "Nemotron 3.5 Bolt",
    "agent": "Loop",
    "model_raw": [
@@ -1656,7 +1848,7 @@
    "row_url": null
   },
   {
-   "rank": 69,
+   "rank": 77,
    "system": "Qwen3.5",
    "agent": "Loop",
    "model_raw": [
@@ -1680,7 +1872,7 @@
    "row_url": null
   },
   {
-   "rank": 70,
+   "rank": 78,
    "system": "Nemotron 3 Ultra",
    "agent": "Loop",
    "model_raw": [
@@ -1704,7 +1896,7 @@
    "row_url": null
   },
   {
-   "rank": 71,
+   "rank": 79,
    "system": "DeepSeek-V3.2",
    "agent": "Loop",
    "model_raw": [
@@ -1728,7 +1920,7 @@
    "row_url": null
   },
   {
-   "rank": 72,
+   "rank": 80,
    "system": "GPT-OSS-120B",
    "agent": "Loop",
    "model_raw": [

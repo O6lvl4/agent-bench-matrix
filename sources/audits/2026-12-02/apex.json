@@ -1,0 +1,87 @@
+{
+  "retrieved": "2026-12-02",
+  "updates": [
+    {
+      "table": "apex-agents-corporate-lawyer",
+      "scope": {
+        "title": "Corporate Lawyer",
+        "category": "Law",
+        "date": "Jan 2026",
+        "slug": "corporate-lawyer-agent",
+        "benchmarkDisplayName": "APEX-Agents",
+        "numTasks": 80
+      },
+      "before": 71,
+      "after": 79,
+      "raw_page_sha256": "68a90b4e3b51761f7df2e358841880ba576b252795bc261a06cc519b3b9565b7",
+      "snapshot": "sources/apex-agents-corporate-lawyer/leaderboard_data_2026-12-02.json",
+      "snapshot_sha256": "70f4fa0881924e00a0e8ac4c3cb1d71eccd8b5c89eec2887620af9f9f625d44e"
+    },
+    {
+      "table": "apex-agents-investment-banking",
+      "scope": {
+        "title": "Investment Banking Analyst",
+        "category": "Finance",
+        "date": "Jan 2026",
+        "slug": "investment-banking-analyst-agent",
+        "benchmarkDisplayName": "APEX-Agents",
+        "numTasks": 80
+      },
+      "before": 71,
+      "after": 79,
+      "raw_page_sha256": "bb6f6eae52010752eef335586d1577c2c75f36524afb7e9d14148ce50f9075fe",
+      "snapshot": "sources/apex-agents-investment-banking/leaderboard_data_2026-12-02.json",
+      "snapshot_sha256": "63b7317b8ef32421e131ed91d3fb50746b2fca48e1c08a36577b3f2d3f925643"
+    },
+    {
+      "table": "apex-agents-management-consultant",
+      "scope": {
+        "title": "Management Consultant",
+        "category": "Consulting",
+        "date": "Jan 2026",
+        "slug": "management-consultant-agent",
+        "benchmarkDisplayName": "APEX-Agents",
+        "numTasks": 80
+      },
+      "before": 71,
+      "after": 79,
+      "raw_page_sha256": "6eddb1734af84d4ef5d8cb0fcac9e85137af62effe46c685d1d6d2114bc3711d",
+      "snapshot": "sources/apex-agents-management-consultant/leaderboard_data_2026-12-02.json",
+      "snapshot_sha256": "f7466e84723dc74982e586ee891e703989f3d3d154ccde516633c3dbb178d894"
+    },
+    {
+      "table": "apex-agents",
+      "scope": {
+        "benchmarkId": "apex-agents",
+        "dataLink": "https://huggingface.co/datasets/mercor/apex-agents-v1.1",
+        "availableHarnesses": [
+          {
+            "label": "Loop",
+            "value": "loop_truncated_tools_agent"
+          }
+        ],
+        "availablePasses": [
+          {
+            "label": "Pass@1",
+            "unit": null,
+            "value": "pass-1"
+          },
+          {
+            "label": "Mean Score",
+            "unit": null,
+            "value": "mean-score"
+          }
+        ]
+      },
+      "before": 72,
+      "after": 80,
+      "raw_page_sha256": "f98f33c9d7022ab5ef9169f629106dc5a225cbd5674e1ea3fb6c7092f7caafcf",
+      "snapshot": "sources/apex-agents/leaderboard_data_2026-12-02.json",
+      "snapshot_sha256": "a19907a82e93caed5ffb5b911f010d3576a78d4b9aa2d5262d108e549afc59c6"
+    }
+  ],
+  "new_models": [
+    "inkling-2-mini"
+  ],
+  "notes": "Whitelisted leaderboard numerical and identity fields from the current first-party Next.js state; joined against the current original data, not sample-task or trajectory payloads."
+}
