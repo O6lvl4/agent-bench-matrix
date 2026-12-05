@@ -1,0 +1,87 @@
+{
+  "checked": "2026-12-05",
+  "cohort_tasks": 66,
+  "dataset_version_ids": [
+    "753d0cbf-a35c-4f27-8f78-c25a843f1c69"
+  ],
+  "source": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-1-0\"})",
+  "prior_rows": 68,
+  "new_rows": [
+    {
+      "row_id": "c2e034ec-c1c4-4914-a3dc-c3b43bb85048",
+      "row": {
+        "rank": 31,
+        "system": "Claude Code / GLM 5.4",
+        "agent": "Claude Code",
+        "model_raw": [
+          "GLM 5.4"
+        ],
+        "model_ids": [
+          "glm-5.4"
+        ],
+        "model_config": "reasoning_effort=max",
+        "score": 44.24,
+        "score_extra": {
+          "pass_at_2": 0.5394,
+          "pass_at_3": 0.5818,
+          "pass_at_4": 0.6121,
+          "pass_at_5": 0.6364,
+          "successes": 146,
+          "total_tokens": 3954053170,
+          "output_tokens": 78443572,
+          "cached_input_tokens": 3730867776,
+          "uncached_input_tokens": 3875609598,
+          "avg_trial_duration_sec": 4872.1,
+          "trials": 330,
+          "cost_usd": 1517.82,
+          "ci95_half_width": 3.36
+        },
+        "date": "2026-12-02",
+        "verified": null,
+        "open_source": null,
+        "org": "Anthropic",
+        "row_url": "https://www.tbench.ai/?efforts=all&version=4.1"
+      },
+      "model_source": "https://z.ai/blog/glm-5.4?lang=en",
+      "weights_source": null
+    },
+    {
+      "row_id": "bed2be4d-1ba5-4490-bf2d-a94d0ae6dbad",
+      "row": {
+        "rank": 42,
+        "system": "mini-swe-agent / Amazon Ergo 1.0",
+        "agent": "mini-swe-agent",
+        "model_raw": [
+          "Amazon Ergo 1.0"
+        ],
+        "model_ids": [
+          "amazon-ergo-1.0"
+        ],
+        "model_config": "reasoning_effort=max",
+        "score": 33.94,
+        "score_extra": {
+          "pass_at_2": 0.4636,
+          "pass_at_3": 0.5333,
+          "pass_at_4": 0.5727,
+          "pass_at_5": 0.5909,
+          "successes": 112,
+          "total_tokens": 25091995650,
+          "output_tokens": 233330757,
+          "cached_input_tokens": 24709081129,
+          "uncached_input_tokens": 24858664893,
+          "avg_trial_duration_sec": 5525.1,
+          "trials": 330,
+          "cost_usd": 1708.88,
+          "ci95_half_width": 3.8
+        },
+        "date": "2026-12-01",
+        "verified": null,
+        "open_source": null,
+        "org": "SWE-agent",
+        "row_url": "https://www.tbench.ai/?efforts=all&version=4.1"
+      },
+      "model_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "weights_source": "https://huggingface.co/Amazon-FMR/Ergo-bf16"
+    }
+  ]
+}

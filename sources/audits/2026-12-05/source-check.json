@@ -1,0 +1,289 @@
+{
+  "checked": "2026-12-05",
+  "base": "117a53b97784a03be5044b20c7ff069367ce91b0",
+  "categories": {
+    "coding": {
+      "exact": 9,
+      "projection-needed": 39,
+      "unavailable": 2
+    },
+    "computer-use": {
+      "exact": 3,
+      "projection-needed": 19
+    },
+    "tool-use": {
+      "unavailable": 4,
+      "exact": 3,
+      "projection-needed": 25
+    },
+    "web": {
+      "projection-needed": 22,
+      "exact": 1
+    },
+    "research": {
+      "exact": 6,
+      "projection-needed": 3
+    },
+    "security": {
+      "projection-needed": 11,
+      "exact": 2
+    },
+    "long-horizon": {
+      "projection-needed": 5,
+      "exact": 2
+    },
+    "general": {
+      "projection-needed": 5
+    },
+    "terminal": {
+      "exact": 4,
+      "projection-needed": 2
+    }
+  },
+  "endpoint_counts": {
+    "projection-needed": 297,
+    "match": 26,
+    "unavailable": 22,
+    "upstream-unavailable": 1,
+    "requires-reviewed-projection": 3
+  },
+  "groups": 349,
+  "updated_boards": [
+    "terminal-bench-4-1",
+    "gaia"
+  ],
+  "notes_ja": "同一URL・同一公開参照リクエストをまとめて確認。exactは既存snapshotとのバイト又はJSON一致のみ。projection-neededは公開応答を取得したが、対象行の再抽出・同条件確認が終わっていない。取得失敗・比較条件未確認の表は保存値を保持。AssistantBench公式テスト表は別途専用監査。",
+  "failures": [
+    {
+      "tables": [
+        "apex-agents-corporate-lawyer"
+      ],
+      "url": "https://www.mercor.com/apex/apex-agents-leaderboard/corporate-lawyer-agent/",
+      "status": "unavailable",
+      "http": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "tables": [
+        "apex-agents-corporate-lawyer",
+        "apex-agents-investment-banking",
+        "apex-agents-management-consultant",
+        "apex-agents"
+      ],
+      "url": "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+      "status": "unavailable",
+      "http": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "tables": [
+        "apex-agents-investment-banking"
+      ],
+      "url": "https://www.mercor.com/apex/apex-agents-leaderboard/investment-banking-analyst-agent/",
+      "status": "unavailable",
+      "http": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "tables": [
+        "apex-agents-management-consultant"
+      ],
+      "url": "https://www.mercor.com/apex/apex-agents-leaderboard/management-consultant-agent/",
+      "status": "unavailable",
+      "http": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "tables": [
+        "apex-agents"
+      ],
+      "url": "https://www.mercor.com/apex/apex-agents-leaderboard/",
+      "status": "unavailable",
+      "http": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "tables": [
+        "browsecomp-kaggle"
+      ],
+      "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmarkLeaderboard",
+      "status": "unavailable",
+      "http": 400,
+      "reason": "HTTP 400"
+    },
+    {
+      "tables": [
+        "deepswe-v1-1",
+        "deepswe-v1"
+      ],
+      "url": "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+      "status": "unavailable",
+      "http": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "tables": [
+        "hal-swe-bench-verified-mini"
+      ],
+      "url": "https://hal.cs.princeton.edu/swebench_verified_mini",
+      "status": "unavailable",
+      "http": 0,
+      "reason": "curl 28"
+    },
+    {
+      "tables": [
+        "hal-usaco"
+      ],
+      "url": "https://hal.cs.princeton.edu/usaco",
+      "status": "unavailable",
+      "http": 0,
+      "reason": "curl 28"
+    },
+    {
+      "tables": [
+        "osworld-self-reported-a11y-tree",
+        "osworld-self-reported-screenshot-a11y-tree",
+        "osworld-self-reported-screenshot",
+        "osworld-self-reported-set-of-mark",
+        "osworld-verified"
+      ],
+      "url": "https://os-world.github.io/",
+      "status": "unavailable",
+      "http": 301,
+      "reason": "curl 1"
+    },
+    {
+      "tables": [
+        "skillsbench"
+      ],
+      "url": "https://www.skillsbench.ai/_next/static/chunks/8e836c7a01322d0f.js",
+      "status": "unavailable",
+      "http": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "tables": [
+        "swe-marathon-v1-0"
+      ],
+      "url": "https://www.swe-marathon.org/assets/index-BqKcRchL.js",
+      "status": "unavailable",
+      "http": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "tables": [
+        "swe-marathon-v1-1"
+      ],
+      "url": "https://www.swe-marathon.org/assets/index-DKfRJv_D.js",
+      "status": "unavailable",
+      "http": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "tables": [
+        "tau2-bench-airline",
+        "tau2-bench-legacy-airline",
+        "tau2-bench-legacy-retail",
+        "tau2-bench-legacy-telecom",
+        "tau2-bench-legacy",
+        "tau2-bench-retail",
+        "tau2-bench-telecom",
+        "tau2-bench"
+      ],
+      "url": "https://taubench.com/leaderboard?benchmark=core",
+      "status": "unavailable",
+      "http": 301,
+      "reason": "curl 1"
+    },
+    {
+      "tables": [
+        "tau2-bench-airline",
+        "tau2-bench-legacy-airline",
+        "tau2-bench-legacy-retail",
+        "tau2-bench-legacy-telecom",
+        "tau2-bench-legacy",
+        "tau2-bench-retail",
+        "tau2-bench-telecom",
+        "tau2-bench",
+        "tau3-banking",
+        "tau3-voice-banking"
+      ],
+      "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+      "status": "unavailable",
+      "http": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "tables": [
+        "tau3-banking"
+      ],
+      "url": "https://taubench.com/leaderboard?benchmark=knowledge",
+      "status": "unavailable",
+      "http": 301,
+      "reason": "curl 1"
+    },
+    {
+      "tables": [
+        "tau3-voice-airline",
+        "tau3-voice-banking",
+        "tau3-voice-retail",
+        "tau3-voice-telecom",
+        "tau3-voice"
+      ],
+      "url": "https://taubench.com/leaderboard?benchmark=voice",
+      "status": "unavailable",
+      "http": 301,
+      "reason": "curl 1"
+    },
+    {
+      "tables": [
+        "theagentcompany"
+      ],
+      "url": "https://the-agent-company.com/leaderboard",
+      "status": "unavailable",
+      "http": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "tables": [
+        "vending-bench-2"
+      ],
+      "url": "https://andonlabs.com/_app/immutable/nodes/26.BWa4wRWF.js",
+      "status": "unavailable",
+      "http": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "tables": [
+        "vending-bench-2"
+      ],
+      "url": "https://andonlabs.com/_app/immutable/chunks/J0g4tm6a.js",
+      "status": "unavailable",
+      "http": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "tables": [
+        "vending-bench-2"
+      ],
+      "url": "https://andonlabs.com/_app/immutable/chunks/DDnAXsKv.js",
+      "status": "unavailable",
+      "http": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "tables": [
+        "vending-bench"
+      ],
+      "url": "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js",
+      "status": "unavailable",
+      "http": 404,
+      "reason": "HTTP 404"
+    }
+  ],
+  "projection_required": [
+    "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh",
+    "https://huggingface.co/datasets/gaia-benchmark/results_public/resolve/main/2023/test-00000-of-00001.parquet",
+    "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy"
+  ]
+}
