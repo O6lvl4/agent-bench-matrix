@@ -1,0 +1,32 @@
+{
+  "id": "source-recheck-2026-12-06",
+  "name": "公開ソース再確認（2026-12-06）",
+  "tried": [
+    "https://amazon-science.github.io/SWE-PolyBench/",
+    "https://andonlabs.com/_app/immutable/chunks/DDnAXsKv.js",
+    "https://andonlabs.com/_app/immutable/chunks/J0g4tm6a.js",
+    "https://andonlabs.com/_app/immutable/nodes/26.BWa4wRWF.js",
+    "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js",
+    "https://deepswe.datacurve.ai/",
+    "https://deepswe.datacurve.ai/artifacts/v1/leaderboard-live.json",
+    "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+    "https://hal.cs.princeton.edu/assistantbench",
+    "https://hal.cs.princeton.edu/online_mind2web",
+    "https://hub.harborframework.com/datasets/gnucleus-ai/cad-bench/latest?tab=leaderboard",
+    "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read",
+    "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json",
+    "https://swe-bench-live.github.io/",
+    "https://swe-bench-live.github.io/leaderboard.js",
+    "https://swe-bench-live.github.io/reports-0605.jsonl",
+    "https://taubench.com/assets/index-QtX8yEBE.js",
+    "https://the-agent-company.com/leaderboard",
+    "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmarkLeaderboard",
+    "https://www.scbench.ai/leaderboard",
+    "https://www.skillsbench.ai/_next/static/chunks/8e836c7a01322d0f.js",
+    "https://www.swe-marathon.org/assets/index-BqKcRchL.js",
+    "https://www.swe-marathon.org/assets/index-DKfRJv_D.js"
+  ],
+  "reason_ja": "最新の公開応答と保存値を照合。取得できなかったソースと、応答はあったが行・比較条件を確認し切れない表は監査記録で区別し、保存値と取得日を維持。前回403だったAPEX-Agents 4表は復旧し、同条件で更新済み。SWE-bench-Live Liteの新規行は267件で、保存済み300件と分母が異なり、一部既存行の検証タグも要確認のため見送り。AssistantBench公式testは別途取得状態を記録。",
+  "retrieved": "2026-12-06",
+  "audit": "sources/audits/2026-12-06/source-check.json"
+}
