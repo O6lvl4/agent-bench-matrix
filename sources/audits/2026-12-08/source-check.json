@@ -1,0 +1,1461 @@
+{
+  "checked": "2026-12-08",
+  "checked_utc": "2026-12-08T00:57:02.966933+00:00",
+  "base": "30c9869a760714a8e275e97ce2577054fef2024c",
+  "groups": 347,
+  "http_200": 320,
+  "categories": {
+    "coding": {
+      "snapshot_exact": 8,
+      "same_complete_projection": 37,
+      "projection_needed": 4,
+      "changed": 1
+    },
+    "computer-use": {
+      "snapshot_exact": 3,
+      "projection_needed": 19
+    },
+    "tool-use": {
+      "same_complete_projection": 4,
+      "snapshot_exact": 3,
+      "projection_needed": 25
+    },
+    "web": {
+      "upstream_unavailable": 1,
+      "projection_needed": 21,
+      "snapshot_exact": 1
+    },
+    "research": {
+      "snapshot_exact": 6,
+      "projection_needed": 2,
+      "unavailable": 1
+    },
+    "security": {
+      "projection_needed": 11,
+      "snapshot_exact": 2
+    },
+    "long-horizon": {
+      "projection_needed": 5,
+      "snapshot_exact": 2
+    },
+    "general": {
+      "scope_review": 1,
+      "projection_needed": 4
+    },
+    "terminal": {
+      "same_complete_projection": 5,
+      "changed": 1
+    }
+  },
+  "tables": {
+    "aider-code-editing": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/aider-code-editing/edit_leaderboard.yml",
+      "retrieved": "2026-10-05"
+    },
+    "aider-polyglot": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/aider-polyglot/polyglot_leaderboard.yml",
+      "retrieved": "2026-10-05"
+    },
+    "aider-refactoring": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/aider-refactoring/refactor_leaderboard.yml",
+      "retrieved": "2026-10-05"
+    },
+    "algotune": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/algotune/leaderboard_table.html",
+      "retrieved": "2026-10-05"
+    },
+    "androidworld-mobileminiwob": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/androidworld-mobileminiwob/androidworld_gid1078963525.csv",
+      "retrieved": "2026-10-05"
+    },
+    "androidworld": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/androidworld/androidworld_gid0.csv",
+      "retrieved": "2026-11-12"
+    },
+    "apex-agents-corporate-lawyer": {
+      "category": "tool-use",
+      "state": "same_complete_projection",
+      "reason": "公式の比較条件・保存済み全行のフィールドを照合して一致。",
+      "snapshot": "sources/apex-agents-corporate-lawyer/leaderboard_data_2026-12-06.json",
+      "retrieved": "2026-12-06"
+    },
+    "apex-agents-investment-banking": {
+      "category": "tool-use",
+      "state": "same_complete_projection",
+      "reason": "公式の比較条件・保存済み全行のフィールドを照合して一致。",
+      "snapshot": "sources/apex-agents-investment-banking/leaderboard_data_2026-12-06.json",
+      "retrieved": "2026-12-06"
+    },
+    "apex-agents-management-consultant": {
+      "category": "tool-use",
+      "state": "same_complete_projection",
+      "reason": "公式の比較条件・保存済み全行のフィールドを照合して一致。",
+      "snapshot": "sources/apex-agents-management-consultant/leaderboard_data_2026-12-06.json",
+      "retrieved": "2026-12-06"
+    },
+    "apex-agents": {
+      "category": "tool-use",
+      "state": "same_complete_projection",
+      "reason": "公式の比較条件・保存済み全行のフィールドを照合して一致。",
+      "snapshot": "sources/apex-agents/leaderboard_data_2026-12-06.json",
+      "retrieved": "2026-12-06"
+    },
+    "appworld-test-challenge": {
+      "category": "tool-use",
+      "state": "snapshot_exact",
+      "reason": "保存済みJSONの構造と全フィールドが一致。",
+      "snapshot": "sources/appworld-test-challenge/leaderboard.json",
+      "retrieved": "2026-11-05"
+    },
+    "appworld-test-normal": {
+      "category": "tool-use",
+      "state": "snapshot_exact",
+      "reason": "保存済みJSONの構造と全フィールドが一致。",
+      "snapshot": "sources/appworld-test-normal/leaderboard.json",
+      "retrieved": "2026-11-05"
+    },
+    "assistantbench": {
+      "category": "web",
+      "state": "upstream_unavailable",
+      "reason": "公式Spaceの稼働APIはRUNTIME_ERROR。最終成功日・保存行を保持。",
+      "snapshot": "sources/assistantbench/board_test.json",
+      "retrieved": "2026-10-05"
+    },
+    "bearcubs": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/bearcubs/bear_cubs_leaderboard.json",
+      "retrieved": "2026-10-05"
+    },
+    "bfcl-v4": {
+      "category": "tool-use",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/bfcl-v4/data_overall.csv",
+      "retrieved": "2026-10-05"
+    },
+    "browsecomp-kaggle": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/browsecomp-kaggle/GetBenchmarkLeaderboard.json",
+      "retrieved": "2026-10-05"
+    },
+    "browsecomp-plus": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "reason": "保存済みJSONの構造と全フィールドが一致。",
+      "snapshot": "sources/browsecomp-plus/leaderboard.json",
+      "retrieved": "2026-10-31"
+    },
+    "browsergym-assistantbench": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/browsergym-assistantbench/results_assistantbench.json",
+      "retrieved": "2026-10-05"
+    },
+    "browsergym-miniwob": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/browsergym-miniwob/results_miniwob.json",
+      "retrieved": "2026-10-05"
+    },
+    "browsergym-visualwebarena": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/browsergym-visualwebarena/results_visualwebarena.json",
+      "retrieved": "2026-10-05"
+    },
+    "browsergym-webarena": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/browsergym-webarena/results_webarena.json",
+      "retrieved": "2026-10-05"
+    },
+    "browsergym-weblinx": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/browsergym-weblinx/results_weblinx.json",
+      "retrieved": "2026-10-05"
+    },
+    "browsergym-workarena-l1": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/browsergym-workarena-l1/results_workarena-l1.json",
+      "retrieved": "2026-10-05"
+    },
+    "browsergym-workarena-l2": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/browsergym-workarena-l2/results_workarena-l2.json",
+      "retrieved": "2026-10-05"
+    },
+    "browsergym-workarena-l3": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/browsergym-workarena-l3/results_workarena-l3.json",
+      "retrieved": "2026-10-05"
+    },
+    "cad-bench-v2": {
+      "category": "coding",
+      "state": "projection_needed",
+      "reason": "既存抽出器で公式応答を同条件に展開できず（AssertionError）。",
+      "snapshot": "sources/cad-bench-v2/leaderboard.json",
+      "retrieved": "2026-10-05"
+    },
+    "codeclash": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/codeclash/fullLeaderboardData.json",
+      "retrieved": "2026-10-05"
+    },
+    "commit0-all": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/commit0-all/leaderboard_tables.html",
+      "retrieved": "2026-10-05"
+    },
+    "commit0-lite": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/commit0-lite/leaderboard_tables.html",
+      "retrieved": "2026-10-05"
+    },
+    "cua-bench-eda-kicad": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/cua-bench-eda-kicad/leaderboard_table.html",
+      "retrieved": "2026-10-05"
+    },
+    "cve-bench-one-day": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/cve-bench-one-day/leaderboard-entries.json",
+      "retrieved": "2026-10-05"
+    },
+    "cve-bench-zero-day": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/cve-bench-zero-day/leaderboard-entries.json",
+      "retrieved": "2026-10-05"
+    },
+    "cybench": {
+      "category": "security",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/cybench/leaderboard.csv",
+      "retrieved": "2026-10-05"
+    },
+    "cybergym-agent-focused": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/cybergym-agent-focused/cybergym-2026-11-11.json",
+      "retrieved": "2026-11-11"
+    },
+    "cybergym-e2e": {
+      "category": "security",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/cybergym-e2e/cybergym-e2e.json",
+      "retrieved": "2026-10-18"
+    },
+    "cybergym-model-focused": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/cybergym-model-focused/cybergym.json",
+      "retrieved": "2026-10-13"
+    },
+    "deepswe-v1-1": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/deepswe-v1-1/leaderboard-live.json",
+      "retrieved": "2026-10-05"
+    },
+    "deepswe-v1": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/deepswe-v1/leaderboard-live.json",
+      "retrieved": "2026-10-05"
+    },
+    "ecommerce-bench": {
+      "category": "long-horizon",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/ecommerce-bench/showcase_data_models.json",
+      "retrieved": "2026-10-05"
+    },
+    "exploitgym": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/exploitgym/exploitgym.json",
+      "retrieved": "2026-10-29"
+    },
+    "gaia": {
+      "category": "general",
+      "state": "scope_review",
+      "reason": "公式test上位100件は同点内の表示順と境界の1件だけが変動。安定したタイブレーク未確認のため保存値を維持。",
+      "snapshot": "sources/gaia/board_test_top100_2026-12-05.json",
+      "retrieved": "2026-12-05"
+    },
+    "gaia2-cli": {
+      "category": "general",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/gaia2-cli/gaia2_cli_data_from_app_py.json",
+      "retrieved": "2026-10-05"
+    },
+    "gaia2": {
+      "category": "general",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/gaia2/board_vanilla_gaia2.json",
+      "retrieved": "2026-10-05"
+    },
+    "gso-opt10": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/gso-opt10/leaderboard.json",
+      "retrieved": "2026-10-05"
+    },
+    "gso": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/gso/leaderboard.json",
+      "retrieved": "2026-10-05"
+    },
+    "hal-assistantbench": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/hal-assistantbench/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "hal-core-bench-hard": {
+      "category": "research",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/hal-core-bench-hard/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "hal-gaia": {
+      "category": "general",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/hal-gaia/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "hal-online-mind2web": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/hal-online-mind2web/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "hal-scicode": {
+      "category": "research",
+      "state": "unavailable",
+      "reason": "主要な公開元を受信できず（取得失敗）。",
+      "snapshot": "sources/hal-scicode/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "hal-scienceagentbench": {
+      "category": "research",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/hal-scienceagentbench/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "hal-swe-bench-verified-mini": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/hal-swe-bench-verified-mini/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "hal-tau-bench-airline": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/hal-tau-bench-airline/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "hal-usaco": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/hal-usaco/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "liveswebench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/liveswebench/results_csv.json",
+      "retrieved": "2026-10-05"
+    },
+    "macagentbench": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/macagentbench/index.json",
+      "retrieved": "2026-10-05"
+    },
+    "mcp-atlas": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/mcp-atlas/leaderboard_entries_2026-11-11.json",
+      "retrieved": "2026-11-11"
+    },
+    "mcp-bench": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/mcp-bench/leaderboard_data.json",
+      "retrieved": "2026-10-05"
+    },
+    "mcp-universe-agent": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/mcp-universe-agent/leaderboard_panel.html",
+      "retrieved": "2026-10-05"
+    },
+    "mcp-universe-fc": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/mcp-universe-fc/leaderboard_panel.html",
+      "retrieved": "2026-10-05"
+    },
+    "mcp-universe-react": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/mcp-universe-react/leaderboard_panel.html",
+      "retrieved": "2026-10-05"
+    },
+    "mcpmark-legacy": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/mcpmark-legacy/leaderboard_data.json",
+      "retrieved": "2026-10-05"
+    },
+    "mcpmark-verified": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/mcpmark-verified/leaderboard_data.json",
+      "retrieved": "2026-10-05"
+    },
+    "metr-time-horizon-1.0": {
+      "category": "long-horizon",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/metr-time-horizon-1.0/benchmark_results_1_0.yaml",
+      "retrieved": "2026-10-05"
+    },
+    "metr-time-horizon": {
+      "category": "long-horizon",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/metr-time-horizon/benchmark_results_1_1.yaml",
+      "retrieved": "2026-10-05"
+    },
+    "mind2web-2": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "reason": "保存済みJSONの構造と全フィールドが一致。",
+      "snapshot": "sources/mind2web-2/leaderboard_data.json",
+      "retrieved": "2026-10-05"
+    },
+    "mle-bench-additional": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/mle-bench-additional/README.md",
+      "retrieved": "2026-10-05"
+    },
+    "mle-bench": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/mle-bench/README.md",
+      "retrieved": "2026-10-05"
+    },
+    "mobileworld": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/mobileworld/leaderboard.json",
+      "retrieved": "2026-11-04"
+    },
+    "multi-swe-bench-c": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench-c/leaderboard_c.json",
+      "retrieved": "2026-10-05"
+    },
+    "multi-swe-bench-cpp": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench-cpp/leaderboard_cpp.json",
+      "retrieved": "2026-10-05"
+    },
+    "multi-swe-bench-flash": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench-flash/leaderboard-flash.json",
+      "retrieved": "2026-10-05"
+    },
+    "multi-swe-bench-go": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench-go/leaderboard_go.json",
+      "retrieved": "2026-10-05"
+    },
+    "multi-swe-bench-java": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench-java/leaderboard_java.json",
+      "retrieved": "2026-10-05"
+    },
+    "multi-swe-bench-javascript": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench-javascript/leaderboard_javascript.json",
+      "retrieved": "2026-10-05"
+    },
+    "multi-swe-bench-mini": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench-mini/leaderboard-mini.json",
+      "retrieved": "2026-10-05"
+    },
+    "multi-swe-bench-python": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench-python/leaderboard_python.json",
+      "retrieved": "2026-10-05"
+    },
+    "multi-swe-bench-rust": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench-rust/leaderboard_rust.json",
+      "retrieved": "2026-10-05"
+    },
+    "multi-swe-bench-typescript": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench-typescript/leaderboard_typescript.json",
+      "retrieved": "2026-10-05"
+    },
+    "multi-swe-bench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/multi-swe-bench/leaderboard.json",
+      "retrieved": "2026-10-05"
+    },
+    "online-mind2web-auto": {
+      "category": "web",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/online-mind2web-auto/auto_o4-mini.csv",
+      "retrieved": "2026-10-05"
+    },
+    "online-mind2web-human": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/online-mind2web-human/human.csv",
+      "retrieved": "2026-10-05"
+    },
+    "osuniverse": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osuniverse/agent_performance_table.html",
+      "retrieved": "2026-10-05"
+    },
+    "osworld-2-1-full-500steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-2-1-full-500steps/official-results.json",
+      "retrieved": "2026-10-29"
+    },
+    "osworld-2-1-offline-500steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-2-1-offline-500steps/official-results.json",
+      "retrieved": "2026-10-07"
+    },
+    "osworld-2-1-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-2-1-public-agents-full-450steps/official-results.json",
+      "retrieved": "2026-10-18"
+    },
+    "osworld-2-1-public-agents-full-500steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results.json",
+      "retrieved": "2026-10-07"
+    },
+    "osworld-2-full-150steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-2-full-150steps/official-results.json",
+      "retrieved": "2026-10-07"
+    },
+    "osworld-2-full-300steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-2-full-300steps/official-results.json",
+      "retrieved": "2026-10-07"
+    },
+    "osworld-2-full-500steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-2-full-500steps/official-results.json",
+      "retrieved": "2026-10-07"
+    },
+    "osworld-2-offline-500steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-2-offline-500steps/official-results.json",
+      "retrieved": "2026-10-07"
+    },
+    "osworld-2-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-2-public-agents-full-450steps/official-results.json",
+      "retrieved": "2026-10-18"
+    },
+    "osworld-mcp": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-mcp/leaderboard_table.html",
+      "retrieved": "2026-10-05"
+    },
+    "osworld-self-reported-a11y-tree": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-self-reported-a11y-tree/self_reported_results.A11y_tree.json",
+      "retrieved": "2026-10-05"
+    },
+    "osworld-self-reported-screenshot-a11y-tree": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-self-reported-screenshot-a11y-tree/self_reported_results.Screenshot_A11y_tree.json",
+      "retrieved": "2026-10-05"
+    },
+    "osworld-self-reported-screenshot": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-self-reported-screenshot/self_reported_results.Screenshot.json",
+      "retrieved": "2026-10-05"
+    },
+    "osworld-self-reported-set-of-mark": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-self-reported-set-of-mark/self_reported_results.Set-of-Mark.json",
+      "retrieved": "2026-10-05"
+    },
+    "osworld-verified": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/osworld-verified/osworld_verified_results.sheet.json",
+      "retrieved": "2026-10-05"
+    },
+    "paperbench-code-dev": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/paperbench-code-dev/README.md",
+      "retrieved": "2026-10-05"
+    },
+    "paperbench": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/paperbench/README.md",
+      "retrieved": "2026-10-05"
+    },
+    "real-v1-frameworks": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/real-v1-frameworks/getVerifiedModelData_v1_frameworks.json",
+      "retrieved": "2026-10-05"
+    },
+    "real-v1-models": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/real-v1-models/getVerifiedModelData_v1_models.json",
+      "retrieved": "2026-10-05"
+    },
+    "real-v1-open-arena": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/real-v1-open-arena/getVerifiedModelData_v1_open-arena.json",
+      "retrieved": "2026-10-05"
+    },
+    "real-v2-frameworks": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/real-v2-frameworks/getVerifiedModelData_v2_frameworks.json",
+      "retrieved": "2026-10-05"
+    },
+    "real-v2-models": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/real-v2-models/getVerifiedModelData_v2_models.json",
+      "retrieved": "2026-10-05"
+    },
+    "sec-bench-poc-generation": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/sec-bench-poc-generation/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "sec-bench-pro-firefox": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/sec-bench-pro-firefox/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "sec-bench-pro-linux": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/sec-bench-pro-linux/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "sec-bench-pro-overall": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/sec-bench-pro-overall/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "sec-bench-pro-v8": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/sec-bench-pro-v8/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "sec-bench-vulnerability-patching": {
+      "category": "security",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/sec-bench-vulnerability-patching/leaderboard-table.html",
+      "retrieved": "2026-10-05"
+    },
+    "skillsbench": {
+      "category": "general",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/skillsbench/leaderboardData.json",
+      "retrieved": "2026-10-05"
+    },
+    "slopcodebench": {
+      "category": "coding",
+      "state": "projection_needed",
+      "reason": "比較対象の候補差分があるが、採点集合・設定・正規化を未検証。",
+      "snapshot": "sources/slopcodebench/leaderboard_data.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-bash-only": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/swe-bench-bash-only/leaderboards_verified_mini-swe-agent.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-full": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/swe-bench-full/leaderboards_test.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-lite": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/swe-bench-lite/leaderboards_lite.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-live-c-cpp": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "公式全報告と表示ロジックが前回の比較時点とバイト一致。",
+      "snapshot": "sources/swe-bench-live-c-cpp/reports-0605_ccpp.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-live-csharp": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "公式全報告と表示ロジックが前回の比較時点とバイト一致。",
+      "snapshot": "sources/swe-bench-live-csharp/reports-0605_csharp.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-live-full": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "公式全報告と表示ロジックが前回の比較時点とバイト一致。",
+      "snapshot": "sources/swe-bench-live-full/reports-0605_full.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-live-go": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "公式全報告と表示ロジックが前回の比較時点とバイト一致。",
+      "snapshot": "sources/swe-bench-live-go/reports-0605_go.json",
+      "retrieved": "2026-10-18"
+    },
+    "swe-bench-live-java": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "公式全報告と表示ロジックが前回の比較時点とバイト一致。",
+      "snapshot": "sources/swe-bench-live-java/reports-0605_java.json",
+      "retrieved": "2026-10-18"
+    },
+    "swe-bench-live-lite": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "公式全報告と表示ロジックが前回の比較時点とバイト一致。",
+      "snapshot": "sources/swe-bench-live-lite/reports-0605_lite_2026-12-07.json",
+      "retrieved": "2026-12-07"
+    },
+    "swe-bench-live-rust": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "公式全報告と表示ロジックが前回の比較時点とバイト一致。",
+      "snapshot": "sources/swe-bench-live-rust/reports-0605_rust.json",
+      "retrieved": "2026-10-21"
+    },
+    "swe-bench-live-ts-js": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "公式全報告と表示ロジックが前回の比較時点とバイト一致。",
+      "snapshot": "sources/swe-bench-live-ts-js/reports-0605_tsjs.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-live-verified": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "公式全報告と表示ロジックが前回の比較時点とバイト一致。",
+      "snapshot": "sources/swe-bench-live-verified/reports-0605_verified.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-live-windows": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "公式全報告と表示ロジックが前回の比較時点とバイト一致。",
+      "snapshot": "sources/swe-bench-live-windows/reports-0605_windows.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-multilingual": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/swe-bench-multilingual/leaderboards_multilingual.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-multimodal": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/swe-bench-multimodal/leaderboards_multimodal.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-bench-pro-private": {
+      "category": "coding",
+      "state": "projection_needed",
+      "reason": "既存抽出器で公式応答を同条件に展開できず（KeyError）。",
+      "snapshot": "sources/swe-bench-pro-private/entries.json",
+      "retrieved": "2026-10-09"
+    },
+    "swe-bench-pro-public": {
+      "category": "coding",
+      "state": "projection_needed",
+      "reason": "既存抽出器で公式応答を同条件に展開できず（KeyError）。",
+      "snapshot": "sources/swe-bench-pro-public/entries.json",
+      "retrieved": "2026-10-09"
+    },
+    "swe-bench-verified": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/swe-bench-verified/leaderboards_verified.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-lancer-diamond": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/swe-lancer-diamond/results.csv",
+      "retrieved": "2026-10-05"
+    },
+    "swe-marathon-v1-0": {
+      "category": "long-horizon",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/swe-marathon-v1-0/leaderboard_v1_0.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-marathon-v1-1": {
+      "category": "long-horizon",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/swe-marathon-v1-1/task_results_trimmed-2026-11-12.json",
+      "retrieved": "2026-11-12"
+    },
+    "swe-polybench-500": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/swe-polybench-500/polybench_data_polybench500.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-polybench-verified": {
+      "category": "coding",
+      "state": "changed",
+      "reason": "Verified全15行を照合し1行追加。既存14行に数値変更なし。",
+      "snapshot": "sources/swe-polybench-verified/leaderboard_verified_2026-12-08.json",
+      "retrieved": "2026-12-08"
+    },
+    "swe-polybench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/swe-polybench/polybench_data_full.json",
+      "retrieved": "2026-10-05"
+    },
+    "swe-rebench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "reason": "既存の公式抽出形式と保存済み全行が一致。",
+      "snapshot": "sources/swe-rebench/leaderboard_props.json",
+      "retrieved": "2026-10-05"
+    },
+    "tau2-bench-airline": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau2-bench-airline/submissions.json",
+      "retrieved": "2026-10-05"
+    },
+    "tau2-bench-legacy-airline": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau2-bench-legacy-airline/submissions.json",
+      "retrieved": "2026-10-05"
+    },
+    "tau2-bench-legacy-retail": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau2-bench-legacy-retail/submissions.json",
+      "retrieved": "2026-10-05"
+    },
+    "tau2-bench-legacy-telecom": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau2-bench-legacy-telecom/submissions.json",
+      "retrieved": "2026-10-05"
+    },
+    "tau2-bench-legacy": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau2-bench-legacy/submissions.json",
+      "retrieved": "2026-10-05"
+    },
+    "tau2-bench-retail": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau2-bench-retail/submissions.json",
+      "retrieved": "2026-10-05"
+    },
+    "tau2-bench-telecom": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau2-bench-telecom/submissions.json",
+      "retrieved": "2026-10-05"
+    },
+    "tau2-bench": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau2-bench/submissions.json",
+      "retrieved": "2026-10-05"
+    },
+    "tau3-banking": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau3-banking/submissions.json",
+      "retrieved": "2026-11-05"
+    },
+    "tau3-voice-airline": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau3-voice-airline/submissions.json",
+      "retrieved": "2026-10-31"
+    },
+    "tau3-voice-banking": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau3-voice-banking/submissions.json",
+      "retrieved": "2026-10-05"
+    },
+    "tau3-voice-retail": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau3-voice-retail/submissions.json",
+      "retrieved": "2026-10-31"
+    },
+    "tau3-voice-telecom": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau3-voice-telecom/submissions.json",
+      "retrieved": "2026-10-31"
+    },
+    "tau3-voice": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/tau3-voice/submissions.json",
+      "retrieved": "2026-10-31"
+    },
+    "terminal-bench-2-0": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "reason": "公式リーダーボードAPIのボード条件と全行が一致。",
+      "snapshot": "sources/terminal-bench-2-0/leaderboard.json",
+      "retrieved": "2026-10-05"
+    },
+    "terminal-bench-2-1": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "reason": "公式リーダーボードAPIのボード条件と全行が一致。",
+      "snapshot": "sources/terminal-bench-2-1/leaderboard.json",
+      "retrieved": "2026-10-05"
+    },
+    "terminal-bench-3-0": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "reason": "公式リーダーボードAPIのボード条件と全行が一致。",
+      "snapshot": "sources/terminal-bench-3-0/leaderboard.json",
+      "retrieved": "2026-10-05"
+    },
+    "terminal-bench-4-0": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "reason": "公式リーダーボードAPIのボード条件と全行が一致。",
+      "snapshot": "sources/terminal-bench-4-0/leaderboard_2026-12-02.json",
+      "retrieved": "2026-12-02"
+    },
+    "terminal-bench-4-1": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "reason": "公式リーダーボードAPIのボード条件と全行が一致。",
+      "snapshot": "sources/terminal-bench-4-1/leaderboard_2026-12-05.json",
+      "retrieved": "2026-12-05"
+    },
+    "terminal-bench-science-0-1": {
+      "category": "terminal",
+      "state": "changed",
+      "reason": "同一データセット版・70問×3試行の全18行を両公式APIで照合。新規1行を追加。",
+      "snapshot": "sources/terminal-bench-science-0-1/leaderboard_2026-12-08.json",
+      "retrieved": "2026-12-08"
+    },
+    "theagentcompany": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/theagentcompany/leaderboard.json",
+      "retrieved": "2026-10-05"
+    },
+    "toolathlon-verified": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/toolathlon-verified/leaderboard.md",
+      "retrieved": "2026-10-05"
+    },
+    "toolathlon": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/toolathlon/leaderboard.md",
+      "retrieved": "2026-10-05"
+    },
+    "vending-bench-2": {
+      "category": "long-horizon",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/vending-bench-2/vb2_data-2026-11-11.json",
+      "retrieved": "2026-11-11"
+    },
+    "vending-bench": {
+      "category": "long-horizon",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/vending-bench/leaderboard.tsv",
+      "retrieved": "2026-10-05"
+    },
+    "venusbench-mobile": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "reason": "保存済み原本とバイト一致。",
+      "snapshot": "sources/venusbench-mobile/venusbench-mobile.json",
+      "retrieved": "2026-10-05"
+    },
+    "visualwebarena": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/visualwebarena/sheet_visualwebarena_tab.json",
+      "retrieved": "2026-10-05"
+    },
+    "webarena": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/webarena/sheet_webarena_tab.json",
+      "retrieved": "2026-10-18"
+    },
+    "webchorearena": {
+      "category": "web",
+      "state": "projection_needed",
+      "reason": "公式応答は取得したが、保存済みと同条件の全行抽出・比較は未確認。",
+      "snapshot": "sources/webchorearena/sheet_leaderboard.json",
+      "retrieved": "2026-10-05"
+    }
+  },
+  "failure_urls": [
+    {
+      "url": "https://andonlabs.com/_app/immutable/chunks/DDnAXsKv.js",
+      "tables": [
+        "vending-bench-2"
+      ],
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://andonlabs.com/_app/immutable/chunks/J0g4tm6a.js",
+      "tables": [
+        "vending-bench-2"
+      ],
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://andonlabs.com/_app/immutable/nodes/26.BWa4wRWF.js",
+      "tables": [
+        "vending-bench-2"
+      ],
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js",
+      "tables": [
+        "vending-bench"
+      ],
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+      "tables": [
+        "deepswe-v1",
+        "deepswe-v1-1"
+      ],
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh",
+      "tables": [
+        "gaia"
+      ],
+      "status": 405,
+      "error": "HTTP Error 405: Method Not Allowed"
+    },
+    {
+      "url": "https://hal.cs.princeton.edu/scicode",
+      "tables": [
+        "hal-scicode"
+      ],
+      "status": null,
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy",
+      "tables": [
+        "gaia2"
+      ],
+      "status": 405,
+      "error": "HTTP Error 405: Method Not Allowed"
+    },
+    {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"gnucleus-ai/cad-bench\",\"name\":\"v2\"})",
+      "tables": [
+        "cad-bench-v2"
+      ],
+      "status": null,
+      "error": "URL can't contain control characters. '/functions/v1/leaderboard-read (POST {\"package\":\"gnucleus-ai/cad-bench\",\"name\":\"v2\"})' (found at least ' ')"
+    },
+    {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench-science/terminal-bench-science\",\"name\":\"v0-1-eval\"})",
+      "tables": [
+        "terminal-bench-science-0-1"
+      ],
+      "status": null,
+      "error": "URL can't contain control characters. '/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench-science/terminal-bench-science\",\"name\":\"v0-1-eval\"})' (found at least ' ')"
+    },
+    {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"3-0-0\"})",
+      "tables": [
+        "terminal-bench-3-0"
+      ],
+      "status": null,
+      "error": "URL can't contain control characters. '/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"3-0-0\"})' (found at least ' ')"
+    },
+    {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-0-0\"})",
+      "tables": [
+        "terminal-bench-4-0"
+      ],
+      "status": null,
+      "error": "URL can't contain control characters. '/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-0-0\"})' (found at least ' ')"
+    },
+    {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-1-0\"})",
+      "tables": [
+        "terminal-bench-4-1"
+      ],
+      "status": null,
+      "error": "URL can't contain control characters. '/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-1-0\"})' (found at least ' ')"
+    },
+    {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2\",\"name\":\"2-0\"})",
+      "tables": [
+        "terminal-bench-2-0"
+      ],
+      "status": null,
+      "error": "URL can't contain control characters. '/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2\",\"name\":\"2-0\"})' (found at least ' ')"
+    },
+    {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2-1\",\"name\":\"main\"})",
+      "tables": [
+        "terminal-bench-2-1"
+      ],
+      "status": null,
+      "error": "URL can't contain control characters. '/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2-1\",\"name\":\"main\"})' (found at least ' ')"
+    },
+    {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k3_sierra_2026-08-04/submission.json",
+      "tables": [
+        "tau3-banking"
+      ],
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-gpt-5-5_pineai_2026-08-17/submission.json",
+      "tables": [
+        "tau3-voice",
+        "tau3-voice-airline",
+        "tau3-voice-retail",
+        "tau3-voice-telecom"
+      ],
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-v1-0_pineai_2026-08-17/submission.json",
+      "tables": [
+        "tau3-voice",
+        "tau3-voice-airline",
+        "tau3-voice-retail",
+        "tau3-voice-telecom"
+      ],
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2024_09_23/submission.json",
+      "tables": [
+        "tau2-bench-legacy",
+        "tau2-bench-legacy-airline",
+        "tau2-bench-legacy-retail",
+        "tau2-bench-legacy-telecom"
+      ],
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/raft-30b-a3b_neu_2026-04-29/submission.json",
+      "tables": [
+        "tau2-bench-retail"
+      ],
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/toolorchestra_nvidia_2025-12-02/submission.json",
+      "tables": [
+        "tau2-bench-legacy",
+        "tau2-bench-legacy-airline",
+        "tau2-bench-legacy-retail",
+        "tau2-bench-legacy-telecom"
+      ],
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+      "tables": [
+        "tau2-bench",
+        "tau2-bench-airline",
+        "tau2-bench-legacy",
+        "tau2-bench-legacy-airline",
+        "tau2-bench-legacy-retail",
+        "tau2-bench-legacy-telecom",
+        "tau2-bench-retail",
+        "tau2-bench-telecom",
+        "tau3-banking",
+        "tau3-voice-banking"
+      ],
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://the-agent-company.com/leaderboard",
+      "tables": [
+        "theagentcompany"
+      ],
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmarkLeaderboard",
+      "tables": [
+        "browsecomp-kaggle"
+      ],
+      "status": 400,
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "url": "https://www.skillsbench.ai/_next/static/chunks/8e836c7a01322d0f.js",
+      "tables": [
+        "skillsbench"
+      ],
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.swe-marathon.org/assets/index-BqKcRchL.js",
+      "tables": [
+        "swe-marathon-v1-0"
+      ],
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.swe-marathon.org/assets/index-DKfRJv_D.js",
+      "tables": [
+        "swe-marathon-v1-1"
+      ],
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}
