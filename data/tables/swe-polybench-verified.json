@@ -16,15 +16,43 @@
     "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json",
     "https://amazon-science.github.io/SWE-PolyBench/"
   ],
-  "retrieved": "2026-10-05",
-  "newest_row_date": "2026-08-05",
-  "snapshot": "sources/swe-polybench-verified/polybench_data_verified.json",
+  "retrieved": "2026-12-08",
+  "newest_row_date": "2026-11-24",
+  "snapshot": "sources/swe-polybench-verified/leaderboard_verified_2026-12-08.json",
   "paper": "https://arxiv.org/abs/2504.08703",
   "repo": "https://github.com/amazon-science/SWE-PolyBench",
   "notes_ja": "ボードのタブ名は Verified。Overall が N/A(一部の言語だけ提出)の行は score を null にし、言語別の値を score_extra に入れた。score_extra には検索(file/node retrieval)指標も含む。",
   "rows": [
     {
       "rank": 1,
+      "system": "JamLabs Jitto Build (Claude Opus 5.5)",
+      "agent": "JamLabs Jitto Build",
+      "model_raw": [
+        "Claude Opus 5.5"
+      ],
+      "model_ids": [
+        "claude-opus-5.5"
+      ],
+      "model_config": null,
+      "score": 76.7,
+      "score_extra": {
+        "python": 85.84,
+        "java": 76.81,
+        "javascript": 67.0,
+        "typescript": 76.0,
+        "file_retrieval_recall": 81.51,
+        "file_retrieval_precision": 88.86,
+        "node_retrieval_recall": 76.98,
+        "node_retrieval_precision": 81.01
+      },
+      "date": "2026-11-24",
+      "verified": null,
+      "open_source": null,
+      "org": "JamLabs",
+      "row_url": "https://jitto.ai"
+    },
+    {
+      "rank": 2,
       "system": "HMigBot (Claude Opus 4.8)",
       "agent": "HMigBot",
       "model_raw": [
@@ -52,7 +80,7 @@
       "row_url": "https://github.com/binbinxiaoge/HMigBot"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "system": "Atlassian Rovo Dev",
       "agent": "Atlassian Rovo Dev",
       "model_raw": [],
@@ -76,7 +104,7 @@
       "row_url": "https://www.atlassian.com/software/rovo-dev"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "system": "PrometheusV1.2 + GPT-5",
       "agent": "PrometheusV1.2",
       "model_raw": [
@@ -104,7 +132,7 @@
       "row_url": "https://euni.ai/"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "system": "Amazon Q Developer Agent (v20240402)",
       "agent": "Amazon Q Developer Agent",
       "model_raw": [],
@@ -128,7 +156,7 @@
       "row_url": null
     },
     {
-      "rank": 5,
+      "rank": 6,
       "system": "Kodah (gpt-5-mini)",
       "agent": "Kodah",
       "model_raw": [
@@ -156,7 +184,7 @@
       "row_url": "https://kodah.io/"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "system": "Aider-PB (Sonnet 3.5)",
       "agent": "Aider-PB",
       "model_raw": [
@@ -184,7 +212,7 @@
       "row_url": null
     },
     {
-      "rank": 7,
+      "rank": 8,
       "system": "SWE-agent-PB (Sonnet 3.5)",
       "agent": "SWE-agent-PB",
       "model_raw": [
@@ -212,7 +240,7 @@
       "row_url": null
     },
     {
-      "rank": 8,
+      "rank": 9,
       "system": "Aider-PB (Deepseek R1)",
       "agent": "Aider-PB",
       "model_raw": [
@@ -240,7 +268,7 @@
       "row_url": null
     },
     {
-      "rank": 9,
+      "rank": 10,
       "system": "Agentless-PB (Sonnet 3.5)",
       "agent": "Agentless-PB",
       "model_raw": [
@@ -268,7 +296,7 @@
       "row_url": null
     },
     {
-      "rank": 10,
+      "rank": 11,
       "system": "Aider-PB (Haiku)",
       "agent": "Aider-PB",
       "model_raw": [
@@ -294,7 +322,7 @@
       "row_url": null
     },
     {
-      "rank": 11,
+      "rank": 12,
       "system": "Aider-PB (Llama3.3 70B)",
       "agent": "Aider-PB",
       "model_raw": [
@@ -322,7 +350,7 @@
       "row_url": null
     },
     {
-      "rank": 12,
+      "rank": 13,
       "system": "Aider-PB (Mistral-Large)",
       "agent": "Aider-PB",
       "model_raw": [
@@ -348,7 +376,7 @@
       "row_url": null
     },
     {
-      "rank": 13,
+      "rank": 14,
       "system": "Aider-PB (Deepseek-R1-Distill Llama 70B)",
       "agent": "Aider-PB",
       "model_raw": [
