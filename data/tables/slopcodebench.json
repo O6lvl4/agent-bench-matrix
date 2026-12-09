@@ -13,17 +13,158 @@
   "harness_ja": "モデルとエージェント(Claude Code, Codex, OpenCode など)の組ごとに走らせた結果。足場のバージョンも行ごとに違う。",
   "source": "https://www.scbench.ai/leaderboard",
   "fetched": [
-    "https://www.scbench.ai/leaderboard"
+    "https://www.scbench.ai/leaderboard",
+    "https://www.scbench.ai/"
   ],
-  "retrieved": "2026-10-05",
+  "retrieved": "2026-12-09",
   "newest_row_date": null,
-  "snapshot": "sources/slopcodebench/leaderboard_data.json",
+  "snapshot": "sources/slopcodebench/leaderboard_data_2026-12-09.json",
   "paper": "https://arxiv.org/abs/2603.24755",
   "repo": "https://github.com/SprocketLab/slop-code-bench",
-  "notes_ja": "ページ埋め込みの全 24 実行を載せた(既定表示は組ごとの最良版 16 件)。rank はデータ内の rank(Iso Solve 順)。Strict Solve などは score_extra。行ごとの日付は無い。",
+  "notes_ja": "ページの公式全34実行を収録。順位は公式のIso Solve順。Strict Solve等の追加指標は score_extra。行ごとの日付は非公表。",
   "rows": [
     {
       "rank": 1,
+      "system": "GPT 5.6 SOL (XHigh) / Codex 0.145.0",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT 5.6 SOL"
+      ],
+      "model_ids": [
+        "gpt-5.6-sol"
+      ],
+      "model_config": "thinking=XHigh; agent_version=0.145.0",
+      "score": 32.142857,
+      "score_extra": {
+        "strict_solve_pct": 14.285714,
+        "core_solve_pct": 70.918367,
+        "problems_solved_pct": 0,
+        "cost_per_checkpoint_usd": 3.84339,
+        "erosion_mean": 0.658324,
+        "verbosity_mean": 0.375979,
+        "violation_pct_mean": 0.892591,
+        "clone_pct_mean": 0.046849
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 2,
+      "system": "GPT 6 Astra (XHigh) / Codex 0.153.3",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT 6 Astra"
+      ],
+      "model_ids": [
+        "gpt-6-astra"
+      ],
+      "model_config": "thinking=XHigh; agent_version=0.153.3",
+      "score": 31.632653,
+      "score_extra": {
+        "strict_solve_pct": 16.326531,
+        "core_solve_pct": 69.387755,
+        "problems_solved_pct": 2.777778,
+        "cost_per_checkpoint_usd": 3.870528,
+        "erosion_mean": 0.559483,
+        "verbosity_mean": 0.158362,
+        "violation_pct_mean": 0.826009,
+        "clone_pct_mean": 0.018936
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 3,
+      "system": "Opus 5.5 (Medium) / Claude Code 2.1.280",
+      "agent": "Claude Code",
+      "model_raw": [
+        "Opus 5.5"
+      ],
+      "model_ids": [
+        "claude-opus-5.5"
+      ],
+      "model_config": "thinking=Medium; agent_version=2.1.280",
+      "score": 29.591837,
+      "score_extra": {
+        "strict_solve_pct": 14.285714,
+        "core_solve_pct": 73.979592,
+        "problems_solved_pct": 0,
+        "cost_per_checkpoint_usd": 0.987112,
+        "erosion_mean": 0.69998,
+        "verbosity_mean": 0.346732,
+        "violation_pct_mean": 0.877838,
+        "clone_pct_mean": 0.084538
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 4,
+      "system": "GPT 6 Astra (Medium) / Codex 0.159.2",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT 6 Astra"
+      ],
+      "model_ids": [
+        "gpt-6-astra"
+      ],
+      "model_config": "thinking=Medium; agent_version=0.159.2",
+      "score": 29.081633,
+      "score_extra": {
+        "strict_solve_pct": 14.795918,
+        "core_solve_pct": 66.326531,
+        "problems_solved_pct": 0,
+        "cost_per_checkpoint_usd": 1.331899,
+        "erosion_mean": 0.700881,
+        "verbosity_mean": 0.229135,
+        "violation_pct_mean": 0.819026,
+        "clone_pct_mean": 0.011943
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 5,
+      "system": "GPT 6.1 SOL (Medium) / Codex 0.159.2",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT 6.1 SOL"
+      ],
+      "model_ids": [
+        "gpt-6.1-sol"
+      ],
+      "model_config": "thinking=Medium; agent_version=0.159.2",
+      "score": 29.081633,
+      "score_extra": {
+        "strict_solve_pct": 14.795918,
+        "core_solve_pct": 65.816327,
+        "problems_solved_pct": 5.555556,
+        "cost_per_checkpoint_usd": 0.910747,
+        "erosion_mean": 0.704118,
+        "verbosity_mean": 0.217829,
+        "violation_pct_mean": 0.836087,
+        "clone_pct_mean": 0.012988
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 6,
       "system": "GPT 5.5 (High) / Codex 0.124.0",
       "agent": "Codex",
       "model_raw": [
@@ -35,14 +176,14 @@
       "model_config": "thinking=High; agent_version=0.124.0",
       "score": 28.061224,
       "score_extra": {
-        "strict_solve_pct": 14.285714,
-        "core_solve_pct": 65.306122,
+        "strict_solve_pct": 14.795918,
+        "core_solve_pct": 66.836735,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 1.508125,
-        "erosion_mean": 0.493703,
-        "verbosity_mean": 0.268727,
-        "violation_pct_mean": 0.248899,
-        "clone_pct_mean": 0.046516
+        "erosion_mean": 0.493829,
+        "verbosity_mean": 0.319111,
+        "violation_pct_mean": 0.889971,
+        "clone_pct_mean": 0.043698
       },
       "date": null,
       "verified": null,
@@ -51,7 +192,91 @@
       "row_url": null
     },
     {
-      "rank": 2,
+      "rank": 7,
+      "system": "GPT 6 SOL (XHigh) / Codex 0.155.1",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT 6 SOL"
+      ],
+      "model_ids": [
+        "gpt-6-sol"
+      ],
+      "model_config": "thinking=XHigh; agent_version=0.155.1",
+      "score": 28.061224,
+      "score_extra": {
+        "strict_solve_pct": 13.265306,
+        "core_solve_pct": 68.367347,
+        "problems_solved_pct": 2.777778,
+        "cost_per_checkpoint_usd": 2.639377,
+        "erosion_mean": 0.753739,
+        "verbosity_mean": 0.362841,
+        "violation_pct_mean": 0.854353,
+        "clone_pct_mean": 0.202903
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 8,
+      "system": "Opus 5.5 (XHigh) / Claude Code 2.1.280",
+      "agent": "Claude Code",
+      "model_raw": [
+        "Opus 5.5"
+      ],
+      "model_ids": [
+        "claude-opus-5.5"
+      ],
+      "model_config": "thinking=XHigh; agent_version=2.1.280",
+      "score": 27.55102,
+      "score_extra": {
+        "strict_solve_pct": 12.755102,
+        "core_solve_pct": 71.938776,
+        "problems_solved_pct": 0,
+        "cost_per_checkpoint_usd": 4.168574,
+        "erosion_mean": 0.494885,
+        "verbosity_mean": 0.239993,
+        "violation_pct_mean": 0.841843,
+        "clone_pct_mean": 0.021597
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 9,
+      "system": "Fable 5.1 (XHigh) / Claude Code 2.1.257",
+      "agent": "Claude Code",
+      "model_raw": [
+        "Fable 5.1"
+      ],
+      "model_ids": [
+        "claude-fable-5.1"
+      ],
+      "model_config": "thinking=XHigh; agent_version=2.1.257",
+      "score": 27.55102,
+      "score_extra": {
+        "strict_solve_pct": 13.265306,
+        "core_solve_pct": 72.44898,
+        "problems_solved_pct": 2.777778,
+        "cost_per_checkpoint_usd": 7.908516,
+        "erosion_mean": 0.467207,
+        "verbosity_mean": 0.239576,
+        "violation_pct_mean": 0.838382,
+        "clone_pct_mean": 0.033468
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 10,
       "system": "GPT 5.3-Codex (High) / Codex 0.98.0",
       "agent": "Codex",
       "model_raw": [
@@ -64,13 +289,13 @@
       "score": 26.020408,
       "score_extra": {
         "strict_solve_pct": 11.22449,
-        "core_solve_pct": 59.183673,
+        "core_solve_pct": 60.714286,
         "problems_solved_pct": 0,
-        "cost_per_checkpoint_usd": 0.691694,
-        "erosion_mean": 0.643618,
-        "verbosity_mean": 0.335518,
-        "violation_pct_mean": 0.314369,
-        "clone_pct_mean": 0.069109
+        "cost_per_checkpoint_usd": 0.661467,
+        "erosion_mean": 0.643819,
+        "verbosity_mean": 0.460845,
+        "violation_pct_mean": 0.913384,
+        "clone_pct_mean": 0.084365
       },
       "date": null,
       "verified": null,
@@ -79,7 +304,7 @@
       "row_url": null
     },
     {
-      "rank": 3,
+      "rank": 11,
       "system": "GPT 5.4 (High) / Codex 0.110.0",
       "agent": "Codex",
       "model_raw": [
@@ -92,13 +317,13 @@
       "score": 25.510204,
       "score_extra": {
         "strict_solve_pct": 9.183673,
-        "core_solve_pct": 60.204082,
+        "core_solve_pct": 61.22449,
         "problems_solved_pct": 0,
-        "cost_per_checkpoint_usd": 0.818758,
-        "erosion_mean": 0.277548,
-        "verbosity_mean": 0.192906,
-        "violation_pct_mean": 0.169255,
-        "clone_pct_mean": 0.057866
+        "cost_per_checkpoint_usd": 0.900313,
+        "erosion_mean": 0.279605,
+        "verbosity_mean": 0.237212,
+        "violation_pct_mean": 0.764355,
+        "clone_pct_mean": 0.047147
       },
       "date": null,
       "verified": null,
@@ -107,7 +332,35 @@
       "row_url": null
     },
     {
-      "rank": 4,
+      "rank": 12,
+      "system": "GPT 6 SOL (Medium) / Codex 0.155.1",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT 6 SOL"
+      ],
+      "model_ids": [
+        "gpt-6-sol"
+      ],
+      "model_config": "thinking=Medium; agent_version=0.155.1",
+      "score": 25.510204,
+      "score_extra": {
+        "strict_solve_pct": 15.306122,
+        "core_solve_pct": 67.857143,
+        "problems_solved_pct": 0,
+        "cost_per_checkpoint_usd": 1.253502,
+        "erosion_mean": 0.789112,
+        "verbosity_mean": 0.391039,
+        "violation_pct_mean": 0.845546,
+        "clone_pct_mean": 0.025437
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 13,
       "system": "GPT 5.4 (High) / Codex 0.110.0",
       "agent": "Codex",
       "model_raw": [
@@ -120,13 +373,13 @@
       "score": 25,
       "score_extra": {
         "strict_solve_pct": 9.693878,
-        "core_solve_pct": 61.734694,
+        "core_solve_pct": 63.265306,
         "problems_solved_pct": 0,
-        "cost_per_checkpoint_usd": 0.818758,
-        "erosion_mean": 0.392182,
-        "verbosity_mean": 0.236146,
-        "violation_pct_mean": 0.202057,
-        "clone_pct_mean": 0.057866
+        "cost_per_checkpoint_usd": 0.834934,
+        "erosion_mean": 0.39439,
+        "verbosity_mean": 0.30249,
+        "violation_pct_mean": 0.883441,
+        "clone_pct_mean": 0.066003
       },
       "date": null,
       "verified": null,
@@ -135,7 +388,35 @@
       "row_url": null
     },
     {
-      "rank": 5,
+      "rank": 14,
+      "system": "GLM 5.3 (XHigh) / OpenCode 1.18.26",
+      "agent": "OpenCode",
+      "model_raw": [
+        "GLM 5.3"
+      ],
+      "model_ids": [
+        "glm-5.3"
+      ],
+      "model_config": "thinking=XHigh; agent_version=1.18.26",
+      "score": 23.979592,
+      "score_extra": {
+        "strict_solve_pct": 12.244898,
+        "core_solve_pct": 66.326531,
+        "problems_solved_pct": 0,
+        "cost_per_checkpoint_usd": 1.862925,
+        "erosion_mean": 0.561217,
+        "verbosity_mean": 0.315581,
+        "violation_pct_mean": 0.864843,
+        "clone_pct_mean": 0.078862
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 15,
       "system": "GPT 5.3-Codex (High) / Codex 0.98.0",
       "agent": "Codex",
       "model_raw": [
@@ -148,13 +429,13 @@
       "score": 23.469388,
       "score_extra": {
         "strict_solve_pct": 11.22449,
-        "core_solve_pct": 55.612245,
+        "core_solve_pct": 57.142857,
         "problems_solved_pct": 0,
-        "cost_per_checkpoint_usd": 0.691694,
-        "erosion_mean": 0.421157,
-        "verbosity_mean": 0.231586,
-        "violation_pct_mean": 0.204125,
-        "clone_pct_mean": 0.069109
+        "cost_per_checkpoint_usd": 0.729798,
+        "erosion_mean": 0.423214,
+        "verbosity_mean": 0.309854,
+        "violation_pct_mean": 0.779298,
+        "clone_pct_mean": 0.065129
       },
       "date": null,
       "verified": null,
@@ -163,7 +444,7 @@
       "row_url": null
     },
     {
-      "rank": 6,
+      "rank": 16,
       "system": "GPT 5.4 (High) / Codex 0.110.0",
       "agent": "Codex",
       "model_raw": [
@@ -176,13 +457,13 @@
       "score": 23.469388,
       "score_extra": {
         "strict_solve_pct": 10.714286,
-        "core_solve_pct": 61.22449,
+        "core_solve_pct": 62.755102,
         "problems_solved_pct": 0,
-        "cost_per_checkpoint_usd": 0.818758,
-        "erosion_mean": 0.507583,
-        "verbosity_mean": 0.272743,
-        "violation_pct_mean": 0.239704,
-        "clone_pct_mean": 0.057866
+        "cost_per_checkpoint_usd": 0.721027,
+        "erosion_mean": 0.509192,
+        "verbosity_mean": 0.327345,
+        "violation_pct_mean": 0.900364,
+        "clone_pct_mean": 0.073538
       },
       "date": null,
       "verified": null,
@@ -191,7 +472,7 @@
       "row_url": null
     },
     {
-      "rank": 7,
+      "rank": 17,
       "system": "GPT 5.2-Codex (High) / Codex 0.93.0",
       "agent": "Codex",
       "model_raw": [
@@ -204,13 +485,13 @@
       "score": 21.938776,
       "score_extra": {
         "strict_solve_pct": 9.693878,
-        "core_solve_pct": 54.591837,
+        "core_solve_pct": 56.122449,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 0.853502,
-        "erosion_mean": 0.72818,
-        "verbosity_mean": 0.39811,
-        "violation_pct_mean": 0.364017,
-        "clone_pct_mean": 0.097311
+        "erosion_mean": 0.728847,
+        "verbosity_mean": 0.496973,
+        "violation_pct_mean": 0.92206,
+        "clone_pct_mean": 0.098626
       },
       "date": null,
       "verified": null,
@@ -219,7 +500,7 @@
       "row_url": null
     },
     {
-      "rank": 8,
+      "rank": 18,
       "system": "GPT 5.3-Codex (High) / Codex 0.98.0",
       "agent": "Codex",
       "model_raw": [
@@ -232,13 +513,13 @@
       "score": 21.428571,
       "score_extra": {
         "strict_solve_pct": 8.163265,
-        "core_solve_pct": 60.714286,
+        "core_solve_pct": 62.244898,
         "problems_solved_pct": 0,
-        "cost_per_checkpoint_usd": 0.691694,
-        "erosion_mean": 0.546878,
-        "verbosity_mean": 0.297292,
-        "violation_pct_mean": 0.273349,
-        "clone_pct_mean": 0.069109
+        "cost_per_checkpoint_usd": 0.683818,
+        "erosion_mean": 0.548473,
+        "verbosity_mean": 0.404232,
+        "violation_pct_mean": 0.894313,
+        "clone_pct_mean": 0.071876
       },
       "date": null,
       "verified": null,
@@ -247,7 +528,7 @@
       "row_url": null
     },
     {
-      "rank": 9,
+      "rank": 19,
       "system": "Opus 4.6 (High) / Claude Code 2.1.32",
       "agent": "Claude Code",
       "model_raw": [
@@ -260,13 +541,13 @@
       "score": 20.918367,
       "score_extra": {
         "strict_solve_pct": 9.693878,
-        "core_solve_pct": 65.306122,
+        "core_solve_pct": 67.346939,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 3.167345,
-        "erosion_mean": 0.737155,
-        "verbosity_mean": 0.317649,
-        "violation_pct_mean": 0.287875,
-        "clone_pct_mean": 0.102946
+        "erosion_mean": 0.745369,
+        "verbosity_mean": 0.438223,
+        "violation_pct_mean": 0.888339,
+        "clone_pct_mean": 0.112417
       },
       "date": null,
       "verified": null,
@@ -275,7 +556,7 @@
       "row_url": null
     },
     {
-      "rank": 10,
+      "rank": 20,
       "system": "Opus 4.7 (High) / Claude Code 2.1.111",
       "agent": "Claude Code",
       "model_raw": [
@@ -288,13 +569,13 @@
       "score": 20.918367,
       "score_extra": {
         "strict_solve_pct": 8.163265,
-        "core_solve_pct": 64.285714,
+        "core_solve_pct": 65.816327,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 2.170089,
-        "erosion_mean": 0.759188,
-        "verbosity_mean": 0.357422,
-        "violation_pct_mean": 0.327217,
-        "clone_pct_mean": 0.08444
+        "erosion_mean": 0.759924,
+        "verbosity_mean": 0.481447,
+        "violation_pct_mean": 0.921518,
+        "clone_pct_mean": 0.092573
       },
       "date": null,
       "verified": null,
@@ -303,7 +584,7 @@
       "row_url": null
     },
     {
-      "rank": 11,
+      "rank": 21,
       "system": "Kimi K2.6 (High) / Kimi CLI 1.37.0",
       "agent": "Kimi CLI",
       "model_raw": [
@@ -319,10 +600,10 @@
         "core_solve_pct": 51.020408,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 0.735812,
-        "erosion_mean": 0.76353,
-        "verbosity_mean": 0.398729,
-        "violation_pct_mean": 0.35896,
-        "clone_pct_mean": 0.128595
+        "erosion_mean": 0.764672,
+        "verbosity_mean": 0.510823,
+        "violation_pct_mean": 0.87277,
+        "clone_pct_mean": 0.144418
       },
       "date": null,
       "verified": null,
@@ -331,7 +612,7 @@
       "row_url": null
     },
     {
-      "rank": 12,
+      "rank": 22,
       "system": "Opus 4.5 (High) / Claude Code 2.0.51",
       "agent": "Claude Code",
       "model_raw": [
@@ -344,13 +625,13 @@
       "score": 17.346939,
       "score_extra": {
         "strict_solve_pct": 9.183673,
-        "core_solve_pct": 56.122449,
+        "core_solve_pct": 57.653061,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 2.525106,
-        "erosion_mean": 0.691015,
-        "verbosity_mean": 0.296638,
-        "violation_pct_mean": 0.293619,
-        "clone_pct_mean": 0.091236
+        "erosion_mean": 0.697276,
+        "verbosity_mean": 0.434391,
+        "violation_pct_mean": 0.896719,
+        "clone_pct_mean": 0.094641
       },
       "date": null,
       "verified": null,
@@ -359,7 +640,7 @@
       "row_url": null
     },
     {
-      "rank": 13,
+      "rank": 23,
       "system": "Sonnet 4.6 (High) / Claude Code 2.1.44",
       "agent": "Claude Code",
       "model_raw": [
@@ -372,13 +653,13 @@
       "score": 16.836735,
       "score_extra": {
         "strict_solve_pct": 7.142857,
-        "core_solve_pct": 56.122449,
+        "core_solve_pct": 57.653061,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 1.958314,
-        "erosion_mean": 0.741448,
-        "verbosity_mean": 0.316333,
-        "violation_pct_mean": 0.297997,
-        "clone_pct_mean": 0.092606
+        "erosion_mean": 0.745775,
+        "verbosity_mean": 0.436665,
+        "violation_pct_mean": 0.882186,
+        "clone_pct_mean": 0.094069
       },
       "date": null,
       "verified": null,
@@ -387,7 +668,7 @@
       "row_url": null
     },
     {
-      "rank": 14,
+      "rank": 24,
       "system": "Composer 2 (None) / Cursor CLI 2026.04.13-a9d7fb5",
       "agent": "Cursor CLI",
       "model_raw": [
@@ -400,13 +681,13 @@
       "score": 16.326531,
       "score_extra": {
         "strict_solve_pct": 6.122449,
-        "core_solve_pct": 51.530612,
+        "core_solve_pct": 52.55102,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 0.440376,
-        "erosion_mean": 0.715877,
-        "verbosity_mean": 0.352893,
-        "violation_pct_mean": 0.317717,
-        "clone_pct_mean": 0.106802
+        "erosion_mean": 0.716457,
+        "verbosity_mean": 0.454265,
+        "violation_pct_mean": 0.934158,
+        "clone_pct_mean": 0.1082
       },
       "date": null,
       "verified": null,
@@ -415,7 +696,7 @@
       "row_url": null
     },
     {
-      "rank": 15,
+      "rank": 25,
       "system": "GLM 5.1 (High) / Claude Code 2.1.44",
       "agent": "Claude Code",
       "model_raw": [
@@ -428,13 +709,13 @@
       "score": 13.77551,
       "score_extra": {
         "strict_solve_pct": 9.693878,
-        "core_solve_pct": 38.77551,
+        "core_solve_pct": 40.306122,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 1.473712,
-        "erosion_mean": 0.684005,
-        "verbosity_mean": 0.322234,
-        "violation_pct_mean": 0.300926,
-        "clone_pct_mean": 0.096091
+        "erosion_mean": 0.710277,
+        "verbosity_mean": 0.414332,
+        "violation_pct_mean": 0.875911,
+        "clone_pct_mean": 0.11897
       },
       "date": null,
       "verified": null,
@@ -443,7 +724,7 @@
       "row_url": null
     },
     {
-      "rank": 16,
+      "rank": 26,
       "system": "GPT 5.4-Mini (High) / Codex 0.110.0",
       "agent": "Codex",
       "model_raw": [
@@ -456,13 +737,13 @@
       "score": 13.77551,
       "score_extra": {
         "strict_solve_pct": 5.102041,
-        "core_solve_pct": 51.020408,
+        "core_solve_pct": 53.061224,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 0.454246,
-        "erosion_mean": 0.654894,
-        "verbosity_mean": 0.330227,
-        "violation_pct_mean": 0.304742,
-        "clone_pct_mean": 0.075916
+        "erosion_mean": 0.655631,
+        "verbosity_mean": 0.417878,
+        "violation_pct_mean": 0.913378,
+        "clone_pct_mean": 0.072838
       },
       "date": null,
       "verified": null,
@@ -471,7 +752,7 @@
       "row_url": null
     },
     {
-      "rank": 17,
+      "rank": 27,
       "system": "Kimi K2.5 (High) / Kimi CLI 1.37.0",
       "agent": "Kimi CLI",
       "model_raw": [
@@ -485,12 +766,12 @@
       "score_extra": {
         "strict_solve_pct": 4.591837,
         "core_solve_pct": 39.795918,
-        "problems_solved_pct": 2.777778,
+        "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 0.334425,
-        "erosion_mean": 0.712481,
-        "verbosity_mean": 0.308704,
-        "violation_pct_mean": 0.306181,
-        "clone_pct_mean": 0.094259
+        "erosion_mean": 0.717471,
+        "verbosity_mean": 0.444297,
+        "violation_pct_mean": 0.906588,
+        "clone_pct_mean": 0.098129
       },
       "date": null,
       "verified": null,
@@ -499,7 +780,7 @@
       "row_url": null
     },
     {
-      "rank": 18,
+      "rank": 28,
       "system": "Kimi K2.5 (None) / OpenCode 1.4.3",
       "agent": "OpenCode",
       "model_raw": [
@@ -512,13 +793,13 @@
       "score": 8.673469,
       "score_extra": {
         "strict_solve_pct": 4.591837,
-        "core_solve_pct": 31.122449,
+        "core_solve_pct": 31.632653,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 0.53455,
-        "erosion_mean": 0.701791,
-        "verbosity_mean": 0.319345,
-        "violation_pct_mean": 0.296651,
-        "clone_pct_mean": 0.117106
+        "erosion_mean": 0.707423,
+        "verbosity_mean": 0.455808,
+        "violation_pct_mean": 0.875964,
+        "clone_pct_mean": 0.121518
       },
       "date": null,
       "verified": null,
@@ -527,7 +808,7 @@
       "row_url": null
     },
     {
-      "rank": 19,
+      "rank": 29,
       "system": "GLM 5.1 (High) / OpenCode 1.4.3",
       "agent": "OpenCode",
       "model_raw": [
@@ -543,10 +824,10 @@
         "core_solve_pct": 20.408163,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 0.586852,
-        "erosion_mean": 0.549645,
-        "verbosity_mean": 0.387461,
-        "violation_pct_mean": 0.32941,
-        "clone_pct_mean": 0.144758
+        "erosion_mean": 0.698469,
+        "verbosity_mean": 0.454482,
+        "violation_pct_mean": 0.872562,
+        "clone_pct_mean": 0.112805
       },
       "date": null,
       "verified": null,
@@ -555,7 +836,7 @@
       "row_url": null
     },
     {
-      "rank": 20,
+      "rank": 30,
       "system": "GPT 5.3-Codex-Spark (High) / Codex 0.100.0",
       "agent": "Codex",
       "model_raw": [
@@ -571,10 +852,10 @@
         "core_solve_pct": 29.081633,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 0.201999,
-        "erosion_mean": 0.585672,
-        "verbosity_mean": 0.357425,
-        "violation_pct_mean": 0.340105,
-        "clone_pct_mean": 0.086279
+        "erosion_mean": 0.679798,
+        "verbosity_mean": 0.477758,
+        "violation_pct_mean": 0.902858,
+        "clone_pct_mean": 0.071166
       },
       "date": null,
       "verified": null,
@@ -583,7 +864,7 @@
       "row_url": null
     },
     {
-      "rank": 21,
+      "rank": 31,
       "system": "Kimi K2.5 (High) / Claude Code 2.1.44",
       "agent": "Claude Code",
       "model_raw": [
@@ -596,13 +877,13 @@
       "score": 7.142857,
       "score_extra": {
         "strict_solve_pct": 3.571429,
-        "core_solve_pct": 28.061224,
+        "core_solve_pct": 29.591837,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 1.073245,
-        "erosion_mean": 0.692495,
-        "verbosity_mean": 0.310359,
-        "violation_pct_mean": 0.30134,
-        "clone_pct_mean": 0.096844
+        "erosion_mean": 0.705379,
+        "verbosity_mean": 0.429759,
+        "violation_pct_mean": 0.877767,
+        "clone_pct_mean": 0.120085
       },
       "date": null,
       "verified": null,
@@ -611,7 +892,7 @@
       "row_url": null
     },
     {
-      "rank": 22,
+      "rank": 32,
       "system": "MiniMax M2.7 (High) / Claude Code 2.1.44",
       "agent": "Claude Code",
       "model_raw": [
@@ -624,13 +905,13 @@
       "score": 4.081633,
       "score_extra": {
         "strict_solve_pct": 2.55102,
-        "core_solve_pct": 28.571429,
+        "core_solve_pct": 29.081633,
         "problems_solved_pct": 0,
-        "cost_per_checkpoint_usd": 0.333462,
-        "erosion_mean": 0.500349,
-        "verbosity_mean": 0.264831,
-        "violation_pct_mean": 0.227059,
-        "clone_pct_mean": 0.107931
+        "cost_per_checkpoint_usd": 0.33124,
+        "erosion_mean": 0.507932,
+        "verbosity_mean": 0.377502,
+        "violation_pct_mean": 0.807526,
+        "clone_pct_mean": 0.096859
       },
       "date": null,
       "verified": null,
@@ -639,7 +920,7 @@
       "row_url": null
     },
     {
-      "rank": 23,
+      "rank": 33,
       "system": "MiniMax M2.7 (High) / Claude Code 2.1.44",
       "agent": "Claude Code",
       "model_raw": [
@@ -652,13 +933,13 @@
       "score": 4.081633,
       "score_extra": {
         "strict_solve_pct": 2.040816,
-        "core_solve_pct": 27.55102,
+        "core_solve_pct": 28.061224,
         "problems_solved_pct": 0,
-        "cost_per_checkpoint_usd": 0.333462,
-        "erosion_mean": 0.71136,
-        "verbosity_mean": 0.34406,
-        "violation_pct_mean": 0.323655,
-        "clone_pct_mean": 0.107931
+        "cost_per_checkpoint_usd": 0.335685,
+        "erosion_mean": 0.731105,
+        "verbosity_mean": 0.465327,
+        "violation_pct_mean": 0.895585,
+        "clone_pct_mean": 0.127609
       },
       "date": null,
       "verified": null,
@@ -667,7 +948,7 @@
       "row_url": null
     },
     {
-      "rank": 24,
+      "rank": 34,
       "system": "MiniMax M2.7 (None) / OpenCode 1.4.3",
       "agent": "OpenCode",
       "model_raw": [
@@ -680,13 +961,13 @@
       "score": 3.571429,
       "score_extra": {
         "strict_solve_pct": 1.530612,
-        "core_solve_pct": 20.918367,
+        "core_solve_pct": 21.938776,
         "problems_solved_pct": 0,
         "cost_per_checkpoint_usd": 0.27227,
-        "erosion_mean": 0.746376,
-        "verbosity_mean": 0.417973,
-        "violation_pct_mean": 0.379156,
-        "clone_pct_mean": 0.146085
+        "erosion_mean": 0.751306,
+        "verbosity_mean": 0.449128,
+        "violation_pct_mean": 0.903404,
+        "clone_pct_mean": 0.137463
       },
       "date": null,
       "verified": null,
