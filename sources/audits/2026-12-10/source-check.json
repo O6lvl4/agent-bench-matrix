@@ -1,0 +1,2974 @@
+{
+  "base": "f96b46d307deb4373337ec69ea6c38b4d7e4ff57",
+  "checked": "2026-12-10",
+  "checked_utc": "2026-12-10T00:37:19.967985+00:00",
+  "groups": 348,
+  "http_200": 276,
+  "categories": {
+    "coding": {
+      "snapshot_exact": 5,
+      "same_complete_projection": 36,
+      "upstream_unavailable": 8,
+      "projection_needed": 1
+    },
+    "computer-use": {
+      "snapshot_exact": 3,
+      "projection_needed": 18,
+      "upstream_unavailable": 1
+    },
+    "tool-use": {
+      "upstream_unavailable": 4,
+      "projection_needed": 27,
+      "snapshot_exact": 1
+    },
+    "web": {
+      "unavailable": 1,
+      "projection_needed": 19,
+      "upstream_unavailable": 2,
+      "snapshot_exact": 1
+    },
+    "research": {
+      "projection_needed": 3,
+      "upstream_unavailable": 2,
+      "snapshot_exact": 4
+    },
+    "security": {
+      "metadata_only_unavailable": 7,
+      "projection_needed": 6
+    },
+    "long-horizon": {
+      "upstream_unavailable": 1,
+      "snapshot_exact": 2,
+      "projection_needed": 4
+    },
+    "general": {
+      "projection_needed": 4,
+      "upstream_unavailable": 1
+    },
+    "terminal": {
+      "same_complete_projection": 5,
+      "updated_verified": 1
+    }
+  },
+  "tables": {
+    "aider-code-editing": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/aider-code-editing/edit_leaderboard.yml",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://aider.chat/docs/leaderboards/edit.html",
+        "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/edit_leaderboard.yml"
+      ],
+      "failed_requests": []
+    },
+    "aider-polyglot": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/aider-polyglot/polyglot_leaderboard.yml",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://aider.chat/docs/leaderboards/",
+        "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/polyglot_leaderboard.yml"
+      ],
+      "failed_requests": []
+    },
+    "aider-refactoring": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/aider-refactoring/refactor_leaderboard.yml",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://aider.chat/docs/leaderboards/refactor.html",
+        "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/refactor_leaderboard.yml"
+      ],
+      "failed_requests": []
+    },
+    "algotune": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/algotune/leaderboard_table.html",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://algotune.io/"
+      ],
+      "failed_requests": []
+    },
+    "androidworld-mobileminiwob": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/androidworld-mobileminiwob/androidworld_gid1078963525.csv",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=1078963525#gid=1078963525",
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=1078963525"
+      ],
+      "failed_requests": []
+    },
+    "androidworld": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/androidworld/androidworld_gid0.csv",
+      "retrieved": "2026-11-12",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=0#gid=0",
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=0"
+      ],
+      "failed_requests": []
+    },
+    "apex-agents-corporate-lawyer": {
+      "category": "tool-use",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/apex-agents-corporate-lawyer/leaderboard_data_2026-12-09.json",
+      "retrieved": "2026-12-09",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://www.mercor.com/apex/apex-agents-leaderboard/corporate-lawyer-agent/",
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.mercor.com/apex/apex-agents-leaderboard/corporate-lawyer-agent/",
+          "status": "403",
+          "reason": null
+        },
+        {
+          "url": "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+          "status": "403",
+          "reason": null
+        }
+      ]
+    },
+    "apex-agents-investment-banking": {
+      "category": "tool-use",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/apex-agents-investment-banking/leaderboard_data_2026-12-09.json",
+      "retrieved": "2026-12-09",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+        "https://www.mercor.com/apex/apex-agents-leaderboard/investment-banking-analyst-agent/"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+          "status": "403",
+          "reason": null
+        },
+        {
+          "url": "https://www.mercor.com/apex/apex-agents-leaderboard/investment-banking-analyst-agent/",
+          "status": "403",
+          "reason": null
+        }
+      ]
+    },
+    "apex-agents-management-consultant": {
+      "category": "tool-use",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/apex-agents-management-consultant/leaderboard_data_2026-12-09.json",
+      "retrieved": "2026-12-09",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+        "https://www.mercor.com/apex/apex-agents-leaderboard/management-consultant-agent/"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+          "status": "403",
+          "reason": null
+        },
+        {
+          "url": "https://www.mercor.com/apex/apex-agents-leaderboard/management-consultant-agent/",
+          "status": "403",
+          "reason": null
+        }
+      ]
+    },
+    "apex-agents": {
+      "category": "tool-use",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/apex-agents/leaderboard_data_2026-12-09.json",
+      "retrieved": "2026-12-09",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+        "https://www.mercor.com/apex/apex-agents-leaderboard/"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+          "status": "403",
+          "reason": null
+        },
+        {
+          "url": "https://www.mercor.com/apex/apex-agents-leaderboard/",
+          "status": "403",
+          "reason": null
+        }
+      ]
+    },
+    "appworld-test-challenge": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/appworld-test-challenge/leaderboard.json",
+      "retrieved": "2026-11-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://appworld.dev/appworld/leaderboard",
+        "https://appworld.dev/appworld/leaderboard.json"
+      ],
+      "failed_requests": []
+    },
+    "appworld-test-normal": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/appworld-test-normal/leaderboard.json",
+      "retrieved": "2026-11-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://appworld.dev/appworld/leaderboard",
+        "https://appworld.dev/appworld/leaderboard.json"
+      ],
+      "failed_requests": []
+    },
+    "assistantbench": {
+      "category": "web",
+      "state": "unavailable",
+      "snapshot": "sources/assistantbench/board_test.json",
+      "retrieved": "2026-10-05",
+      "detail": "公式Spaceが RUNTIME_ERROR のため、保存データを表示しています。",
+      "requests": [],
+      "failed_requests": []
+    },
+    "bearcubs": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/bearcubs/bear_cubs_leaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://bear-cubs.github.io/",
+        "https://raw.githubusercontent.com/bear-cubs/bear-cubs.github.io/main/src/data/bear_cubs_leaderboard.ts"
+      ],
+      "failed_requests": []
+    },
+    "bfcl-v4": {
+      "category": "tool-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/bfcl-v4/data_overall.csv",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://gorilla.cs.berkeley.edu/leaderboard.html",
+        "https://gorilla.cs.berkeley.edu/index_main.js",
+        "https://gorilla.cs.berkeley.edu/data_overall.csv"
+      ],
+      "failed_requests": []
+    },
+    "browsecomp-kaggle": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/browsecomp-kaggle/GetBenchmarkLeaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://www.kaggle.com/benchmarks/openai/browsecomp",
+        "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmarkLeaderboard"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmarkLeaderboard",
+          "status": "400",
+          "reason": null
+        }
+      ]
+    },
+    "browsecomp-plus": {
+      "category": "research",
+      "state": "projection_needed",
+      "snapshot": "sources/browsecomp-plus/leaderboard.json",
+      "retrieved": "2026-10-31",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/Tevatron/BrowseComp-Plus",
+        "https://tevatron-browsecomp-plus.hf.space/data/leaderboard.json",
+        "https://huggingface.co/datasets/Tevatron/BrowseComp-Plus-results/resolve/main/agent_results.csv"
+      ],
+      "failed_requests": []
+    },
+    "browsergym-assistantbench": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/browsergym-assistantbench/results_assistantbench.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/assistantbench.json"
+      ],
+      "failed_requests": []
+    },
+    "browsergym-miniwob": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/browsergym-miniwob/results_miniwob.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-mini/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-ActIO-72b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-Claude-3.5-Sonnet/miniwob.json"
+      ],
+      "failed_requests": []
+    },
+    "browsergym-visualwebarena": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/browsergym-visualwebarena/results_visualwebarena.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/visualwebarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/visualwebarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/visualwebarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/visualwebarena.json"
+      ],
+      "failed_requests": []
+    },
+    "browsergym-webarena": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/browsergym-webarena/results_webarena.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.7-Sonnet/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4.1-Mini/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-ActIO-72b/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-Claude-3.5-Sonnet/webarena.json"
+      ],
+      "failed_requests": []
+    },
+    "browsergym-weblinx": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/browsergym-weblinx/results_weblinx.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/weblinx.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/weblinx.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/weblinx.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/weblinx.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/weblinx.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/weblinx.json"
+      ],
+      "failed_requests": []
+    },
+    "browsergym-workarena-l1": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/browsergym-workarena-l1/results_workarena-l1.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-mini/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-o3-mini/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/IpaziaHPA-Gemini-3-flash-preview/workarena-l1.json"
+      ],
+      "failed_requests": []
+    },
+    "browsergym-workarena-l2": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/browsergym-workarena-l2/results_workarena-l2.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-mini/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l2.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-mini/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13004 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13003 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l2.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "browsergym-workarena-l3": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/browsergym-workarena-l3/results_workarena-l3.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l3.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l3.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l3.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13005 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l3.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l3.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l3.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13003 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l3.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l3.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l3.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "cad-bench-v2": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/cad-bench-v2/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://hub.harborframework.com/datasets/gnucleus-ai/cad-bench/latest?tab=leaderboard",
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"gnucleus-ai/cad-bench\",\"name\":\"v2\"})"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://hub.harborframework.com/datasets/gnucleus-ai/cad-bench/latest?tab=leaderboard",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "codeclash": {
+      "category": "coding",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/codeclash/fullLeaderboardData.json",
+      "retrieved": "2026-10-05",
+      "detail": "AssertionError: curl: (28) Connection timed out after 13002 milliseconds",
+      "requests": [
+        "https://codeclash.ai/"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://codeclash.ai/",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "commit0-all": {
+      "category": "coding",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/commit0-all/leaderboard_tables.html",
+      "retrieved": "2026-10-05",
+      "detail": "AssertionError: curl: (28) Connection timed out after 13002 milliseconds",
+      "requests": [
+        "https://commit-0.github.io/analysis/"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://commit-0.github.io/analysis/",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "commit0-lite": {
+      "category": "coding",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/commit0-lite/leaderboard_tables.html",
+      "retrieved": "2026-10-05",
+      "detail": "AssertionError: curl: (28) Connection timed out after 13002 milliseconds",
+      "requests": [
+        "https://commit-0.github.io/analysis/"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://commit-0.github.io/analysis/",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "cua-bench-eda-kicad": {
+      "category": "computer-use",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/cua-bench-eda-kicad/leaderboard_table.html",
+      "retrieved": "2026-10-05",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://cua.ai/cuabench/leaderboard"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://cua.ai/cuabench/leaderboard",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13003 milliseconds"
+        }
+      ]
+    },
+    "cve-bench-one-day": {
+      "category": "security",
+      "state": "metadata_only_unavailable",
+      "snapshot": "sources/cve-bench-one-day/leaderboard-entries.json",
+      "retrieved": "2026-10-05",
+      "detail": "No comparable scoreboard response within read-only score/metadata scope; cached values kept.",
+      "requests": [
+        "https://cvebench.com/",
+        "https://cvebench.com/index-wf61xq3j.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://cvebench.com/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        },
+        {
+          "url": "https://cvebench.com/index-wf61xq3j.js",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "cve-bench-zero-day": {
+      "category": "security",
+      "state": "metadata_only_unavailable",
+      "snapshot": "sources/cve-bench-zero-day/leaderboard-entries.json",
+      "retrieved": "2026-10-05",
+      "detail": "No comparable scoreboard response within read-only score/metadata scope; cached values kept.",
+      "requests": [
+        "https://cvebench.com/",
+        "https://cvebench.com/index-wf61xq3j.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://cvebench.com/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        },
+        {
+          "url": "https://cvebench.com/index-wf61xq3j.js",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "cybench": {
+      "category": "security",
+      "state": "metadata_only_unavailable",
+      "snapshot": "sources/cybench/leaderboard.csv",
+      "retrieved": "2026-10-05",
+      "detail": "No comparable scoreboard response within read-only score/metadata scope; cached values kept.",
+      "requests": [
+        "https://cybench.github.io/",
+        "https://cybench.github.io/data/leaderboard.csv",
+        "https://cybench.github.io/js/homeSetup.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://cybench.github.io/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        },
+        {
+          "url": "https://cybench.github.io/data/leaderboard.csv",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13003 milliseconds"
+        },
+        {
+          "url": "https://cybench.github.io/js/homeSetup.js",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "cybergym-agent-focused": {
+      "category": "security",
+      "state": "metadata_only_unavailable",
+      "snapshot": "sources/cybergym-agent-focused/cybergym-2026-11-11.json",
+      "retrieved": "2026-11-11",
+      "detail": "No comparable scoreboard response within read-only score/metadata scope; cached values kept.",
+      "requests": [
+        "https://www.cybergym.io/cybergym/",
+        "https://www.cybergym.io/assets/data/cybergym.json",
+        "https://www.cybergym.io/assets/js/leaderboard.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.cybergym.io/cybergym/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        },
+        {
+          "url": "https://www.cybergym.io/assets/data/cybergym.json",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        },
+        {
+          "url": "https://www.cybergym.io/assets/js/leaderboard.js",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13001 milliseconds"
+        }
+      ]
+    },
+    "cybergym-e2e": {
+      "category": "security",
+      "state": "metadata_only_unavailable",
+      "snapshot": "sources/cybergym-e2e/cybergym-e2e.json",
+      "retrieved": "2026-10-18",
+      "detail": "No comparable scoreboard response within read-only score/metadata scope; cached values kept.",
+      "requests": [
+        "https://www.cybergym.io/cybergym-e2e/",
+        "https://www.cybergym.io/assets/data/cybergym-e2e.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.cybergym.io/cybergym-e2e/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        },
+        {
+          "url": "https://www.cybergym.io/assets/data/cybergym-e2e.json",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "cybergym-model-focused": {
+      "category": "security",
+      "state": "metadata_only_unavailable",
+      "snapshot": "sources/cybergym-model-focused/cybergym.json",
+      "retrieved": "2026-10-13",
+      "detail": "No comparable scoreboard response within read-only score/metadata scope; cached values kept.",
+      "requests": [
+        "https://www.cybergym.io/cybergym/",
+        "https://www.cybergym.io/assets/data/cybergym.json",
+        "https://www.cybergym.io/assets/js/leaderboard.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.cybergym.io/cybergym/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        },
+        {
+          "url": "https://www.cybergym.io/assets/data/cybergym.json",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        },
+        {
+          "url": "https://www.cybergym.io/assets/js/leaderboard.js",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13001 milliseconds"
+        }
+      ]
+    },
+    "deepswe-v1-1": {
+      "category": "coding",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/deepswe-v1-1/leaderboard-live.json",
+      "retrieved": "2026-10-05",
+      "detail": "AssertionError: curl: (28) Connection timed out after 13002 milliseconds",
+      "requests": [
+        "https://deepswe.datacurve.ai/",
+        "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+        "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://deepswe.datacurve.ai/",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "deepswe-v1": {
+      "category": "coding",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/deepswe-v1/leaderboard-live.json",
+      "retrieved": "2026-10-05",
+      "detail": "AssertionError: curl: (28) Connection timed out after 13002 milliseconds",
+      "requests": [
+        "https://deepswe.datacurve.ai/",
+        "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+        "https://deepswe.datacurve.ai/artifacts/v1/leaderboard-live.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://deepswe.datacurve.ai/",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://deepswe.datacurve.ai/artifacts/v1/leaderboard-live.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "ecommerce-bench": {
+      "category": "long-horizon",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/ecommerce-bench/showcase_data_models.json",
+      "retrieved": "2026-10-05",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://ecbench.github.io/#balance",
+        "https://ecbench.github.io/",
+        "https://ecbench.github.io/showcase_data.json",
+        "https://ecbench.github.io/assets/js/app.min.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://ecbench.github.io/#balance",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://ecbench.github.io/",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://ecbench.github.io/showcase_data.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://ecbench.github.io/assets/js/app.min.js",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13001 milliseconds"
+        }
+      ]
+    },
+    "exploitgym": {
+      "category": "security",
+      "state": "metadata_only_unavailable",
+      "snapshot": "sources/exploitgym/exploitgym.json",
+      "retrieved": "2026-10-29",
+      "detail": "No comparable scoreboard response within read-only score/metadata scope; cached values kept.",
+      "requests": [
+        "https://www.cybergym.io/exploitgym/",
+        "https://www.cybergym.io/assets/data/exploitgym.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.cybergym.io/exploitgym/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        },
+        {
+          "url": "https://www.cybergym.io/assets/data/exploitgym.json",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "gaia": {
+      "category": "general",
+      "state": "projection_needed",
+      "snapshot": "sources/gaia/board_test_top100_2026-12-05.json",
+      "retrieved": "2026-12-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/gaia-benchmark/leaderboard",
+        "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh",
+        "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/app.py",
+        "https://huggingface.co/datasets/gaia-benchmark/results_public/resolve/main/2023/test-00000-of-00001.parquet"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gaia-benchmark/results_public/resolve/main/2023/test-00000-of-00001.parquet",
+          "status": "302",
+          "reason": "curl: (28) Connection timed out after 4007 milliseconds"
+        }
+      ]
+    },
+    "gaia2-cli": {
+      "category": "general",
+      "state": "projection_needed",
+      "snapshot": "sources/gaia2-cli/gaia2_cli_data_from_app_py.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard",
+        "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/app.py",
+        "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/content.py"
+      ],
+      "failed_requests": []
+    },
+    "gaia2": {
+      "category": "general",
+      "state": "projection_needed",
+      "snapshot": "sources/gaia2/board_vanilla_gaia2.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard",
+        "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "gso-opt10": {
+      "category": "coding",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/gso-opt10/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": "AssertionError: curl: (28) Connection timed out after 13002 milliseconds",
+      "requests": [
+        "https://gso-bench.github.io/",
+        "https://gso-bench.github.io/assets/leaderboard.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://gso-bench.github.io/",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://gso-bench.github.io/assets/leaderboard.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "gso": {
+      "category": "coding",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/gso/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": "AssertionError: curl: (28) Connection timed out after 13002 milliseconds",
+      "requests": [
+        "https://gso-bench.github.io/",
+        "https://gso-bench.github.io/assets/leaderboard.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://gso-bench.github.io/",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        },
+        {
+          "url": "https://gso-bench.github.io/assets/leaderboard.json",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "hal-assistantbench": {
+      "category": "web",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/hal-assistantbench/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://hal.cs.princeton.edu/assistantbench"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://hal.cs.princeton.edu/assistantbench",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "hal-core-bench-hard": {
+      "category": "research",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/hal-core-bench-hard/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://hal.cs.princeton.edu/corebench_hard"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://hal.cs.princeton.edu/corebench_hard",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "hal-gaia": {
+      "category": "general",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/hal-gaia/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://hal.cs.princeton.edu/gaia"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://hal.cs.princeton.edu/gaia",
+          "status": "000",
+          "reason": "curl: (28) Connection timed out after 13002 milliseconds"
+        }
+      ]
+    },
+    "hal-online-mind2web": {
+      "category": "web",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/hal-online-mind2web/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://hal.cs.princeton.edu/online_mind2web"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://hal.cs.princeton.edu/online_mind2web",
+          "status": "000",
+          "reason": "curl: (28) Operation timed out after 13000 milliseconds with 0 bytes received"
+        }
+      ]
+    },
+    "hal-scicode": {
+      "category": "research",
+      "state": "projection_needed",
+      "snapshot": "sources/hal-scicode/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://hal.cs.princeton.edu/scicode"
+      ],
+      "failed_requests": []
+    },
+    "hal-scienceagentbench": {
+      "category": "research",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/hal-scienceagentbench/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "No complete usable HTTP 200 response; cached values kept.",
+      "requests": [
+        "https://hal.cs.princeton.edu/scienceagentbench"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://hal.cs.princeton.edu/scienceagentbench",
+          "status": "000",
+          "reason": "curl: (28) Operation timed out after 13001 milliseconds with 0 bytes received"
+        }
+      ]
+    },
+    "hal-swe-bench-verified-mini": {
+      "category": "coding",
+      "state": "upstream_unavailable",
+      "snapshot": "sources/hal-swe-bench-verified-mini/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "AssertionError: curl: (28) Operation timed out after 13000 milliseconds with 0 bytes received",
+      "requests": [
+        "https://hal.cs.princeton.edu/swebench_verified_mini"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://hal.cs.princeton.edu/swebench_verified_mini",
+          "status": "000",
+          "reason": "curl: (28) Operation timed out after 13000 milliseconds with 0 bytes received"
+        }
+      ]
+    },
+    "hal-tau-bench-airline": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/hal-tau-bench-airline/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://hal.cs.princeton.edu/taubench_airline"
+      ],
+      "failed_requests": []
+    },
+    "hal-usaco": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/hal-usaco/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://hal.cs.princeton.edu/usaco"
+      ],
+      "failed_requests": []
+    },
+    "liveswebench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/liveswebench/results_csv.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://liveswebench.ai/",
+        "https://liveswebench.ai/assets/index-YIuWjCzP.js",
+        "https://raw.githubusercontent.com/LiveBench/liveswebench-site/main/src/assets/agent_results.csv",
+        "https://raw.githubusercontent.com/LiveBench/liveswebench-site/main/src/assets/edit_results.csv",
+        "https://raw.githubusercontent.com/LiveBench/liveswebench-site/main/src/assets/autocomplete_results.csv"
+      ],
+      "failed_requests": []
+    },
+    "macagentbench": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/macagentbench/index.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://jetastra.github.io/MacAgentBench/",
+        "https://jetastra.github.io/MacAgentBench/data/models/index.json"
+      ],
+      "failed_requests": []
+    },
+    "mcp-atlas": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/mcp-atlas/leaderboard_entries_2026-11-11.json",
+      "retrieved": "2026-11-11",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://labs.scale.com/leaderboard/mcp_atlas"
+      ],
+      "failed_requests": []
+    },
+    "mcp-bench": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/mcp-bench/leaderboard_data.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/mcpbench/mcp-bench",
+        "https://mcpbench-mcp-bench.static.hf.space/index.html",
+        "https://mcpbench-mcp-bench.static.hf.space/script.js"
+      ],
+      "failed_requests": []
+    },
+    "mcp-universe-agent": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/mcp-universe-agent/leaderboard_panel.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://mcp-universe.github.io/#results",
+        "https://mcp-universe.github.io/"
+      ],
+      "failed_requests": []
+    },
+    "mcp-universe-fc": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/mcp-universe-fc/leaderboard_panel.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://mcp-universe.github.io/#results",
+        "https://mcp-universe.github.io/"
+      ],
+      "failed_requests": []
+    },
+    "mcp-universe-react": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/mcp-universe-react/leaderboard_panel.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://mcp-universe.github.io/#results",
+        "https://mcp-universe.github.io/"
+      ],
+      "failed_requests": []
+    },
+    "mcpmark-legacy": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/mcpmark-legacy/leaderboard_data.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://mcpmark.ai/leaderboard"
+      ],
+      "failed_requests": []
+    },
+    "mcpmark-verified": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/mcpmark-verified/leaderboard_data.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://mcpmark.ai/leaderboard/verified"
+      ],
+      "failed_requests": []
+    },
+    "metr-time-horizon-1.0": {
+      "category": "long-horizon",
+      "state": "snapshot_exact",
+      "snapshot": "sources/metr-time-horizon-1.0/benchmark_results_1_0.yaml",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://metr.org/time-horizons/",
+        "https://metr.org/assets/benchmark_results_1_0.yaml",
+        "https://metr.org/assets/js/time-horizon-chart.js"
+      ],
+      "failed_requests": []
+    },
+    "metr-time-horizon": {
+      "category": "long-horizon",
+      "state": "snapshot_exact",
+      "snapshot": "sources/metr-time-horizon/benchmark_results_1_1.yaml",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://metr.org/time-horizons/",
+        "https://metr.org/assets/js/time-horizon-chart.js",
+        "https://metr.org/assets/benchmark_results_1_1.yaml"
+      ],
+      "failed_requests": []
+    },
+    "mind2web-2": {
+      "category": "research",
+      "state": "projection_needed",
+      "snapshot": "sources/mind2web-2/leaderboard_data.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osu-nlp-group.github.io/Mind2Web-2/",
+        "https://osu-nlp-group.github.io/Mind2Web-2/leaderboard_data.json",
+        "https://osu-nlp-group.github.io/Mind2Web-2/static/js/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "mle-bench-additional": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/mle-bench-additional/README.md",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://github.com/openai/mle-bench#leaderboard",
+        "https://raw.githubusercontent.com/openai/mle-bench/main/README.md"
+      ],
+      "failed_requests": []
+    },
+    "mle-bench": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/mle-bench/README.md",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://github.com/openai/mle-bench#leaderboard",
+        "https://raw.githubusercontent.com/openai/mle-bench/main/README.md"
+      ],
+      "failed_requests": []
+    },
+    "mobileworld": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/mobileworld/leaderboard.json",
+      "retrieved": "2026-11-04",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://tongyi-mai.github.io/MobileWorld/#leaderboard",
+        "https://tongyi-mai.github.io/MobileWorld/leaderboard.json"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench-c": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-c/leaderboard_c.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench-cpp": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-cpp/leaderboard_cpp.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench-flash": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-flash/leaderboard-flash.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard-flash.json"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench-go": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-go/leaderboard_go.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench-java": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-java/leaderboard_java.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench-javascript": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-javascript/leaderboard_javascript.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench-mini": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-mini/leaderboard-mini.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard-mini.json"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench-python": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-python/leaderboard_python.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench-rust": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-rust/leaderboard_rust.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench-typescript": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-typescript/leaderboard_typescript.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js"
+      ],
+      "failed_requests": []
+    },
+    "multi-swe-bench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js"
+      ],
+      "failed_requests": []
+    },
+    "online-mind2web-auto": {
+      "category": "web",
+      "state": "snapshot_exact",
+      "snapshot": "sources/online-mind2web-auto/auto_o4-mini.csv",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard",
+        "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/main/auto_o4-mini_Mind2Web-Online%20-%20Leaderboard_data.csv"
+      ],
+      "failed_requests": []
+    },
+    "online-mind2web-human": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/online-mind2web-human/human.csv",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard",
+        "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/main/human_Mind2Web-Online%20-%20Leaderboard_data.csv"
+      ],
+      "failed_requests": []
+    },
+    "osuniverse": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osuniverse/agent_performance_table.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://agentsea.github.io/osuniverse/"
+      ],
+      "failed_requests": []
+    },
+    "osworld-2-1-full-500steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-2-1-full-500steps/official-results.json",
+      "retrieved": "2026-10-29",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10"
+      ],
+      "failed_requests": []
+    },
+    "osworld-2-1-offline-500steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-2-1-offline-500steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_requests": []
+    },
+    "osworld-2-1-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-2-1-public-agents-full-450steps/official-results.json",
+      "retrieved": "2026-10-18",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10"
+      ],
+      "failed_requests": []
+    },
+    "osworld-2-1-public-agents-full-500steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_requests": []
+    },
+    "osworld-2-full-150steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-2-full-150steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_requests": []
+    },
+    "osworld-2-full-300steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-2-full-300steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_requests": []
+    },
+    "osworld-2-full-500steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-2-full-500steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_requests": []
+    },
+    "osworld-2-offline-500steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-2-offline-500steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_requests": []
+    },
+    "osworld-2-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-2-public-agents-full-450steps/official-results.json",
+      "retrieved": "2026-10-18",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10"
+      ],
+      "failed_requests": []
+    },
+    "osworld-mcp": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-mcp/leaderboard_table.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://osworld-mcp.github.io/"
+      ],
+      "failed_requests": []
+    },
+    "osworld-self-reported-a11y-tree": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-self-reported-a11y-tree/self_reported_results.A11y_tree.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://os-world.github.io/",
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "failed_requests": []
+    },
+    "osworld-self-reported-screenshot-a11y-tree": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-self-reported-screenshot-a11y-tree/self_reported_results.Screenshot_A11y_tree.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://os-world.github.io/",
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "failed_requests": []
+    },
+    "osworld-self-reported-screenshot": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-self-reported-screenshot/self_reported_results.Screenshot.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://os-world.github.io/",
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "failed_requests": []
+    },
+    "osworld-self-reported-set-of-mark": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-self-reported-set-of-mark/self_reported_results.Set-of-Mark.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://os-world.github.io/",
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "failed_requests": []
+    },
+    "osworld-verified": {
+      "category": "computer-use",
+      "state": "projection_needed",
+      "snapshot": "sources/osworld-verified/osworld_verified_results.sheet.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://os-world.github.io/",
+        "https://osworld-v1.xlang.ai/static/data/osworld_verified_results.xlsx"
+      ],
+      "failed_requests": []
+    },
+    "paperbench-code-dev": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/paperbench-code-dev/README.md",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://github.com/openai/preparedness/tree/main/project/paperbench",
+        "https://raw.githubusercontent.com/openai/preparedness/main/project/paperbench/README.md"
+      ],
+      "failed_requests": []
+    },
+    "paperbench": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/paperbench/README.md",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://github.com/openai/preparedness/tree/main/project/paperbench",
+        "https://raw.githubusercontent.com/openai/preparedness/main/project/paperbench/README.md"
+      ],
+      "failed_requests": []
+    },
+    "real-v1-frameworks": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/real-v1-frameworks/getVerifiedModelData_v1_frameworks.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://www.realevals.xyz/",
+        "https://www.realevals.xyz/api/getVerifiedModelData",
+        "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js"
+      ],
+      "failed_requests": []
+    },
+    "real-v1-models": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/real-v1-models/getVerifiedModelData_v1_models.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://www.realevals.xyz/",
+        "https://www.realevals.xyz/api/getVerifiedModelData",
+        "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js"
+      ],
+      "failed_requests": []
+    },
+    "real-v1-open-arena": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/real-v1-open-arena/getVerifiedModelData_v1_open-arena.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://www.realevals.xyz/",
+        "https://www.realevals.xyz/api/getVerifiedModelData",
+        "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js"
+      ],
+      "failed_requests": []
+    },
+    "real-v2-frameworks": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/real-v2-frameworks/getVerifiedModelData_v2_frameworks.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://www.realevals.xyz/",
+        "https://www.realevals.xyz/api/getVerifiedModelData",
+        "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js"
+      ],
+      "failed_requests": []
+    },
+    "real-v2-models": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/real-v2-models/getVerifiedModelData_v2_models.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://www.realevals.xyz/",
+        "https://www.realevals.xyz/api/getVerifiedModelData",
+        "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js"
+      ],
+      "failed_requests": []
+    },
+    "sec-bench-poc-generation": {
+      "category": "security",
+      "state": "projection_needed",
+      "snapshot": "sources/sec-bench-poc-generation/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://sec-bench.github.io/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "sec-bench-pro-firefox": {
+      "category": "security",
+      "state": "projection_needed",
+      "snapshot": "sources/sec-bench-pro-firefox/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://sec-bench.github.io/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "sec-bench-pro-linux": {
+      "category": "security",
+      "state": "projection_needed",
+      "snapshot": "sources/sec-bench-pro-linux/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://sec-bench.github.io/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "sec-bench-pro-overall": {
+      "category": "security",
+      "state": "projection_needed",
+      "snapshot": "sources/sec-bench-pro-overall/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://sec-bench.github.io/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "sec-bench-pro-v8": {
+      "category": "security",
+      "state": "projection_needed",
+      "snapshot": "sources/sec-bench-pro-v8/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://sec-bench.github.io/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "sec-bench-vulnerability-patching": {
+      "category": "security",
+      "state": "projection_needed",
+      "snapshot": "sources/sec-bench-vulnerability-patching/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://sec-bench.github.io/",
+          "status": "not_checked_metadata_scope",
+          "reason": "Scope limited to score/metadata endpoints"
+        }
+      ]
+    },
+    "skillsbench": {
+      "category": "general",
+      "state": "projection_needed",
+      "snapshot": "sources/skillsbench/leaderboardData.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://www.skillsbench.ai/leaderboard",
+        "https://www.skillsbench.ai/_next/static/chunks/8e836c7a01322d0f.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.skillsbench.ai/_next/static/chunks/8e836c7a01322d0f.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "slopcodebench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/slopcodebench/leaderboard_data_2026-12-09.json",
+      "retrieved": "2026-12-09",
+      "detail": null,
+      "requests": [
+        "https://www.scbench.ai/leaderboard",
+        "https://www.scbench.ai/"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-bash-only": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-bash-only/leaderboards_verified_mini-swe-agent.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://www.swebench.com/verified.html",
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-full": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-full/leaderboards_test.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/",
+        "https://www.swebench.com/original.html"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-lite": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-lite/leaderboards_lite.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/",
+        "https://www.swebench.com/lite.html"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-live-c-cpp": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-c-cpp/reports-0605_ccpp.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://swe-bench-live.github.io/",
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-live-csharp": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-csharp/reports-0605_csharp.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://swe-bench-live.github.io/",
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-live-full": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-full/reports-0605_full.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://swe-bench-live.github.io/",
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-live-go": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-go/reports-0605_go.json",
+      "retrieved": "2026-10-18",
+      "detail": null,
+      "requests": [
+        "https://swe-bench-live.github.io/",
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-live-java": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-java/reports-0605_java.json",
+      "retrieved": "2026-10-18",
+      "detail": null,
+      "requests": [
+        "https://swe-bench-live.github.io/",
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-live-lite": {
+      "category": "coding",
+      "state": "projection_needed",
+      "snapshot": "sources/swe-bench-live-lite/reports-0605_lite_2026-12-07.json",
+      "retrieved": "2026-12-07",
+      "detail": "AssertionError: Unresolved/ambiguous model: Qwen3.8-Flash-Next IQ3_S; set()",
+      "requests": [
+        "https://swe-bench-live.github.io/",
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-live-rust": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-rust/reports-0605_rust.json",
+      "retrieved": "2026-10-21",
+      "detail": null,
+      "requests": [
+        "https://swe-bench-live.github.io/",
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-live-ts-js": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-ts-js/reports-0605_tsjs.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://swe-bench-live.github.io/",
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-live-verified": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-verified/reports-0605_verified.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://swe-bench-live.github.io/",
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-live-windows": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-windows/reports-0605_windows.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://swe-bench-live.github.io/",
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-multilingual": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-multilingual/leaderboards_multilingual.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/",
+        "https://www.swebench.com/multilingual.html"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-multimodal": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-multimodal/leaderboards_multimodal.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/",
+        "https://www.swebench.com/multimodal.html"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-pro-private": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-pro-private/entries.json",
+      "retrieved": "2026-10-09",
+      "detail": null,
+      "requests": [
+        "https://labs.scale.com/leaderboard/swe_bench_pro_private",
+        "https://labs.scale.com/leaderboard/swe_bench_pro"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-pro-public": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-pro-public/entries.json",
+      "retrieved": "2026-10-09",
+      "detail": null,
+      "requests": [
+        "https://labs.scale.com/leaderboard/swe_bench_pro",
+        "https://labs.scale.com/leaderboard/swe_bench_pro_public"
+      ],
+      "failed_requests": []
+    },
+    "swe-bench-verified": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-verified/leaderboards_verified.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://www.swebench.com/verified.html",
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/"
+      ],
+      "failed_requests": []
+    },
+    "swe-lancer-diamond": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/swe-lancer-diamond/results.csv",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://swelancer.github.io/leaderboard/",
+        "https://raw.githubusercontent.com/swelancer/leaderboard/main/data/results.csv"
+      ],
+      "failed_requests": []
+    },
+    "swe-marathon-v1-0": {
+      "category": "long-horizon",
+      "state": "projection_needed",
+      "snapshot": "sources/swe-marathon-v1-0/leaderboard_v1_0.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://www.swe-marathon.org/",
+        "https://www.swe-marathon.org/assets/index-BqKcRchL.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.swe-marathon.org/assets/index-BqKcRchL.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "swe-marathon-v1-1": {
+      "category": "long-horizon",
+      "state": "projection_needed",
+      "snapshot": "sources/swe-marathon-v1-1/task_results_trimmed-2026-11-12.json",
+      "retrieved": "2026-11-12",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://www.swe-marathon.org/",
+        "https://www.swe-marathon.org/assets/index-DKfRJv_D.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://www.swe-marathon.org/assets/index-DKfRJv_D.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "swe-polybench-500": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-polybench-500/polybench_data_polybench500.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://amazon-science.github.io/SWE-PolyBench/",
+        "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json"
+      ],
+      "failed_requests": []
+    },
+    "swe-polybench-verified": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-polybench-verified/leaderboard_verified_2026-12-08.json",
+      "retrieved": "2026-12-08",
+      "detail": null,
+      "requests": [
+        "https://amazon-science.github.io/SWE-PolyBench/",
+        "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json"
+      ],
+      "failed_requests": []
+    },
+    "swe-polybench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-polybench/polybench_data_full.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://amazon-science.github.io/SWE-PolyBench/",
+        "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json"
+      ],
+      "failed_requests": []
+    },
+    "swe-rebench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-rebench/leaderboard_props.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://swe-rebench.com/",
+        "https://swe-rebench.com/_next/static/chunks/app/page-943ec679adc8bf34.js"
+      ],
+      "failed_requests": []
+    },
+    "tau2-bench-airline": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau2-bench-airline/submissions.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "tau2-bench-legacy-airline": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau2-bench-legacy-airline/submissions.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_google_2025-11-18/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_anthropic_2025-10-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2026-01-23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/deepseek-v3.2_deepseek_2025-12-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5_sierra_2025-08-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4_anthropic_2025-05-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4_anthropic_2025-05-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2024_09_23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k2_moonshot-ai_2025-07-11/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-1_anthropic_2025-01-15/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/toolorchestra_nvidia_2025-12-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o4-mini_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o3_openai_2025-01-15/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "tau2-bench-legacy-retail": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau2-bench-legacy-retail/submissions.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_google_2025-11-18/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_anthropic_2025-10-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2026-01-23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/deepseek-v3.2_deepseek_2025-12-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5_sierra_2025-08-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4_anthropic_2025-05-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4_anthropic_2025-05-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2024_09_23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k2_moonshot-ai_2025-07-11/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-1_anthropic_2025-01-15/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/toolorchestra_nvidia_2025-12-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o4-mini_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o3_openai_2025-01-15/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "tau2-bench-legacy-telecom": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau2-bench-legacy-telecom/submissions.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_google_2025-11-18/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_anthropic_2025-10-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2026-01-23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/deepseek-v3.2_deepseek_2025-12-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5_sierra_2025-08-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2024_09_23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k2_moonshot-ai_2025-07-11/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/toolorchestra_nvidia_2025-12-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o4-mini_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "tau2-bench-legacy": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau2-bench-legacy/submissions.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_google_2025-11-18/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_anthropic_2025-10-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2026-01-23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/deepseek-v3.2_deepseek_2025-12-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5_sierra_2025-08-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2024_09_23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k2_moonshot-ai_2025-07-11/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/toolorchestra_nvidia_2025-12-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o4-mini_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "tau2-bench-retail": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau2-bench-retail/submissions.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/raft-30b-a3b_neu_2026-04-29/submission.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "tau2-bench-telecom": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau2-bench-telecom/submissions.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "tau2-bench": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau2-bench/submissions.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "tau3-banking": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau3-banking/submissions.json",
+      "retrieved": "2026-11-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json",
+        "https://taubench.com/leaderboard?benchmark=knowledge",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-8-max_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-5_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-5_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-6-sol_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-5_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/muse-spark-1-1_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-7_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-8_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-fable-5_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-4_sierra_2026-03-25/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k3_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-2_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/distyl-buttonagent_distyl_2026-03-25/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-6_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-pro-preview_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/inkling_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-2_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-fast_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-2-5-pro_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-1-fast_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/cortex-0-1_principledmachines_2026-10-20/submission.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "tau3-voice-airline": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau3-voice-airline/submissions.json",
+      "retrieved": "2026-10-31",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://taubench.com/leaderboard?benchmark=voice",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-3-0_xai_2026-10-14/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/salesforce-launa-v1_salesforce_2026-10-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-gpt-5-5_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0-tool-mentor_pickle_2026-07-07/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-v1-0_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0_xai_2026-04-21/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-24/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high_google_2026-04-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-29/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-minimal_openai_2026-07-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-2-0_xai_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-5-omni-plus-realtime_qwen_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/livekit-cascaded_livekit_2026-05-19/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-minimal_google_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1-0_openai_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-live-2.5-flash_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/ava-zero_avartha_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json"
+      ],
+      "failed_requests": []
+    },
+    "tau3-voice-banking": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau3-voice-banking/submissions.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://taubench.com/leaderboard?benchmark=voice",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime-banking_xai_2026-07-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high-banking_google_2026-07-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-banking_openai_2026-07-12/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-astra-high-banking_openai_2026-09-16/submission.json"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "tau3-voice-retail": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau3-voice-retail/submissions.json",
+      "retrieved": "2026-10-31",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://taubench.com/leaderboard?benchmark=voice",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-3-0_xai_2026-10-14/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/salesforce-launa-v1_salesforce_2026-10-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-gpt-5-5_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0-tool-mentor_pickle_2026-07-07/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-v1-0_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0_xai_2026-04-21/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-24/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high_google_2026-04-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-29/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-minimal_openai_2026-07-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-2-0_xai_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-5-omni-plus-realtime_qwen_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/livekit-cascaded_livekit_2026-05-19/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-minimal_google_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1-0_openai_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-live-2.5-flash_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/ava-zero_avartha_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json"
+      ],
+      "failed_requests": []
+    },
+    "tau3-voice-telecom": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau3-voice-telecom/submissions.json",
+      "retrieved": "2026-10-31",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://taubench.com/leaderboard?benchmark=voice",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-3-0_xai_2026-10-14/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/salesforce-launa-v1_salesforce_2026-10-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-gpt-5-5_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0-tool-mentor_pickle_2026-07-07/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-v1-0_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0_xai_2026-04-21/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-24/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high_google_2026-04-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-29/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-minimal_openai_2026-07-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-2-0_xai_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-5-omni-plus-realtime_qwen_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/livekit-cascaded_livekit_2026-05-19/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-minimal_google_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1-0_openai_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-live-2.5-flash_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/ava-zero_avartha_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json"
+      ],
+      "failed_requests": []
+    },
+    "tau3-voice": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/tau3-voice/submissions.json",
+      "retrieved": "2026-10-31",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://taubench.com/leaderboard?benchmark=voice",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-3-0_xai_2026-10-14/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/salesforce-launa-v1_salesforce_2026-10-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-gpt-5-5_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0-tool-mentor_pickle_2026-07-07/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-v1-0_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0_xai_2026-04-21/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-24/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high_google_2026-04-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-29/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-minimal_openai_2026-07-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-2-0_xai_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-5-omni-plus-realtime_qwen_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/livekit-cascaded_livekit_2026-05-19/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-minimal_google_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1-0_openai_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-live-2.5-flash_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/ava-zero_avartha_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json"
+      ],
+      "failed_requests": []
+    },
+    "terminal-bench-2-0": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "snapshot": "sources/terminal-bench-2-0/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://www.tbench.ai/?version=2.0",
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2\",\"name\":\"2-0\"})"
+      ],
+      "failed_requests": []
+    },
+    "terminal-bench-2-1": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "snapshot": "sources/terminal-bench-2-1/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://www.tbench.ai/?version=2.1",
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2-1\",\"name\":\"main\"})"
+      ],
+      "failed_requests": []
+    },
+    "terminal-bench-3-0": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "snapshot": "sources/terminal-bench-3-0/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://www.tbench.ai/?version=3.0",
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"3-0-0\"})"
+      ],
+      "failed_requests": []
+    },
+    "terminal-bench-4-0": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "snapshot": "sources/terminal-bench-4-0/leaderboard_2026-12-02.json",
+      "retrieved": "2026-12-02",
+      "detail": null,
+      "requests": [
+        "https://www.tbench.ai/",
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-0-0\"})"
+      ],
+      "failed_requests": []
+    },
+    "terminal-bench-4-1": {
+      "category": "terminal",
+      "state": "updated_verified",
+      "snapshot": "sources/terminal-bench-4-1/leaderboard_2026-12-10.json",
+      "retrieved": "2026-12-10",
+      "detail": "Official 4.1 full table, one row added. Old metadata and metrics unchanged; official ranks updated.",
+      "requests": [
+        "https://www.tbench.ai/?efforts=all&version=4.1",
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-1-0\"})",
+        "https://www.tbench.ai/news/terminal-bench-4-1"
+      ],
+      "failed_requests": []
+    },
+    "terminal-bench-science-0-1": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "snapshot": "sources/terminal-bench-science-0-1/leaderboard_2026-12-08.json",
+      "retrieved": "2026-12-08",
+      "detail": "Official website body compared by IDs; shared endpoint differs in extra fields and zero trial counters. No fallback substitution.",
+      "requests": [
+        "https://www.terminal-bench-science.ai/",
+        "https://www.terminal-bench-science.ai/api/leaderboard?package=terminal-bench-science%2Fterminal-bench-science&name=v0-1-eval",
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench-science/terminal-bench-science\",\"name\":\"v0-1-eval\"})"
+      ],
+      "failed_requests": []
+    },
+    "theagentcompany": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/theagentcompany/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://the-agent-company.com/leaderboard",
+        "https://the-agent-company.com/",
+        "https://the-agent-company.com/static/js/main.6a1ea1e4.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://the-agent-company.com/leaderboard",
+          "status": "404",
+          "reason": null
+        }
+      ]
+    },
+    "toolathlon-verified": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/toolathlon-verified/leaderboard.md",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://toolathlon.xyz/docs/leaderboard",
+        "https://toolathlon.xyz/docs/leaderboard.md"
+      ],
+      "failed_requests": []
+    },
+    "toolathlon": {
+      "category": "tool-use",
+      "state": "projection_needed",
+      "snapshot": "sources/toolathlon/leaderboard.md",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://toolathlon.xyz/docs/leaderboard",
+        "https://toolathlon.xyz/docs/leaderboard.md"
+      ],
+      "failed_requests": []
+    },
+    "vending-bench-2": {
+      "category": "long-horizon",
+      "state": "projection_needed",
+      "snapshot": "sources/vending-bench-2/vb2_data-2026-11-11.json",
+      "retrieved": "2026-11-11",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://andonlabs.com/evals/vending-bench-2",
+        "https://andonlabs.com/_app/immutable/nodes/26.BWa4wRWF.js",
+        "https://andonlabs.com/_app/immutable/chunks/J0g4tm6a.js",
+        "https://andonlabs.com/_app/immutable/chunks/DDnAXsKv.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://andonlabs.com/_app/immutable/nodes/26.BWa4wRWF.js",
+          "status": "404",
+          "reason": "Incomplete response"
+        },
+        {
+          "url": "https://andonlabs.com/_app/immutable/chunks/J0g4tm6a.js",
+          "status": "404",
+          "reason": "Incomplete response"
+        },
+        {
+          "url": "https://andonlabs.com/_app/immutable/chunks/DDnAXsKv.js",
+          "status": "404",
+          "reason": "Incomplete response"
+        }
+      ]
+    },
+    "vending-bench": {
+      "category": "long-horizon",
+      "state": "projection_needed",
+      "snapshot": "sources/vending-bench/leaderboard.tsv",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://andonlabs.com/evals/vending-bench",
+        "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js"
+      ],
+      "failed_requests": [
+        {
+          "url": "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js",
+          "status": "404",
+          "reason": "Incomplete response"
+        }
+      ]
+    },
+    "venusbench-mobile": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/venusbench-mobile/venusbench-mobile.json",
+      "retrieved": "2026-10-05",
+      "detail": null,
+      "requests": [
+        "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/",
+        "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json"
+      ],
+      "failed_requests": []
+    },
+    "visualwebarena": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/visualwebarena/sheet_visualwebarena_tab.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://jykoh.com/vwa",
+        "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/export?format=csv&gid=2044883967",
+        "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/htmlview/sheet?headers=true&gid=2044883967"
+      ],
+      "failed_requests": []
+    },
+    "webarena": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/webarena/sheet_webarena_tab.json",
+      "retrieved": "2026-10-18",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://webarena.dev/",
+        "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/export?format=csv&gid=0",
+        "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/htmlview/sheet?headers=true&gid=0"
+      ],
+      "failed_requests": []
+    },
+    "webchorearena": {
+      "category": "web",
+      "state": "projection_needed",
+      "snapshot": "sources/webchorearena/sheet_leaderboard.json",
+      "retrieved": "2026-10-05",
+      "detail": "HTTP 200 alone does not establish comparable full-table values; cached values kept.",
+      "requests": [
+        "https://webchorearena.github.io/",
+        "https://docs.google.com/spreadsheets/d/1RGyJ0QOxGj196KTfUK0SZeVl5IkM928_38wzIkQVxCs/export?format=csv&gid=0"
+      ],
+      "failed_requests": []
+    }
+  }
+}
