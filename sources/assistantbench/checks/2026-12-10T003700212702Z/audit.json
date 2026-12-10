@@ -1,0 +1,43 @@
+{
+  "id": "assistantbench",
+  "checked": "2026-12-10",
+  "checked_at": "2026-12-10T00:37:00.212702+00:00",
+  "status": "unavailable",
+  "refresh": {
+    "status": "unavailable",
+    "checked": "2026-12-10",
+    "last_successful_check": "2026-10-09",
+    "runtime_stage": "RUNTIME_ERROR",
+    "reason_ja": "公式Spaceが RUNTIME_ERROR のため、保存データを表示しています。",
+    "audit": "sources/assistantbench/checks/2026-12-10T003700212702Z/audit.json"
+  },
+  "old_rows": 184,
+  "rows": 184,
+  "previous_data_retrieved": "2026-10-05",
+  "data_retrieved_after": "2026-10-05",
+  "source_snapshot": "sources/assistantbench/board_test.json",
+  "sources": [
+    {
+      "url": "https://huggingface.co/api/spaces/AssistantBench/leaderboard",
+      "method": "GET",
+      "status": 200,
+      "final_url": "https://huggingface.co/api/spaces/AssistantBench/leaderboard",
+      "bytes": 3238,
+      "sha256": "464b5913a666a4b52429f28bcfca069517c37289f4130013b9efeab3339198d0",
+      "snapshot": "sources/assistantbench/checks/2026-12-10T003700212702Z/assistantbench-space.json"
+    },
+    {
+      "url": "https://assistantbench-leaderboard.hf.space/config",
+      "skipped": true,
+      "reason": "公式Spaceが RUNTIME_ERROR のため、保存データを表示しています。"
+    }
+  ],
+  "previous_success_evidence": null,
+  "scope": {
+    "split": "test",
+    "tasks": 181,
+    "metric": "Accuracy",
+    "unit": "%",
+    "reviewed_space_revision": "6309f9b4d23c6ecdffb3964188574d092093b66e"
+  }
+}
