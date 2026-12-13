@@ -1,0 +1,2636 @@
+{
+  "checked": "2026-12-13",
+  "checked_utc": "2026-12-13T00:21:51.654303+00:00",
+  "base": "77f5e37df6e0ecf97e9dd8512248035e162358e9",
+  "groups": 349,
+  "http_200": 327,
+  "categories": {
+    "coding": {
+      "snapshot_exact": 9,
+      "same_complete_projection": 39,
+      "acquisition_failed": 1,
+      "comparison_unverified": 1
+    },
+    "computer-use": {
+      "snapshot_exact": 3,
+      "comparison_unverified": 19
+    },
+    "tool-use": {
+      "acquisition_failed": 5,
+      "comparison_unverified": 26,
+      "snapshot_exact": 1
+    },
+    "web": {
+      "official_space_runtime_error": 1,
+      "comparison_unverified": 20,
+      "acquisition_failed": 1,
+      "snapshot_exact": 1
+    },
+    "research": {
+      "comparison_unverified": 4,
+      "acquisition_failed": 1,
+      "snapshot_exact": 4
+    },
+    "security": {
+      "comparison_unverified": 11,
+      "snapshot_exact": 2
+    },
+    "long-horizon": {
+      "comparison_unverified": 5,
+      "snapshot_exact": 2
+    },
+    "general": {
+      "comparison_unverified": 5
+    },
+    "terminal": {
+      "same_complete_projection": 4,
+      "snapshot_exact": 1,
+      "updated_same_board": 1
+    }
+  },
+  "tables": {
+    "aider-code-editing": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/aider-code-editing/edit_leaderboard.yml",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/edit_leaderboard.yml",
+        "https://aider.chat/docs/leaderboards/edit.html"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/edit_leaderboard.yml"
+      }
+    },
+    "aider-polyglot": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/aider-polyglot/polyglot_leaderboard.yml",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/polyglot_leaderboard.yml",
+        "https://aider.chat/docs/leaderboards/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/polyglot_leaderboard.yml"
+      }
+    },
+    "aider-refactoring": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/aider-refactoring/refactor_leaderboard.yml",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/refactor_leaderboard.yml",
+        "https://aider.chat/docs/leaderboards/refactor.html"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/refactor_leaderboard.yml"
+      }
+    },
+    "algotune": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/algotune/leaderboard_table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://algotune.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "androidworld-mobileminiwob": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/androidworld-mobileminiwob/androidworld_gid1078963525.csv",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=1078963525",
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=1078963525#gid=1078963525"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=1078963525"
+      }
+    },
+    "androidworld": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/androidworld/androidworld_gid0.csv",
+      "retrieved": "2026-11-12",
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=0",
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=0#gid=0"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "apex-agents-corporate-lawyer": {
+      "category": "tool-use",
+      "state": "acquisition_failed",
+      "snapshot": "sources/apex-agents-corporate-lawyer/leaderboard_data_2026-12-09.json",
+      "retrieved": "2026-12-09",
+      "requests": [
+        "https://www.mercor.com/apex/apex-agents-leaderboard/corporate-lawyer-agent/",
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1"
+      ],
+      "failed_status": {
+        "https://www.mercor.com/apex/apex-agents-leaderboard/corporate-lawyer-agent/": "403",
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1": "403"
+      },
+      "detail": {}
+    },
+    "apex-agents-investment-banking": {
+      "category": "tool-use",
+      "state": "acquisition_failed",
+      "snapshot": "sources/apex-agents-investment-banking/leaderboard_data_2026-12-09.json",
+      "retrieved": "2026-12-09",
+      "requests": [
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+        "https://www.mercor.com/apex/apex-agents-leaderboard/investment-banking-analyst-agent/"
+      ],
+      "failed_status": {
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1": "403",
+        "https://www.mercor.com/apex/apex-agents-leaderboard/investment-banking-analyst-agent/": "403"
+      },
+      "detail": {}
+    },
+    "apex-agents-management-consultant": {
+      "category": "tool-use",
+      "state": "acquisition_failed",
+      "snapshot": "sources/apex-agents-management-consultant/leaderboard_data_2026-12-09.json",
+      "retrieved": "2026-12-09",
+      "requests": [
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+        "https://www.mercor.com/apex/apex-agents-leaderboard/management-consultant-agent/"
+      ],
+      "failed_status": {
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1": "403",
+        "https://www.mercor.com/apex/apex-agents-leaderboard/management-consultant-agent/": "403"
+      },
+      "detail": {}
+    },
+    "apex-agents": {
+      "category": "tool-use",
+      "state": "acquisition_failed",
+      "snapshot": "sources/apex-agents/leaderboard_data_2026-12-09.json",
+      "retrieved": "2026-12-09",
+      "requests": [
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+        "https://www.mercor.com/apex/apex-agents-leaderboard/"
+      ],
+      "failed_status": {
+        "https://www.mercor.com/blog/introducing-apex-agents-1-1": "403",
+        "https://www.mercor.com/apex/apex-agents-leaderboard/": "403"
+      },
+      "detail": {}
+    },
+    "appworld-test-challenge": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/appworld-test-challenge/leaderboard.json",
+      "retrieved": "2026-11-05",
+      "requests": [
+        "https://appworld.dev/appworld/leaderboard",
+        "https://appworld.dev/appworld/leaderboard.json"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "appworld-test-normal": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/appworld-test-normal/leaderboard.json",
+      "retrieved": "2026-11-05",
+      "requests": [
+        "https://appworld.dev/appworld/leaderboard",
+        "https://appworld.dev/appworld/leaderboard.json"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "assistantbench": {
+      "category": "web",
+      "state": "official_space_runtime_error",
+      "snapshot": "sources/assistantbench/board_test.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/api/spaces/AssistantBench/leaderboard"
+      ],
+      "failed_status": {},
+      "detail": {
+        "last_successful_check": "2026-10-09",
+        "state_endpoint_status": 200
+      }
+    },
+    "bearcubs": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/bearcubs/bear_cubs_leaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/bear-cubs/bear-cubs.github.io/main/src/data/bear_cubs_leaderboard.ts",
+        "https://bear-cubs.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "bfcl-v4": {
+      "category": "tool-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/bfcl-v4/data_overall.csv",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://gorilla.cs.berkeley.edu/leaderboard.html",
+        "https://gorilla.cs.berkeley.edu/index_main.js",
+        "https://gorilla.cs.berkeley.edu/data_overall.csv"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://gorilla.cs.berkeley.edu/data_overall.csv"
+      }
+    },
+    "browsecomp-kaggle": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/browsecomp-kaggle/GetBenchmarkLeaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmarkLeaderboard",
+        "https://www.kaggle.com/benchmarks/openai/browsecomp"
+      ],
+      "failed_status": {
+        "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmarkLeaderboard": "400"
+      },
+      "detail": {}
+    },
+    "browsecomp-plus": {
+      "category": "research",
+      "state": "comparison_unverified",
+      "snapshot": "sources/browsecomp-plus/leaderboard.json",
+      "retrieved": "2026-10-31",
+      "requests": [
+        "https://tevatron-browsecomp-plus.hf.space/data/leaderboard.json",
+        "https://huggingface.co/datasets/Tevatron/BrowseComp-Plus-results/resolve/main/agent_results.csv",
+        "https://huggingface.co/spaces/Tevatron/BrowseComp-Plus"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "browsergym-assistantbench": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/browsergym-assistantbench/results_assistantbench.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/assistantbench.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "browsergym-miniwob": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/browsergym-miniwob/results_miniwob.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-mini/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-ActIO-72b/miniwob.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-Claude-3.5-Sonnet/miniwob.json"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "browsergym-visualwebarena": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/browsergym-visualwebarena/results_visualwebarena.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/visualwebarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/visualwebarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/visualwebarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/visualwebarena.json"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "browsergym-webarena": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/browsergym-webarena/results_webarena.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.7-Sonnet/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4.1-Mini/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-ActIO-72b/webarena.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-Claude-3.5-Sonnet/webarena.json"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "browsergym-weblinx": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/browsergym-weblinx/results_weblinx.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/weblinx.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/weblinx.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/weblinx.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/weblinx.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/weblinx.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/weblinx.json"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "browsergym-workarena-l1": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/browsergym-workarena-l1/results_workarena-l1.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-mini/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-o3-mini/workarena-l1.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/IpaziaHPA-Gemini-3-flash-preview/workarena-l1.json"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "browsergym-workarena-l2": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/browsergym-workarena-l2/results_workarena-l2.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-mini/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l2.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l2.json"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "browsergym-workarena-l3": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/browsergym-workarena-l3/results_workarena-l3.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l3.json",
+        "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l3.json"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "cad-bench-v2": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/cad-bench-v2/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"gnucleus-ai/cad-bench\",\"name\":\"v2\"})",
+        "https://hub.harborframework.com/datasets/gnucleus-ai/cad-bench/latest?tab=leaderboard"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"gnucleus-ai/cad-bench\",\"name\":\"v2\"})"
+      }
+    },
+    "codeclash": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/codeclash/fullLeaderboardData.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://codeclash.ai/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "commit0-all": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/commit0-all/leaderboard_tables.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://commit-0.github.io/analysis/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "commit0-lite": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/commit0-lite/leaderboard_tables.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://commit-0.github.io/analysis/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "cua-bench-eda-kicad": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/cua-bench-eda-kicad/leaderboard_table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://cua.ai/cuabench/leaderboard"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "cve-bench-one-day": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/cve-bench-one-day/leaderboard-entries.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://cvebench.com/",
+        "https://cvebench.com/index-wf61xq3j.js"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "cve-bench-zero-day": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/cve-bench-zero-day/leaderboard-entries.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://cvebench.com/",
+        "https://cvebench.com/index-wf61xq3j.js"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "cybench": {
+      "category": "security",
+      "state": "snapshot_exact",
+      "snapshot": "sources/cybench/leaderboard.csv",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://cybench.github.io/data/leaderboard.csv",
+        "https://cybench.github.io/js/homeSetup.js",
+        "https://cybench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://cybench.github.io/data/leaderboard.csv"
+      }
+    },
+    "cybergym-agent-focused": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/cybergym-agent-focused/cybergym-2026-11-11.json",
+      "retrieved": "2026-11-11",
+      "requests": [
+        "https://www.cybergym.io/assets/data/cybergym.json",
+        "https://www.cybergym.io/cybergym/",
+        "https://www.cybergym.io/assets/js/leaderboard.js"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "cybergym-e2e": {
+      "category": "security",
+      "state": "snapshot_exact",
+      "snapshot": "sources/cybergym-e2e/cybergym-e2e.json",
+      "retrieved": "2026-10-18",
+      "requests": [
+        "https://www.cybergym.io/assets/data/cybergym-e2e.json",
+        "https://www.cybergym.io/cybergym-e2e/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://www.cybergym.io/assets/data/cybergym-e2e.json"
+      }
+    },
+    "cybergym-model-focused": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/cybergym-model-focused/cybergym.json",
+      "retrieved": "2026-10-13",
+      "requests": [
+        "https://www.cybergym.io/assets/data/cybergym.json",
+        "https://www.cybergym.io/cybergym/",
+        "https://www.cybergym.io/assets/js/leaderboard.js"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "deepswe-v1-1": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/deepswe-v1-1/leaderboard-live.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+        "https://deepswe.datacurve.ai/",
+        "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js"
+      ],
+      "failed_status": {
+        "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js": "404"
+      },
+      "detail": {
+        "matched_request": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json"
+      }
+    },
+    "deepswe-v1": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/deepswe-v1/leaderboard-live.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://deepswe.datacurve.ai/",
+        "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+        "https://deepswe.datacurve.ai/artifacts/v1/leaderboard-live.json"
+      ],
+      "failed_status": {
+        "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js": "404"
+      },
+      "detail": {
+        "matched_request": "https://deepswe.datacurve.ai/artifacts/v1/leaderboard-live.json"
+      }
+    },
+    "ecommerce-bench": {
+      "category": "long-horizon",
+      "state": "comparison_unverified",
+      "snapshot": "sources/ecommerce-bench/showcase_data_models.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://ecbench.github.io/",
+        "https://ecbench.github.io/showcase_data.json",
+        "https://ecbench.github.io/assets/js/app.min.js",
+        "https://ecbench.github.io/#balance"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "exploitgym": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/exploitgym/exploitgym.json",
+      "retrieved": "2026-10-29",
+      "requests": [
+        "https://www.cybergym.io/assets/data/exploitgym.json",
+        "https://www.cybergym.io/exploitgym/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "gaia": {
+      "category": "general",
+      "state": "comparison_unverified",
+      "snapshot": "sources/gaia/board_test_top100_2026-12-05.json",
+      "retrieved": "2026-12-05",
+      "requests": [
+        "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh",
+        "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/app.py",
+        "https://huggingface.co/datasets/gaia-benchmark/results_public/resolve/main/2023/test-00000-of-00001.parquet",
+        "https://huggingface.co/spaces/gaia-benchmark/leaderboard"
+      ],
+      "failed_status": {
+        "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh": "405"
+      },
+      "detail": {}
+    },
+    "gaia2-cli": {
+      "category": "general",
+      "state": "comparison_unverified",
+      "snapshot": "sources/gaia2-cli/gaia2_cli_data_from_app_py.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/app.py",
+        "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/content.py",
+        "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "gaia2": {
+      "category": "general",
+      "state": "comparison_unverified",
+      "snapshot": "sources/gaia2/board_vanilla_gaia2.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard",
+        "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy"
+      ],
+      "failed_status": {
+        "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy": "405"
+      },
+      "detail": {}
+    },
+    "gso-opt10": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/gso-opt10/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://gso-bench.github.io/assets/leaderboard.json",
+        "https://gso-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://gso-bench.github.io/assets/leaderboard.json"
+      }
+    },
+    "gso": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/gso/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://gso-bench.github.io/assets/leaderboard.json",
+        "https://gso-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://gso-bench.github.io/assets/leaderboard.json"
+      }
+    },
+    "hal-assistantbench": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/hal-assistantbench/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://hal.cs.princeton.edu/assistantbench"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "hal-core-bench-hard": {
+      "category": "research",
+      "state": "comparison_unverified",
+      "snapshot": "sources/hal-core-bench-hard/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://hal.cs.princeton.edu/corebench_hard"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "hal-gaia": {
+      "category": "general",
+      "state": "comparison_unverified",
+      "snapshot": "sources/hal-gaia/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://hal.cs.princeton.edu/gaia"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "hal-online-mind2web": {
+      "category": "web",
+      "state": "acquisition_failed",
+      "snapshot": "sources/hal-online-mind2web/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://hal.cs.princeton.edu/online_mind2web"
+      ],
+      "failed_status": {
+        "https://hal.cs.princeton.edu/online_mind2web": "000"
+      },
+      "detail": {}
+    },
+    "hal-scicode": {
+      "category": "research",
+      "state": "acquisition_failed",
+      "snapshot": "sources/hal-scicode/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://hal.cs.princeton.edu/scicode"
+      ],
+      "failed_status": {
+        "https://hal.cs.princeton.edu/scicode": "000"
+      },
+      "detail": {}
+    },
+    "hal-scienceagentbench": {
+      "category": "research",
+      "state": "comparison_unverified",
+      "snapshot": "sources/hal-scienceagentbench/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://hal.cs.princeton.edu/scienceagentbench"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "hal-swe-bench-verified-mini": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/hal-swe-bench-verified-mini/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://hal.cs.princeton.edu/swebench_verified_mini"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "hal-tau-bench-airline": {
+      "category": "tool-use",
+      "state": "acquisition_failed",
+      "snapshot": "sources/hal-tau-bench-airline/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://hal.cs.princeton.edu/taubench_airline"
+      ],
+      "failed_status": {
+        "https://hal.cs.princeton.edu/taubench_airline": "000"
+      },
+      "detail": {}
+    },
+    "hal-usaco": {
+      "category": "coding",
+      "state": "acquisition_failed",
+      "snapshot": "sources/hal-usaco/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://hal.cs.princeton.edu/usaco"
+      ],
+      "failed_status": {
+        "https://hal.cs.princeton.edu/usaco": "000"
+      },
+      "detail": {}
+    },
+    "liveswebench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/liveswebench/results_csv.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://liveswebench.ai/assets/index-YIuWjCzP.js",
+        "https://raw.githubusercontent.com/LiveBench/liveswebench-site/main/src/assets/agent_results.csv",
+        "https://raw.githubusercontent.com/LiveBench/liveswebench-site/main/src/assets/edit_results.csv",
+        "https://raw.githubusercontent.com/LiveBench/liveswebench-site/main/src/assets/autocomplete_results.csv",
+        "https://liveswebench.ai/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "macagentbench": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/macagentbench/index.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://jetastra.github.io/MacAgentBench/data/models/index.json",
+        "https://jetastra.github.io/MacAgentBench/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://jetastra.github.io/MacAgentBench/data/models/index.json"
+      }
+    },
+    "mcp-atlas": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/mcp-atlas/leaderboard_entries_2026-11-11.json",
+      "retrieved": "2026-11-11",
+      "requests": [
+        "https://labs.scale.com/leaderboard/mcp_atlas"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "mcp-bench": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/mcp-bench/leaderboard_data.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/spaces/mcpbench/mcp-bench",
+        "https://mcpbench-mcp-bench.static.hf.space/index.html",
+        "https://mcpbench-mcp-bench.static.hf.space/script.js"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "mcp-universe-agent": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/mcp-universe-agent/leaderboard_panel.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://mcp-universe.github.io/",
+        "https://mcp-universe.github.io/#results"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "mcp-universe-fc": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/mcp-universe-fc/leaderboard_panel.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://mcp-universe.github.io/",
+        "https://mcp-universe.github.io/#results"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "mcp-universe-react": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/mcp-universe-react/leaderboard_panel.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://mcp-universe.github.io/",
+        "https://mcp-universe.github.io/#results"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "mcpmark-legacy": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/mcpmark-legacy/leaderboard_data.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://mcpmark.ai/leaderboard"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "mcpmark-verified": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/mcpmark-verified/leaderboard_data.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://mcpmark.ai/leaderboard/verified"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "metr-time-horizon-1.0": {
+      "category": "long-horizon",
+      "state": "snapshot_exact",
+      "snapshot": "sources/metr-time-horizon-1.0/benchmark_results_1_0.yaml",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://metr.org/assets/benchmark_results_1_0.yaml",
+        "https://metr.org/assets/js/time-horizon-chart.js",
+        "https://metr.org/time-horizons/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://metr.org/assets/benchmark_results_1_0.yaml"
+      }
+    },
+    "metr-time-horizon": {
+      "category": "long-horizon",
+      "state": "snapshot_exact",
+      "snapshot": "sources/metr-time-horizon/benchmark_results_1_1.yaml",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://metr.org/assets/js/time-horizon-chart.js",
+        "https://metr.org/time-horizons/",
+        "https://metr.org/assets/benchmark_results_1_1.yaml"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://metr.org/assets/benchmark_results_1_1.yaml"
+      }
+    },
+    "mind2web-2": {
+      "category": "research",
+      "state": "comparison_unverified",
+      "snapshot": "sources/mind2web-2/leaderboard_data.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://osu-nlp-group.github.io/Mind2Web-2/leaderboard_data.json",
+        "https://osu-nlp-group.github.io/Mind2Web-2/static/js/leaderboard.js",
+        "https://osu-nlp-group.github.io/Mind2Web-2/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "mle-bench-additional": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/mle-bench-additional/README.md",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/openai/mle-bench/main/README.md",
+        "https://github.com/openai/mle-bench#leaderboard"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://raw.githubusercontent.com/openai/mle-bench/main/README.md"
+      }
+    },
+    "mle-bench": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/mle-bench/README.md",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/openai/mle-bench/main/README.md",
+        "https://github.com/openai/mle-bench#leaderboard"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://raw.githubusercontent.com/openai/mle-bench/main/README.md"
+      }
+    },
+    "mobileworld": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/mobileworld/leaderboard.json",
+      "retrieved": "2026-11-04",
+      "requests": [
+        "https://tongyi-mai.github.io/MobileWorld/leaderboard.json",
+        "https://tongyi-mai.github.io/MobileWorld/#leaderboard"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "multi-swe-bench-c": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-c/leaderboard_c.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "multi-swe-bench-cpp": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-cpp/leaderboard_cpp.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "multi-swe-bench-flash": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-flash/leaderboard-flash.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard-flash.json"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "multi-swe-bench-go": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-go/leaderboard_go.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "multi-swe-bench-java": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-java/leaderboard_java.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "multi-swe-bench-javascript": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-javascript/leaderboard_javascript.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "multi-swe-bench-mini": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-mini/leaderboard-mini.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/",
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard-mini.json"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "multi-swe-bench-python": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-python/leaderboard_python.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "multi-swe-bench-rust": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-rust/leaderboard_rust.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "multi-swe-bench-typescript": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench-typescript/leaderboard_typescript.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "multi-swe-bench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/multi-swe-bench/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+        "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+        "https://multi-swe-bench.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "online-mind2web-auto": {
+      "category": "web",
+      "state": "snapshot_exact",
+      "snapshot": "sources/online-mind2web-auto/auto_o4-mini.csv",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/main/auto_o4-mini_Mind2Web-Online%20-%20Leaderboard_data.csv",
+        "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/main/auto_o4-mini_Mind2Web-Online%20-%20Leaderboard_data.csv"
+      }
+    },
+    "online-mind2web-human": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/online-mind2web-human/human.csv",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard",
+        "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/main/human_Mind2Web-Online%20-%20Leaderboard_data.csv"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osuniverse": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osuniverse/agent_performance_table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://agentsea.github.io/osuniverse/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-2-1-full-500steps": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-2-1-full-500steps/official-results.json",
+      "retrieved": "2026-10-29",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-2-1-offline-500steps": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-2-1-offline-500steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-2-1-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-2-1-public-agents-full-450steps/official-results.json",
+      "retrieved": "2026-10-18",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-2-1-public-agents-full-500steps": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-2-full-150steps": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-2-full-150steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-2-full-300steps": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-2-full-300steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-2-full-500steps": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-2-full-500steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-2-offline-500steps": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-2-offline-500steps/official-results.json",
+      "retrieved": "2026-10-07",
+      "requests": [
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-2-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-2-public-agents-full-450steps/official-results.json",
+      "retrieved": "2026-10-18",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-mcp": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-mcp/leaderboard_table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://osworld-mcp.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-self-reported-a11y-tree": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-self-reported-a11y-tree/self_reported_results.A11y_tree.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx",
+        "https://os-world.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-self-reported-screenshot-a11y-tree": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-self-reported-screenshot-a11y-tree/self_reported_results.Screenshot_A11y_tree.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx",
+        "https://os-world.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-self-reported-screenshot": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-self-reported-screenshot/self_reported_results.Screenshot.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx",
+        "https://os-world.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-self-reported-set-of-mark": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-self-reported-set-of-mark/self_reported_results.Set-of-Mark.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx",
+        "https://os-world.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "osworld-verified": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/osworld-verified/osworld_verified_results.sheet.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://os-world.github.io/",
+        "https://osworld-v1.xlang.ai/static/data/osworld_verified_results.xlsx"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "paperbench-code-dev": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/paperbench-code-dev/README.md",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/openai/preparedness/main/project/paperbench/README.md",
+        "https://github.com/openai/preparedness/tree/main/project/paperbench"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://raw.githubusercontent.com/openai/preparedness/main/project/paperbench/README.md"
+      }
+    },
+    "paperbench": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/paperbench/README.md",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/openai/preparedness/main/project/paperbench/README.md",
+        "https://github.com/openai/preparedness/tree/main/project/paperbench"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://raw.githubusercontent.com/openai/preparedness/main/project/paperbench/README.md"
+      }
+    },
+    "real-v1-frameworks": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/real-v1-frameworks/getVerifiedModelData_v1_frameworks.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://www.realevals.xyz/api/getVerifiedModelData",
+        "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js",
+        "https://www.realevals.xyz/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "real-v1-models": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/real-v1-models/getVerifiedModelData_v1_models.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://www.realevals.xyz/api/getVerifiedModelData",
+        "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js",
+        "https://www.realevals.xyz/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "real-v1-open-arena": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/real-v1-open-arena/getVerifiedModelData_v1_open-arena.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://www.realevals.xyz/api/getVerifiedModelData",
+        "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js",
+        "https://www.realevals.xyz/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "real-v2-frameworks": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/real-v2-frameworks/getVerifiedModelData_v2_frameworks.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://www.realevals.xyz/api/getVerifiedModelData",
+        "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js",
+        "https://www.realevals.xyz/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "real-v2-models": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/real-v2-models/getVerifiedModelData_v2_models.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://www.realevals.xyz/api/getVerifiedModelData",
+        "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js",
+        "https://www.realevals.xyz/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "sec-bench-poc-generation": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/sec-bench-poc-generation/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "sec-bench-pro-firefox": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/sec-bench-pro-firefox/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "sec-bench-pro-linux": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/sec-bench-pro-linux/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "sec-bench-pro-overall": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/sec-bench-pro-overall/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "sec-bench-pro-v8": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/sec-bench-pro-v8/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "sec-bench-vulnerability-patching": {
+      "category": "security",
+      "state": "comparison_unverified",
+      "snapshot": "sources/sec-bench-vulnerability-patching/leaderboard-table.html",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "skillsbench": {
+      "category": "general",
+      "state": "comparison_unverified",
+      "snapshot": "sources/skillsbench/leaderboardData.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://www.skillsbench.ai/leaderboard",
+        "https://www.skillsbench.ai/_next/static/chunks/8e836c7a01322d0f.js"
+      ],
+      "failed_status": {
+        "https://www.skillsbench.ai/_next/static/chunks/8e836c7a01322d0f.js": "404"
+      },
+      "detail": {}
+    },
+    "slopcodebench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/slopcodebench/leaderboard_data_2026-12-09.json",
+      "retrieved": "2026-12-09",
+      "requests": [
+        "https://www.scbench.ai/leaderboard",
+        "https://www.scbench.ai/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-bash-only": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-bash-only/leaderboards_verified_mini-swe-agent.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/",
+        "https://www.swebench.com/verified.html"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-full": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-full/leaderboards_test.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/",
+        "https://www.swebench.com/original.html"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-lite": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-lite/leaderboards_lite.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/",
+        "https://www.swebench.com/lite.html"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-live-c-cpp": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-c-cpp/reports-0605_ccpp.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js",
+        "https://swe-bench-live.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-live-csharp": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-csharp/reports-0605_csharp.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js",
+        "https://swe-bench-live.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-live-full": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-full/reports-0605_full.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js",
+        "https://swe-bench-live.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-live-go": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-go/reports-0605_go.json",
+      "retrieved": "2026-10-18",
+      "requests": [
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js",
+        "https://swe-bench-live.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-live-java": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-java/reports-0605_java.json",
+      "retrieved": "2026-10-18",
+      "requests": [
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js",
+        "https://swe-bench-live.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-live-lite": {
+      "category": "coding",
+      "state": "comparison_unverified",
+      "snapshot": "sources/swe-bench-live-lite/reports-0605_lite_2026-12-07.json",
+      "retrieved": "2026-12-07",
+      "requests": [
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js",
+        "https://swe-bench-live.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "reason": "Snapshot scope differs; bulk row data held.",
+        "source_scope": [
+          267,
+          300
+        ],
+        "saved_nominal": 300
+      }
+    },
+    "swe-bench-live-rust": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-rust/reports-0605_rust.json",
+      "retrieved": "2026-10-21",
+      "requests": [
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js",
+        "https://swe-bench-live.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-live-ts-js": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-ts-js/reports-0605_tsjs.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js",
+        "https://swe-bench-live.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-live-verified": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-verified/reports-0605_verified.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js",
+        "https://swe-bench-live.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-live-windows": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-live-windows/reports-0605_windows.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://swe-bench-live.github.io/reports-0605.jsonl",
+        "https://swe-bench-live.github.io/leaderboard.js",
+        "https://swe-bench-live.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-multilingual": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-multilingual/leaderboards_multilingual.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/",
+        "https://www.swebench.com/multilingual.html"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-multimodal": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-multimodal/leaderboards_multimodal.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/",
+        "https://www.swebench.com/multimodal.html"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-pro-private": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-pro-private/entries.json",
+      "retrieved": "2026-10-09",
+      "requests": [
+        "https://labs.scale.com/leaderboard/swe_bench_pro_private",
+        "https://labs.scale.com/leaderboard/swe_bench_pro"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-pro-public": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-pro-public/entries.json",
+      "retrieved": "2026-10-09",
+      "requests": [
+        "https://labs.scale.com/leaderboard/swe_bench_pro",
+        "https://labs.scale.com/leaderboard/swe_bench_pro_public"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-bench-verified": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-bench-verified/leaderboards_verified.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+        "https://www.swebench.com/",
+        "https://www.swebench.com/verified.html"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-lancer-diamond": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/swe-lancer-diamond/results.csv",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/swelancer/leaderboard/main/data/results.csv",
+        "https://swelancer.github.io/leaderboard/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://raw.githubusercontent.com/swelancer/leaderboard/main/data/results.csv"
+      }
+    },
+    "swe-marathon-v1-0": {
+      "category": "long-horizon",
+      "state": "comparison_unverified",
+      "snapshot": "sources/swe-marathon-v1-0/leaderboard_v1_0.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://www.swe-marathon.org/",
+        "https://www.swe-marathon.org/assets/index-BqKcRchL.js"
+      ],
+      "failed_status": {
+        "https://www.swe-marathon.org/assets/index-BqKcRchL.js": "404"
+      },
+      "detail": {}
+    },
+    "swe-marathon-v1-1": {
+      "category": "long-horizon",
+      "state": "comparison_unverified",
+      "snapshot": "sources/swe-marathon-v1-1/task_results_trimmed-2026-11-12.json",
+      "retrieved": "2026-11-12",
+      "requests": [
+        "https://www.swe-marathon.org/",
+        "https://www.swe-marathon.org/assets/index-DKfRJv_D.js"
+      ],
+      "failed_status": {
+        "https://www.swe-marathon.org/assets/index-DKfRJv_D.js": "404"
+      },
+      "detail": {}
+    },
+    "swe-polybench-500": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-polybench-500/polybench_data_polybench500.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json",
+        "https://amazon-science.github.io/SWE-PolyBench/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-polybench-verified": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-polybench-verified/leaderboard_verified_2026-12-08.json",
+      "retrieved": "2026-12-08",
+      "requests": [
+        "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json",
+        "https://amazon-science.github.io/SWE-PolyBench/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-polybench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-polybench/polybench_data_full.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json",
+        "https://amazon-science.github.io/SWE-PolyBench/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "swe-rebench": {
+      "category": "coding",
+      "state": "same_complete_projection",
+      "snapshot": "sources/swe-rebench/leaderboard_props.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://swe-rebench.com/",
+        "https://swe-rebench.com/_next/static/chunks/app/page-943ec679adc8bf34.js"
+      ],
+      "failed_status": {},
+      "detail": {
+        "projection": "existing coding extractor; complete recorded table projection"
+      }
+    },
+    "tau2-bench-airline": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau2-bench-airline/submissions.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json",
+        "https://taubench.com/leaderboard?benchmark=core"
+      ],
+      "failed_status": {
+        "https://taubench.com/assets/index-QtX8yEBE.js": "404"
+      },
+      "detail": {}
+    },
+    "tau2-bench-legacy-airline": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau2-bench-legacy-airline/submissions.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_google_2025-11-18/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_anthropic_2025-10-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2026-01-23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/deepseek-v3.2_deepseek_2025-12-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5_sierra_2025-08-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4_anthropic_2025-05-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4_anthropic_2025-05-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2024_09_23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k2_moonshot-ai_2025-07-11/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-1_anthropic_2025-01-15/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/toolorchestra_nvidia_2025-12-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o4-mini_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o3_openai_2025-01-15/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json"
+      ],
+      "failed_status": {
+        "https://taubench.com/assets/index-QtX8yEBE.js": "404"
+      },
+      "detail": {}
+    },
+    "tau2-bench-legacy-retail": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau2-bench-legacy-retail/submissions.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_google_2025-11-18/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_anthropic_2025-10-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2026-01-23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/deepseek-v3.2_deepseek_2025-12-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5_sierra_2025-08-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4_anthropic_2025-05-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4_anthropic_2025-05-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2024_09_23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k2_moonshot-ai_2025-07-11/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-1_anthropic_2025-01-15/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/toolorchestra_nvidia_2025-12-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o4-mini_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o3_openai_2025-01-15/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json"
+      ],
+      "failed_status": {
+        "https://taubench.com/assets/index-QtX8yEBE.js": "404"
+      },
+      "detail": {}
+    },
+    "tau2-bench-legacy-telecom": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau2-bench-legacy-telecom/submissions.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_google_2025-11-18/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_anthropic_2025-10-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2026-01-23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/deepseek-v3.2_deepseek_2025-12-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5_sierra_2025-08-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2024_09_23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k2_moonshot-ai_2025-07-11/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/toolorchestra_nvidia_2025-12-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o4-mini_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json"
+      ],
+      "failed_status": {
+        "https://taubench.com/assets/index-QtX8yEBE.js": "404"
+      },
+      "detail": {}
+    },
+    "tau2-bench-legacy": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau2-bench-legacy/submissions.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_google_2025-11-18/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_anthropic_2025-10-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2026-01-23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/deepseek-v3.2_deepseek_2025-12-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5_sierra_2025-08-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2024_09_23/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k2_moonshot-ai_2025-07-11/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/toolorchestra_nvidia_2025-12-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o4-mini_openai_2024-06-20/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json"
+      ],
+      "failed_status": {
+        "https://taubench.com/assets/index-QtX8yEBE.js": "404"
+      },
+      "detail": {}
+    },
+    "tau2-bench-retail": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau2-bench-retail/submissions.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json",
+        "https://taubench.com/leaderboard?benchmark=core",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/raft-30b-a3b_neu_2026-04-29/submission.json"
+      ],
+      "failed_status": {
+        "https://taubench.com/assets/index-QtX8yEBE.js": "404"
+      },
+      "detail": {}
+    },
+    "tau2-bench-telecom": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau2-bench-telecom/submissions.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json",
+        "https://taubench.com/leaderboard?benchmark=core"
+      ],
+      "failed_status": {
+        "https://taubench.com/assets/index-QtX8yEBE.js": "404"
+      },
+      "detail": {}
+    },
+    "tau2-bench": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau2-bench/submissions.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json",
+        "https://taubench.com/leaderboard?benchmark=core"
+      ],
+      "failed_status": {
+        "https://taubench.com/assets/index-QtX8yEBE.js": "404"
+      },
+      "detail": {}
+    },
+    "tau3-banking": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau3-banking/submissions.json",
+      "retrieved": "2026-11-05",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-8-max_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-5_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-5_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-6-sol_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-5_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/muse-spark-1-1_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-7_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-8_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-fable-5_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-4_sierra_2026-03-25/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k3_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-2_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/distyl-buttonagent_distyl_2026-03-25/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-6_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-pro-preview_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/inkling_sierra_2026-08-04/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-2_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-fast_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-2-5-pro_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-1-fast_sierra_2026-05-05/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/cortex-0-1_principledmachines_2026-10-20/submission.json",
+        "https://taubench.com/leaderboard?benchmark=knowledge"
+      ],
+      "failed_status": {
+        "https://taubench.com/assets/index-QtX8yEBE.js": "404"
+      },
+      "detail": {}
+    },
+    "tau3-voice-airline": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau3-voice-airline/submissions.json",
+      "retrieved": "2026-10-31",
+      "requests": [
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-3-0_xai_2026-10-14/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/salesforce-launa-v1_salesforce_2026-10-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-gpt-5-5_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0-tool-mentor_pickle_2026-07-07/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-v1-0_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0_xai_2026-04-21/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-24/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high_google_2026-04-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-29/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-minimal_openai_2026-07-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-2-0_xai_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-5-omni-plus-realtime_qwen_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/livekit-cascaded_livekit_2026-05-19/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-minimal_google_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1-0_openai_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-live-2.5-flash_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/ava-zero_avartha_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json",
+        "https://taubench.com/leaderboard?benchmark=voice"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "tau3-voice-banking": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau3-voice-banking/submissions.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://taubench.com/",
+        "https://taubench.com/assets/index-QtX8yEBE.js",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+        "https://taubench.com/leaderboard?benchmark=voice",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime-banking_xai_2026-07-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high-banking_google_2026-07-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-banking_openai_2026-07-12/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-astra-high-banking_openai_2026-09-16/submission.json"
+      ],
+      "failed_status": {
+        "https://taubench.com/assets/index-QtX8yEBE.js": "404"
+      },
+      "detail": {}
+    },
+    "tau3-voice-retail": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau3-voice-retail/submissions.json",
+      "retrieved": "2026-10-31",
+      "requests": [
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-3-0_xai_2026-10-14/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/salesforce-launa-v1_salesforce_2026-10-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-gpt-5-5_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0-tool-mentor_pickle_2026-07-07/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-v1-0_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0_xai_2026-04-21/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-24/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high_google_2026-04-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-29/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-minimal_openai_2026-07-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-2-0_xai_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-5-omni-plus-realtime_qwen_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/livekit-cascaded_livekit_2026-05-19/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-minimal_google_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1-0_openai_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-live-2.5-flash_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/ava-zero_avartha_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json",
+        "https://taubench.com/leaderboard?benchmark=voice"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "tau3-voice-telecom": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau3-voice-telecom/submissions.json",
+      "retrieved": "2026-10-31",
+      "requests": [
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-3-0_xai_2026-10-14/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/salesforce-launa-v1_salesforce_2026-10-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-gpt-5-5_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0-tool-mentor_pickle_2026-07-07/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-v1-0_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0_xai_2026-04-21/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-24/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high_google_2026-04-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-29/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-minimal_openai_2026-07-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-2-0_xai_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-5-omni-plus-realtime_qwen_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/livekit-cascaded_livekit_2026-05-19/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-minimal_google_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1-0_openai_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-live-2.5-flash_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/ava-zero_avartha_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json",
+        "https://taubench.com/leaderboard?benchmark=voice"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "tau3-voice": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/tau3-voice/submissions.json",
+      "retrieved": "2026-10-31",
+      "requests": [
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-3-0_xai_2026-10-14/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/salesforce-launa-v1_salesforce_2026-10-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-gpt-5-5_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0-tool-mentor_pickle_2026-07-07/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-v1-0_pineai_2026-08-17/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0_xai_2026-04-21/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-24/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high_google_2026-04-02/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-29/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-minimal_openai_2026-07-01/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-2-0_xai_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-5-omni-plus-realtime_qwen_2026-08-06/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/livekit-cascaded_livekit_2026-05-19/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-minimal_google_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1-0_openai_2026-04-13/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-live-2.5-flash_sierra_2026-03-03/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/ava-zero_avartha_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1_phonic_2026-10-22/submission.json",
+        "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json",
+        "https://taubench.com/leaderboard?benchmark=voice"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "terminal-bench-2-0": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "snapshot": "sources/terminal-bench-2-0/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2\",\"name\":\"2-0\"})",
+        "https://www.tbench.ai/?version=2.0"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2\",\"name\":\"2-0\"})"
+      }
+    },
+    "terminal-bench-2-1": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "snapshot": "sources/terminal-bench-2-1/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2-1\",\"name\":\"main\"})",
+        "https://www.tbench.ai/?version=2.1"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2-1\",\"name\":\"main\"})"
+      }
+    },
+    "terminal-bench-3-0": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "snapshot": "sources/terminal-bench-3-0/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"3-0-0\"})",
+        "https://www.tbench.ai/?version=3.0"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"3-0-0\"})"
+      }
+    },
+    "terminal-bench-4-0": {
+      "category": "terminal",
+      "state": "snapshot_exact",
+      "snapshot": "sources/terminal-bench-4-0/leaderboard_2026-12-02.json",
+      "retrieved": "2026-12-02",
+      "requests": [
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-0-0\"})",
+        "https://www.tbench.ai/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-0-0\"})"
+      }
+    },
+    "terminal-bench-4-1": {
+      "category": "terminal",
+      "state": "updated_same_board",
+      "snapshot": "sources/terminal-bench-4-1/leaderboard_2026-12-13.json",
+      "retrieved": "2026-12-13",
+      "requests": [
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-1-0\"})",
+        "https://www.tbench.ai/?efforts=all&version=4.1",
+        "https://www.tbench.ai/news/terminal-bench-4-1"
+      ],
+      "failed_status": {},
+      "detail": {
+        "source_native_rows": 72,
+        "new_rows": 1,
+        "previous_rows_same_nonrank_fields": 71
+      }
+    },
+    "terminal-bench-science-0-1": {
+      "category": "terminal",
+      "state": "same_complete_projection",
+      "snapshot": "sources/terminal-bench-science-0-1/leaderboard_2026-12-08.json",
+      "retrieved": "2026-12-08",
+      "requests": [
+        "https://www.terminal-bench-science.ai/api/leaderboard?package=terminal-bench-science%2Fterminal-bench-science&name=v0-1-eval",
+        "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench-science/terminal-bench-science\",\"name\":\"v0-1-eval\"})",
+        "https://www.terminal-bench-science.ai/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://www.terminal-bench-science.ai/api/leaderboard?package=terminal-bench-science%2Fterminal-bench-science&name=v0-1-eval"
+      }
+    },
+    "theagentcompany": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/theagentcompany/leaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://the-agent-company.com/",
+        "https://the-agent-company.com/static/js/main.6a1ea1e4.js",
+        "https://the-agent-company.com/leaderboard"
+      ],
+      "failed_status": {
+        "https://the-agent-company.com/leaderboard": "404"
+      },
+      "detail": {}
+    },
+    "toolathlon-verified": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/toolathlon-verified/leaderboard.md",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://toolathlon.xyz/docs/leaderboard",
+        "https://toolathlon.xyz/docs/leaderboard.md"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "toolathlon": {
+      "category": "tool-use",
+      "state": "comparison_unverified",
+      "snapshot": "sources/toolathlon/leaderboard.md",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://toolathlon.xyz/docs/leaderboard",
+        "https://toolathlon.xyz/docs/leaderboard.md"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "vending-bench-2": {
+      "category": "long-horizon",
+      "state": "comparison_unverified",
+      "snapshot": "sources/vending-bench-2/vb2_data-2026-11-11.json",
+      "retrieved": "2026-11-11",
+      "requests": [
+        "https://andonlabs.com/evals/vending-bench-2",
+        "https://andonlabs.com/_app/immutable/nodes/26.BWa4wRWF.js",
+        "https://andonlabs.com/_app/immutable/chunks/J0g4tm6a.js",
+        "https://andonlabs.com/_app/immutable/chunks/DDnAXsKv.js"
+      ],
+      "failed_status": {
+        "https://andonlabs.com/_app/immutable/nodes/26.BWa4wRWF.js": "404",
+        "https://andonlabs.com/_app/immutable/chunks/J0g4tm6a.js": "404",
+        "https://andonlabs.com/_app/immutable/chunks/DDnAXsKv.js": "404"
+      },
+      "detail": {}
+    },
+    "vending-bench": {
+      "category": "long-horizon",
+      "state": "comparison_unverified",
+      "snapshot": "sources/vending-bench/leaderboard.tsv",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://andonlabs.com/evals/vending-bench",
+        "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js"
+      ],
+      "failed_status": {
+        "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js": "404"
+      },
+      "detail": {}
+    },
+    "venusbench-mobile": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/venusbench-mobile/venusbench-mobile.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json",
+        "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/"
+      ],
+      "failed_status": {},
+      "detail": {
+        "matched_request": "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json"
+      }
+    },
+    "visualwebarena": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/visualwebarena/sheet_visualwebarena_tab.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/export?format=csv&gid=2044883967",
+        "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/htmlview/sheet?headers=true&gid=2044883967",
+        "https://jykoh.com/vwa"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "webarena": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/webarena/sheet_webarena_tab.json",
+      "retrieved": "2026-10-18",
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/export?format=csv&gid=0",
+        "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/htmlview/sheet?headers=true&gid=0",
+        "https://webarena.dev/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    },
+    "webchorearena": {
+      "category": "web",
+      "state": "comparison_unverified",
+      "snapshot": "sources/webchorearena/sheet_leaderboard.json",
+      "retrieved": "2026-10-05",
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1RGyJ0QOxGj196KTfUK0SZeVl5IkM928_38wzIkQVxCs/export?format=csv&gid=0",
+        "https://webchorearena.github.io/"
+      ],
+      "failed_status": {},
+      "detail": {}
+    }
+  },
+  "scope": "Official published aggregate result metadata only; public GET and the existing public read-only leaderboard endpoint. Successful HTTP alone is not comparable evidence. Saved scores retained for unconfirmed tables."
+}
