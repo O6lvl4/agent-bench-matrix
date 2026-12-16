@@ -1,0 +1,1497 @@
+{
+  "checked": "2026-12-16",
+  "base": "26d39af2dbfe064f6dda68559c78ab9d15b17e9d",
+  "grouped_requests": 328,
+  "http_200": 311,
+  "categories": {
+    "coding": {
+      "snapshot_exact": 8,
+      "row_comparison_unverified": 36,
+      "fetch_failed": 1,
+      "same_complete_aggregate_projection": 5
+    },
+    "computer-use": {
+      "snapshot_exact": 4,
+      "row_comparison_unverified": 18
+    },
+    "tool-use": {
+      "row_comparison_unverified": 31,
+      "snapshot_exact": 1
+    },
+    "web": {
+      "official_space_error": 1,
+      "row_comparison_unverified": 19,
+      "fetch_failed": 2,
+      "snapshot_exact": 1
+    },
+    "research": {
+      "row_comparison_unverified": 4,
+      "fetch_failed": 1,
+      "snapshot_exact": 4
+    },
+    "security": {
+      "aggregate_only_unverified": 12,
+      "snapshot_exact": 1
+    },
+    "long-horizon": {
+      "row_comparison_unverified": 5,
+      "snapshot_exact": 2
+    },
+    "general": {
+      "row_comparison_unverified": 5
+    },
+    "terminal": {
+      "same_complete_aggregate_projection": 4,
+      "scope_review": 2,
+      "row_comparison_unverified": 0
+    }
+  },
+  "tables": {
+    "aider-code-editing": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/aider-code-editing/edit_leaderboard.yml",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "aider-polyglot": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/aider-polyglot/polyglot_leaderboard.yml",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "aider-refactoring": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/aider-refactoring/refactor_leaderboard.yml",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "algotune": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/algotune/leaderboard_table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "androidworld-mobileminiwob": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/androidworld-mobileminiwob/androidworld_gid1078963525.csv",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "androidworld": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/androidworld/androidworld_gid0.csv",
+      "saved_retrieved": "2026-11-12",
+      "attempts": []
+    },
+    "apex-agents-corporate-lawyer": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/apex-agents-corporate-lawyer/leaderboard_data_2026-12-09.json",
+      "saved_retrieved": "2026-12-09",
+      "attempts": []
+    },
+    "apex-agents-investment-banking": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/apex-agents-investment-banking/leaderboard_data_2026-12-09.json",
+      "saved_retrieved": "2026-12-09",
+      "attempts": []
+    },
+    "apex-agents-management-consultant": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/apex-agents-management-consultant/leaderboard_data_2026-12-09.json",
+      "saved_retrieved": "2026-12-09",
+      "attempts": []
+    },
+    "apex-agents": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/apex-agents/leaderboard_data_2026-12-09.json",
+      "saved_retrieved": "2026-12-09",
+      "attempts": []
+    },
+    "appworld-test-challenge": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/appworld-test-challenge/leaderboard.json",
+      "saved_retrieved": "2026-11-05",
+      "attempts": []
+    },
+    "appworld-test-normal": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/appworld-test-normal/leaderboard.json",
+      "saved_retrieved": "2026-11-05",
+      "attempts": []
+    },
+    "assistantbench": {
+      "category": "web",
+      "state": "official_space_error",
+      "snapshot": "sources/assistantbench/board_test.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "bearcubs": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/bearcubs/bear_cubs_leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "bfcl-v4": {
+      "category": "tool-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/bfcl-v4/data_overall.csv",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "browsecomp-kaggle": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/browsecomp-kaggle/GetBenchmarkLeaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmarkLeaderboard",
+          "status": "400"
+        }
+      ]
+    },
+    "browsecomp-plus": {
+      "category": "research",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/browsecomp-plus/leaderboard.json",
+      "saved_retrieved": "2026-10-31",
+      "attempts": []
+    },
+    "browsergym-assistantbench": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/browsergym-assistantbench/results_assistantbench.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "browsergym-miniwob": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/browsergym-miniwob/results_miniwob.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "browsergym-visualwebarena": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/browsergym-visualwebarena/results_visualwebarena.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "browsergym-webarena": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/browsergym-webarena/results_webarena.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "browsergym-weblinx": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/browsergym-weblinx/results_weblinx.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "browsergym-workarena-l1": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/browsergym-workarena-l1/results_workarena-l1.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "browsergym-workarena-l2": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/browsergym-workarena-l2/results_workarena-l2.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "browsergym-workarena-l3": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/browsergym-workarena-l3/results_workarena-l3.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "cad-bench-v2": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/cad-bench-v2/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "codeclash": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/codeclash/fullLeaderboardData.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "commit0-all": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/commit0-all/leaderboard_tables.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "commit0-lite": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/commit0-lite/leaderboard_tables.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "cua-bench-eda-kicad": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/cua-bench-eda-kicad/leaderboard_table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "cve-bench-one-day": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/cve-bench-one-day/leaderboard-entries.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "cve-bench-zero-day": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/cve-bench-zero-day/leaderboard-entries.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "cybench": {
+      "category": "security",
+      "state": "snapshot_exact",
+      "snapshot": "sources/cybench/leaderboard.csv",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "cybergym-agent-focused": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/cybergym-agent-focused/cybergym-2026-11-11.json",
+      "saved_retrieved": "2026-11-11",
+      "attempts": []
+    },
+    "cybergym-e2e": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/cybergym-e2e/cybergym-e2e.json",
+      "saved_retrieved": "2026-10-18",
+      "attempts": []
+    },
+    "cybergym-model-focused": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/cybergym-model-focused/cybergym.json",
+      "saved_retrieved": "2026-10-13",
+      "attempts": []
+    },
+    "deepswe-v1-1": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/deepswe-v1-1/leaderboard-live.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+          "status": "404"
+        }
+      ]
+    },
+    "deepswe-v1": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/deepswe-v1/leaderboard-live.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+          "status": "404"
+        }
+      ]
+    },
+    "ecommerce-bench": {
+      "category": "long-horizon",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/ecommerce-bench/showcase_data_models.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "exploitgym": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/exploitgym/exploitgym.json",
+      "saved_retrieved": "2026-10-29",
+      "attempts": []
+    },
+    "gaia": {
+      "category": "general",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/gaia/board_test_top100_2026-12-05.json",
+      "saved_retrieved": "2026-12-05",
+      "attempts": [
+        {
+          "url": "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh",
+          "status": "405"
+        }
+      ]
+    },
+    "gaia2-cli": {
+      "category": "general",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/gaia2-cli/gaia2_cli_data_from_app_py.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "gaia2": {
+      "category": "general",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/gaia2/board_vanilla_gaia2.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy",
+          "status": "405"
+        }
+      ]
+    },
+    "gso-opt10": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/gso-opt10/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "gso": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/gso/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "hal-assistantbench": {
+      "category": "web",
+      "state": "fetch_failed",
+      "snapshot": "sources/hal-assistantbench/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://hal.cs.princeton.edu/assistantbench",
+          "status": "TimeoutError"
+        }
+      ]
+    },
+    "hal-core-bench-hard": {
+      "category": "research",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/hal-core-bench-hard/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "hal-gaia": {
+      "category": "general",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/hal-gaia/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "hal-online-mind2web": {
+      "category": "web",
+      "state": "fetch_failed",
+      "snapshot": "sources/hal-online-mind2web/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://hal.cs.princeton.edu/online_mind2web",
+          "status": "TimeoutError"
+        }
+      ]
+    },
+    "hal-scicode": {
+      "category": "research",
+      "state": "fetch_failed",
+      "snapshot": "sources/hal-scicode/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://hal.cs.princeton.edu/scicode",
+          "status": "TimeoutError"
+        }
+      ]
+    },
+    "hal-scienceagentbench": {
+      "category": "research",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/hal-scienceagentbench/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "hal-swe-bench-verified-mini": {
+      "category": "coding",
+      "state": "fetch_failed",
+      "snapshot": "sources/hal-swe-bench-verified-mini/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://hal.cs.princeton.edu/swebench_verified_mini",
+          "status": "TimeoutError"
+        }
+      ]
+    },
+    "hal-tau-bench-airline": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/hal-tau-bench-airline/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "hal-usaco": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/hal-usaco/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "liveswebench": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/liveswebench/results_csv.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "macagentbench": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/macagentbench/index.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "mcp-atlas": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/mcp-atlas/leaderboard_entries_2026-11-11.json",
+      "saved_retrieved": "2026-11-11",
+      "attempts": []
+    },
+    "mcp-bench": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/mcp-bench/leaderboard_data.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "mcp-universe-agent": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/mcp-universe-agent/leaderboard_panel.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "mcp-universe-fc": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/mcp-universe-fc/leaderboard_panel.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "mcp-universe-react": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/mcp-universe-react/leaderboard_panel.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "mcpmark-legacy": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/mcpmark-legacy/leaderboard_data.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "mcpmark-verified": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/mcpmark-verified/leaderboard_data.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "metr-time-horizon-1.0": {
+      "category": "long-horizon",
+      "state": "snapshot_exact",
+      "snapshot": "sources/metr-time-horizon-1.0/benchmark_results_1_0.yaml",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "metr-time-horizon": {
+      "category": "long-horizon",
+      "state": "snapshot_exact",
+      "snapshot": "sources/metr-time-horizon/benchmark_results_1_1.yaml",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "mind2web-2": {
+      "category": "research",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/mind2web-2/leaderboard_data.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "mle-bench-additional": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/mle-bench-additional/README.md",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "mle-bench": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/mle-bench/README.md",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "mobileworld": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/mobileworld/leaderboard.json",
+      "saved_retrieved": "2026-11-04",
+      "attempts": []
+    },
+    "multi-swe-bench-c": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench-c/leaderboard_c.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "multi-swe-bench-cpp": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench-cpp/leaderboard_cpp.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "multi-swe-bench-flash": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench-flash/leaderboard-flash.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "multi-swe-bench-go": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench-go/leaderboard_go.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "multi-swe-bench-java": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench-java/leaderboard_java.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "multi-swe-bench-javascript": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench-javascript/leaderboard_javascript.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "multi-swe-bench-mini": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench-mini/leaderboard-mini.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "multi-swe-bench-python": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench-python/leaderboard_python.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "multi-swe-bench-rust": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench-rust/leaderboard_rust.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "multi-swe-bench-typescript": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench-typescript/leaderboard_typescript.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "multi-swe-bench": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/multi-swe-bench/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "online-mind2web-auto": {
+      "category": "web",
+      "state": "snapshot_exact",
+      "snapshot": "sources/online-mind2web-auto/auto_o4-mini.csv",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "online-mind2web-human": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/online-mind2web-human/human.csv",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "osuniverse": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osuniverse/agent_performance_table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "osworld-2-1-full-500steps": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-2-1-full-500steps/official-results.json",
+      "saved_retrieved": "2026-10-29",
+      "attempts": []
+    },
+    "osworld-2-1-offline-500steps": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-2-1-offline-500steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "attempts": []
+    },
+    "osworld-2-1-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-2-1-public-agents-full-450steps/official-results.json",
+      "saved_retrieved": "2026-10-18",
+      "attempts": []
+    },
+    "osworld-2-1-public-agents-full-500steps": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results_2026-12-15.json",
+      "saved_retrieved": "2026-12-15",
+      "attempts": []
+    },
+    "osworld-2-full-150steps": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-2-full-150steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "attempts": []
+    },
+    "osworld-2-full-300steps": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-2-full-300steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "attempts": []
+    },
+    "osworld-2-full-500steps": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-2-full-500steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "attempts": []
+    },
+    "osworld-2-offline-500steps": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-2-offline-500steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "attempts": []
+    },
+    "osworld-2-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-2-public-agents-full-450steps/official-results.json",
+      "saved_retrieved": "2026-10-18",
+      "attempts": []
+    },
+    "osworld-mcp": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-mcp/leaderboard_table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "osworld-self-reported-a11y-tree": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-self-reported-a11y-tree/self_reported_results.A11y_tree.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "osworld-self-reported-screenshot-a11y-tree": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-self-reported-screenshot-a11y-tree/self_reported_results.Screenshot_A11y_tree.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "osworld-self-reported-screenshot": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-self-reported-screenshot/self_reported_results.Screenshot.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "osworld-self-reported-set-of-mark": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-self-reported-set-of-mark/self_reported_results.Set-of-Mark.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "osworld-verified": {
+      "category": "computer-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/osworld-verified/osworld_verified_results.sheet.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "paperbench-code-dev": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/paperbench-code-dev/README.md",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "paperbench": {
+      "category": "research",
+      "state": "snapshot_exact",
+      "snapshot": "sources/paperbench/README.md",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "real-v1-frameworks": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/real-v1-frameworks/getVerifiedModelData_v1_frameworks.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "real-v1-models": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/real-v1-models/getVerifiedModelData_v1_models.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "real-v1-open-arena": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/real-v1-open-arena/getVerifiedModelData_v1_open-arena.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "real-v2-frameworks": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/real-v2-frameworks/getVerifiedModelData_v2_frameworks.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "real-v2-models": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/real-v2-models/getVerifiedModelData_v2_models.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "sec-bench-poc-generation": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/sec-bench-poc-generation/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "sec-bench-pro-firefox": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/sec-bench-pro-firefox/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "sec-bench-pro-linux": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/sec-bench-pro-linux/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "sec-bench-pro-overall": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/sec-bench-pro-overall/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "sec-bench-pro-v8": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/sec-bench-pro-v8/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "sec-bench-vulnerability-patching": {
+      "category": "security",
+      "state": "aggregate_only_unverified",
+      "snapshot": "sources/sec-bench-vulnerability-patching/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "skillsbench": {
+      "category": "general",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/skillsbench/leaderboardData.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://www.skillsbench.ai/_next/static/chunks/8e836c7a01322d0f.js",
+          "status": "404"
+        }
+      ]
+    },
+    "slopcodebench": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/slopcodebench/leaderboard_data_2026-12-09.json",
+      "saved_retrieved": "2026-12-09",
+      "attempts": []
+    },
+    "swe-bench-bash-only": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-bash-only/leaderboards_verified_mini-swe-agent.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "swe-bench-full": {
+      "category": "coding",
+      "state": "same_complete_aggregate_projection",
+      "snapshot": "sources/swe-bench-full/leaderboards_test.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [],
+      "aggregate_comparison": {
+        "saved_rows": 24,
+        "current_rows": 24,
+        "added_or_changed_aggregate_rows": 0
+      }
+    },
+    "swe-bench-lite": {
+      "category": "coding",
+      "state": "same_complete_aggregate_projection",
+      "snapshot": "sources/swe-bench-lite/leaderboards_lite.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [],
+      "aggregate_comparison": {
+        "saved_rows": 84,
+        "current_rows": 84,
+        "added_or_changed_aggregate_rows": 0
+      }
+    },
+    "swe-bench-live-c-cpp": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-live-c-cpp/reports-0605_ccpp.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "swe-bench-live-csharp": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-live-csharp/reports-0605_csharp.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "swe-bench-live-full": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-live-full/reports-0605_full.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "swe-bench-live-go": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-live-go/reports-0605_go.json",
+      "saved_retrieved": "2026-10-18",
+      "attempts": []
+    },
+    "swe-bench-live-java": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-live-java/reports-0605_java.json",
+      "saved_retrieved": "2026-10-18",
+      "attempts": []
+    },
+    "swe-bench-live-lite": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-live-lite/reports-0605_lite_2026-12-07.json",
+      "saved_retrieved": "2026-12-07",
+      "attempts": []
+    },
+    "swe-bench-live-rust": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-live-rust/reports-0605_rust.json",
+      "saved_retrieved": "2026-10-21",
+      "attempts": []
+    },
+    "swe-bench-live-ts-js": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-live-ts-js/reports-0605_tsjs.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "swe-bench-live-verified": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-live-verified/reports-0605_verified.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "swe-bench-live-windows": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-live-windows/reports-0605_windows.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "swe-bench-multilingual": {
+      "category": "coding",
+      "state": "same_complete_aggregate_projection",
+      "snapshot": "sources/swe-bench-multilingual/leaderboards_multilingual.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [],
+      "aggregate_comparison": {
+        "saved_rows": 13,
+        "current_rows": 13,
+        "added_or_changed_aggregate_rows": 0
+      }
+    },
+    "swe-bench-multimodal": {
+      "category": "coding",
+      "state": "same_complete_aggregate_projection",
+      "snapshot": "sources/swe-bench-multimodal/leaderboards_multimodal.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [],
+      "aggregate_comparison": {
+        "saved_rows": 22,
+        "current_rows": 22,
+        "added_or_changed_aggregate_rows": 0
+      }
+    },
+    "swe-bench-pro-private": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-pro-private/entries.json",
+      "saved_retrieved": "2026-10-09",
+      "attempts": []
+    },
+    "swe-bench-pro-public": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-bench-pro-public/entries.json",
+      "saved_retrieved": "2026-10-09",
+      "attempts": []
+    },
+    "swe-bench-verified": {
+      "category": "coding",
+      "state": "same_complete_aggregate_projection",
+      "snapshot": "sources/swe-bench-verified/leaderboards_verified.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [],
+      "aggregate_comparison": {
+        "saved_rows": 180,
+        "current_rows": 180,
+        "added_or_changed_aggregate_rows": 0
+      }
+    },
+    "swe-lancer-diamond": {
+      "category": "coding",
+      "state": "snapshot_exact",
+      "snapshot": "sources/swe-lancer-diamond/results.csv",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "swe-marathon-v1-0": {
+      "category": "long-horizon",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-marathon-v1-0/leaderboard_v1_0.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://www.swe-marathon.org/assets/index-BqKcRchL.js",
+          "status": "404"
+        }
+      ]
+    },
+    "swe-marathon-v1-1": {
+      "category": "long-horizon",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-marathon-v1-1/task_results_trimmed-2026-11-12.json",
+      "saved_retrieved": "2026-11-12",
+      "attempts": [
+        {
+          "url": "https://www.swe-marathon.org/assets/index-DKfRJv_D.js",
+          "status": "404"
+        }
+      ]
+    },
+    "swe-polybench-500": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-polybench-500/polybench_data_polybench500.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "swe-polybench-verified": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-polybench-verified/leaderboard_verified_2026-12-08.json",
+      "saved_retrieved": "2026-12-08",
+      "attempts": []
+    },
+    "swe-polybench": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-polybench/polybench_data_full.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "swe-rebench": {
+      "category": "coding",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/swe-rebench/leaderboard_props.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "tau2-bench-airline": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau2-bench-airline/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404"
+        }
+      ]
+    },
+    "tau2-bench-legacy-airline": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau2-bench-legacy-airline/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404"
+        }
+      ]
+    },
+    "tau2-bench-legacy-retail": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau2-bench-legacy-retail/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404"
+        }
+      ]
+    },
+    "tau2-bench-legacy-telecom": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau2-bench-legacy-telecom/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404"
+        }
+      ]
+    },
+    "tau2-bench-legacy": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau2-bench-legacy/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404"
+        }
+      ]
+    },
+    "tau2-bench-retail": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau2-bench-retail/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404"
+        }
+      ]
+    },
+    "tau2-bench-telecom": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau2-bench-telecom/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404"
+        }
+      ]
+    },
+    "tau2-bench": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau2-bench/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404"
+        }
+      ]
+    },
+    "tau3-banking": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau3-banking/submissions.json",
+      "saved_retrieved": "2026-11-05",
+      "attempts": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404"
+        }
+      ]
+    },
+    "tau3-voice-airline": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau3-voice-airline/submissions.json",
+      "saved_retrieved": "2026-10-31",
+      "attempts": []
+    },
+    "tau3-voice-banking": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau3-voice-banking/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+          "status": "404"
+        }
+      ]
+    },
+    "tau3-voice-retail": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau3-voice-retail/submissions.json",
+      "saved_retrieved": "2026-10-31",
+      "attempts": []
+    },
+    "tau3-voice-telecom": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau3-voice-telecom/submissions.json",
+      "saved_retrieved": "2026-10-31",
+      "attempts": []
+    },
+    "tau3-voice": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/tau3-voice/submissions.json",
+      "saved_retrieved": "2026-10-31",
+      "attempts": []
+    },
+    "terminal-bench-2-0": {
+      "category": "terminal",
+      "state": "same_complete_aggregate_projection",
+      "snapshot": "sources/terminal-bench-2-0/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [],
+      "terminal_api": {
+        "endpoint": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read",
+        "request": {
+          "package": "terminal-bench/terminal-bench-2",
+          "name": "2-0"
+        },
+        "response_sha256": "dd426eef8d24974e1b916b197c896990121932791e177a01d7908d9d7a3f08f6",
+        "same_rows": true,
+        "old_rows": 142,
+        "new_rows": 142,
+        "old_dataset_ids": [
+          "6d639009-20bb-47e4-87f7-56ef4d5fbc7f"
+        ],
+        "new_dataset_ids": [
+          "6d639009-20bb-47e4-87f7-56ef4d5fbc7f"
+        ]
+      }
+    },
+    "terminal-bench-2-1": {
+      "category": "terminal",
+      "state": "same_complete_aggregate_projection",
+      "snapshot": "sources/terminal-bench-2-1/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [],
+      "terminal_api": {
+        "endpoint": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read",
+        "request": {
+          "package": "terminal-bench/terminal-bench-2-1",
+          "name": "main"
+        },
+        "response_sha256": "789db9285bb1a3d0eddd78e54873a3461129fb196502def89cce50e04786cfb7",
+        "same_rows": true,
+        "old_rows": 22,
+        "new_rows": 22,
+        "old_dataset_ids": [
+          "14172910-955c-46de-9120-4ddd1078d4dd",
+          "45f21fc7-8906-416f-9dd3-99ef6c6825ba",
+          "bd220b45-1203-40ed-b403-c231ceaeda73",
+          "c2ca7974-c0f6-4581-b342-a2ed88edd454",
+          "c6a94f4b-817b-414d-b453-992bd2d7eba4",
+          "f92eea12-ff70-4d30-ace0-003abf294998"
+        ],
+        "new_dataset_ids": [
+          "14172910-955c-46de-9120-4ddd1078d4dd",
+          "45f21fc7-8906-416f-9dd3-99ef6c6825ba",
+          "bd220b45-1203-40ed-b403-c231ceaeda73",
+          "c2ca7974-c0f6-4581-b342-a2ed88edd454",
+          "c6a94f4b-817b-414d-b453-992bd2d7eba4",
+          "f92eea12-ff70-4d30-ace0-003abf294998"
+        ]
+      }
+    },
+    "terminal-bench-3-0": {
+      "category": "terminal",
+      "state": "same_complete_aggregate_projection",
+      "snapshot": "sources/terminal-bench-3-0/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [],
+      "terminal_api": {
+        "endpoint": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read",
+        "request": {
+          "package": "terminal-bench/terminal-bench",
+          "name": "3-0-0"
+        },
+        "response_sha256": "f2cd1cca28d317737c079badbbd551fb186f9e3c57e55fefe502ff6719fb0b18",
+        "same_rows": true,
+        "old_rows": 12,
+        "new_rows": 12,
+        "old_dataset_ids": [
+          "b936386b-4afd-4ad7-aa7f-6b52bcab9853"
+        ],
+        "new_dataset_ids": [
+          "b936386b-4afd-4ad7-aa7f-6b52bcab9853"
+        ]
+      }
+    },
+    "terminal-bench-4-0": {
+      "category": "terminal",
+      "state": "same_complete_aggregate_projection",
+      "snapshot": "sources/terminal-bench-4-0/leaderboard_2026-12-02.json",
+      "saved_retrieved": "2026-12-02",
+      "attempts": [],
+      "terminal_api": {
+        "endpoint": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read",
+        "request": {
+          "package": "terminal-bench/terminal-bench",
+          "name": "4-0-0"
+        },
+        "response_sha256": "dc49972cca406f6a6a6831f99155e6aeec1df4fb61992bad64c62148ae0091d1",
+        "same_rows": true,
+        "old_rows": 57,
+        "new_rows": 57,
+        "old_dataset_ids": [
+          "1922072f-a433-429a-8929-350d5e1bcf02"
+        ],
+        "new_dataset_ids": [
+          "1922072f-a433-429a-8929-350d5e1bcf02"
+        ]
+      }
+    },
+    "terminal-bench-4-1": {
+      "category": "terminal",
+      "state": "scope_review",
+      "snapshot": "sources/terminal-bench-4-1/leaderboard_2026-12-13.json",
+      "saved_retrieved": "2026-12-13",
+      "attempts": [],
+      "terminal_api": {
+        "endpoint": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read",
+        "request": {
+          "package": "terminal-bench/terminal-bench",
+          "name": "4-1-0"
+        },
+        "response_sha256": "10a2dd397067cd468f17d4761e3b47aceb3a4907748c3aec539197007d29dfb3",
+        "same_rows": false,
+        "old_rows": 72,
+        "new_rows": 72,
+        "old_dataset_ids": [
+          "753d0cbf-a35c-4f27-8f78-c25a843f1c69"
+        ],
+        "new_dataset_ids": [
+          "4826f824-97a0-4cf4-8e5c-2511e674fb81",
+          "753d0cbf-a35c-4f27-8f78-c25a843f1c69"
+        ]
+      }
+    },
+    "terminal-bench-science-0-1": {
+      "category": "terminal",
+      "state": "scope_review",
+      "snapshot": "sources/terminal-bench-science-0-1/leaderboard_2026-12-08.json",
+      "saved_retrieved": "2026-12-08",
+      "attempts": [],
+      "terminal_api": {
+        "endpoint": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read",
+        "request": {
+          "package": "terminal-bench-science/terminal-bench-science",
+          "name": "v0-1-eval"
+        },
+        "response_sha256": "db2b3f55dbade6627f981964580eb3cc7b1467984c0ac3f9979a42a8c8eae5c4",
+        "same_rows": false,
+        "old_rows": 18,
+        "new_rows": 18,
+        "old_dataset_ids": [
+          "2b817f26-dc4f-4477-8032-2218dcc553b5"
+        ],
+        "new_dataset_ids": [
+          "2b817f26-dc4f-4477-8032-2218dcc553b5"
+        ]
+      },
+      "reason_ja": "18行の投稿IDは同じ。全18行で公式APIの領域別集計が消え、5行で試行数が210から0に変わった。理由が確認できず従来の値を保持。"
+    },
+    "theagentcompany": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/theagentcompany/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://the-agent-company.com/leaderboard",
+          "status": "404"
+        }
+      ]
+    },
+    "toolathlon-verified": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/toolathlon-verified/leaderboard.md",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "toolathlon": {
+      "category": "tool-use",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/toolathlon/leaderboard.md",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "vending-bench-2": {
+      "category": "long-horizon",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/vending-bench-2/vb2_data-2026-11-11.json",
+      "saved_retrieved": "2026-11-11",
+      "attempts": [
+        {
+          "url": "https://andonlabs.com/_app/immutable/nodes/26.BWa4wRWF.js",
+          "status": "404"
+        },
+        {
+          "url": "https://andonlabs.com/_app/immutable/chunks/J0g4tm6a.js",
+          "status": "404"
+        },
+        {
+          "url": "https://andonlabs.com/_app/immutable/chunks/DDnAXsKv.js",
+          "status": "404"
+        }
+      ]
+    },
+    "vending-bench": {
+      "category": "long-horizon",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/vending-bench/leaderboard.tsv",
+      "saved_retrieved": "2026-10-05",
+      "attempts": [
+        {
+          "url": "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js",
+          "status": "404"
+        }
+      ]
+    },
+    "venusbench-mobile": {
+      "category": "computer-use",
+      "state": "snapshot_exact",
+      "snapshot": "sources/venusbench-mobile/venusbench-mobile.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "visualwebarena": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/visualwebarena/sheet_visualwebarena_tab.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    },
+    "webarena": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/webarena/sheet_webarena_tab.json",
+      "saved_retrieved": "2026-10-18",
+      "attempts": []
+    },
+    "webchorearena": {
+      "category": "web",
+      "state": "row_comparison_unverified",
+      "snapshot": "sources/webchorearena/sheet_leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "attempts": []
+    }
+  },
+  "policy_ja": "取得成功だけでは行差分の検証済みとしない。セキュリティは公開集計のみに限定。",
+  "confirmed_unchanged": 30,
+  "remaining": 137,
+  "unchanged_scores_ja": "追加・置換を確証できた性能行なし。取得できたが派生表の全行比較ができない場合と、取得失敗、データ集合の変更を区別。",
+  "grouped_read_only_terminal_api_requests": 6
+}
