@@ -1,0 +1,12 @@
+{
+  "id": "source-refresh-2026-12-18",
+  "name": "公開ベンチマークの取得・比較条件の未確認（2026-12-18）",
+  "tried": [
+    "https://github.com/O6lvl4/agent-bench-matrix/blob/main/sources/audits/2026-12-18/source-check.json",
+    "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+    "https://www.tbench.ai/?efforts=all&version=4.1",
+    "https://huggingface.co/spaces/AssistantBench/leaderboard"
+  ],
+  "reason_ja": "9分野167表を点検し、47表が保存元または同条件の全行に一致。旧音声4表にFullplex 1の比較可能な行を追加（全行順位は未確認）。残り116表は取得・全行照合・比較条件のいずれか未確認。GAIAは91.36%の同点境界のみ変動。Terminal-Bench 4.1は新規1件の集合対応が未確認、Scienceは集計条件に差、AssistantBenchは公式Space障害。未確認の保存スコアは維持。",
+  "retrieved": "2026-12-18"
+}

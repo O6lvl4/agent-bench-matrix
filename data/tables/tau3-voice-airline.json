@@ -37,14 +37,16 @@
   "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/ava-zero_avartha_2026-10-22/submission.json",
   "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json",
   "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1_phonic_2026-10-22/submission.json",
-  "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json"
+  "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json",
+  "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/fullplex-1_resia_2026-11-18/submission.json",
+  "https://taubench.com/assets/index-BwdRI82K.js"
  ],
- "retrieved": "2026-10-31",
- "newest_row_date": "2026-10-27",
- "snapshot": "sources/tau3-voice-airline/submissions.json",
+ "retrieved": "2026-12-18",
+ "newest_row_date": "2026-11-18",
+ "snapshot": "sources/tau3-voice/fullplex-1_2026-12-18.json",
  "paper": "https://arxiv.org/abs/2603.13686",
  "repo": "https://github.com/sierra-research/tau2-bench",
- "notes_ja": "rank はボード既定表示(Standard のみ)での順位で、Custom 提出は rank を null にした。 GPT Liveが別モデルGPT-6 Astraへ委譲する構成は複数モデルとして記録し、単一モデルのマトリクスと当てはめから除外する。",
+ "notes_ja": "rank はボード既定表示(Standard のみ)での順位で、Custom 提出は rank を null にした。 GPT Liveが別モデルGPT-6 Astraへ委譲する構成は複数モデルとして記録し、単一モデルのマトリクスと当てはめから除外する。 過去行の取得元スナップショット: sources/tau3-voice-airline/submissions.json。追加したFullplex 1は旧音声ボードのbase 278問・v1.0ユーザーシミュレータ・1試行/問で、GPT-6 Astraへの常時委譲を含む。全行の最新版の比較順位は未確認のため、追加行のrankはnullで保存順位を再計算しない。",
  "rows": [
   {
    "rank": 1,
@@ -85,6 +87,27 @@
    "open_source": null,
    "org": "Phonic",
    "row_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json"
+  },
+  {
+   "rank": null,
+   "system": "Fullplex 1",
+   "agent": "Fullplex 1",
+   "model_raw": [
+    "Fullplex 1",
+    "gpt-6-astra"
+   ],
+   "model_ids": [
+    "resia-fullplex-1",
+    "gpt-6-astra"
+   ],
+   "model_config": "reasoning: Backend: gpt-6-astra (medium); user sim: v1.0 (gpt-4.1, temperature 0); voice model: resia-fullplex-1; submission type: standard; voice benchmark: 2.0.0; one trial per task; regular speech; delegation mode: always",
+   "score": 88.0,
+   "score_extra": {},
+   "date": "2026-11-18",
+   "verified": true,
+   "open_source": null,
+   "org": "Resia",
+   "row_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/fullplex-1_resia_2026-11-18/submission.json"
   },
   {
    "rank": 2,
