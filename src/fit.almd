@@ -45,7 +45,7 @@ fn fsd(xs: List[Float], m: Float) -> Float = {
 }
 
 fn add_to(mut m: Map[String, Float], k: String, v: Float) -> Unit = {
-  m = map.set(m, k, map.get(m, k) ?? 0.0 + v)
+  m = map.set(m, k, (map.get(m, k) ?? 0.0) + v)
 }
 
 fn distinct(xs: List[String]) -> List[String] = {
@@ -87,7 +87,7 @@ fn z_cells(cells: List[Cell], stats: Map[String, TStat]) -> List[Cell] =
 fn residual_var(zs: List[Cell], base: Map[String, Float], slope: Map[String, Float], a: Map[String, Float], n_models: Int, n_tables: Int) -> Float = {
   var ss = 0.0
   for c in zs {
-    let r = c.v - (map.get(base, c.t) ?? 0.0 + map.get(slope, c.t) ?? 1.0 * map.get(a, c.m) ?? 0.0)
+    let r = c.v - ((map.get(base, c.t) ?? 0.0) + (map.get(slope, c.t) ?? 1.0) * (map.get(a, c.m) ?? 0.0))
     ss = ss + r * r
   }
   let df = list.len(zs) - (n_models + 2 * n_tables)
@@ -103,11 +103,11 @@ fn fit_cells(raw: List[Cell]) -> Fit = {
   var a: Map[String, Float] = map.new()
   var counts: Map[String, Int] = map.new()
   for c in zs {
-    counts = map.set(counts, c.m, map.get(counts, c.m) ?? 0 + 1)
+    counts = map.set(counts, c.m, (map.get(counts, c.m) ?? 0) + 1)
     add_to(a, c.m, c.v)
   }
   // Start from each model's mean standing, then let the tables disagree.
-  for m in models { { a = map.set(a, m, map.get(a, m) ?? 0.0 / float.from(map.get(counts, m) ?? 1)) } }
+  for m in models { { a = map.set(a, m, (map.get(a, m) ?? 0.0) / float.from(map.get(counts, m) ?? 1)) } }
 
   var slope: Map[String, Float] = map.new()
   var base: Map[String, Float] = map.new()
@@ -119,7 +119,7 @@ fn fit_cells(raw: List[Cell]) -> Fit = {
     let am = fmean(avals)
     let asd = fsd(avals, am)
     let scale = if asd > 0.0 then asd else 1.0
-    for m in models { { a = map.set(a, m, (map.get(a, m) ?? 0.0 - am) / scale) } }
+    for m in models { { a = map.set(a, m, ((map.get(a, m) ?? 0.0) - am) / scale) } }
 
     // Each table: least squares of its z on the current ability.
     var n_t: Map[String, Float] = map.new()
@@ -138,10 +138,10 @@ fn fit_cells(raw: List[Cell]) -> Fit = {
     for t in map.keys(stats) {
       let n = map.get(n_t, t) ?? 0.0
       if n > 0.0 then {
-        let abar = map.get(sum_a, t) ?? 0.0 / n
-        let zbar = map.get(sum_z, t) ?? 0.0 / n
-        let vaa = map.get(sum_aa, t) ?? 0.0 - n * abar * abar
-        let vaz = map.get(sum_az, t) ?? 0.0 - n * abar * zbar
+        let abar = (map.get(sum_a, t) ?? 0.0) / n
+        let zbar = (map.get(sum_z, t) ?? 0.0) / n
+        let vaa = (map.get(sum_aa, t) ?? 0.0) - n * abar * abar
+        let vaz = (map.get(sum_az, t) ?? 0.0) - n * abar * zbar
         let s0 = if vaa > 0.0 then vaz / vaa else 1.0
         let s = if s0 < MIN_SLOPE then MIN_SLOPE else s0
         slope = map.set(slope, t, s)
@@ -163,8 +163,8 @@ fn fit_cells(raw: List[Cell]) -> Fit = {
     }
     let lambda = residual_var(zs, base, slope, a, list.len(models), map.len(stats))
     for m in models {
-      let d = map.get(den, m) ?? 0.0 + lambda
-      if d > 0.0 then { a = map.set(a, m, map.get(num, m) ?? 0.0 / d) }
+      let d = (map.get(den, m) ?? 0.0) + lambda
+      if d > 0.0 then { a = map.set(a, m, (map.get(num, m) ?? 0.0) / d) }
     }
     round = round + 1
   }
@@ -172,7 +172,7 @@ fn fit_cells(raw: List[Cell]) -> Fit = {
   // What the fit could not explain, and what that means for one model's number.
   var ss = 0.0
   for c in zs {
-    let r = c.v - (map.get(base, c.t) ?? 0.0 + map.get(slope, c.t) ?? 1.0 * map.get(a, c.m) ?? 0.0)
+    let r = c.v - ((map.get(base, c.t) ?? 0.0) + (map.get(slope, c.t) ?? 1.0) * (map.get(a, c.m) ?? 0.0))
     ss = ss + r * r
   }
   let params = list.len(models) + 2 * map.len(stats)
@@ -187,7 +187,7 @@ fn fit_cells(raw: List[Cell]) -> Fit = {
   }
   let lambda = sigma * sigma
   for m in models {
-    let i = map.get(info, m) ?? 0.0 + lambda
+    let i = (map.get(info, m) ?? 0.0) + lambda
     // A model measured on one weak table gets a number and a wide error bar.
     se = map.set(se, m, if i > 0.0 then sigma / math.sqrt(i) else 0.0)
   }

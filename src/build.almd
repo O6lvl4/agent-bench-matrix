@@ -339,7 +339,7 @@ fn fit_value(f: fit.Fit, models: List[String]) -> Value = {
     if map.contains(f.ability, m) then {
       let fields: List[(String, Value)] = [
         ("rating", value.float(fit.rating(map.get(f.ability, m) ?? 0.0))),
-        ("se", value.float(10.0 * map.get(f.se, m) ?? 0.0)),
+        ("se", value.float(10.0 * (map.get(f.se, m) ?? 0.0))),
         ("n", value.int(map.get(f.counts, m) ?? 0)),
       ]
       some((m, value.object(fields)))
