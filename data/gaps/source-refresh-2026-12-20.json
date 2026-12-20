@@ -1,0 +1,12 @@
+{
+  "id": "source-refresh-2026-12-20",
+  "name": "公開ベンチマークの取得・比較条件の未確認（2026-12-20）",
+  "tried": [
+    "https://github.com/O6lvl4/agent-bench-matrix/blob/main/sources/audits/2026-12-20/source-check.json",
+    "https://huggingface.co/spaces/AssistantBench/leaderboard",
+    "https://www.tbench.ai/?efforts=all&version=4.1",
+    "https://swe-bench-live.github.io/"
+  ],
+  "reason_ja": "9分野167表を点検。79表は保存元または同条件の集計と一致。APEX-Agentsの4表を更新。84表は公式Spaceの障害、全行照合・比較条件の不足、または取得対象外のため保存値を維持。Terminal-Bench 4.1は異なるデータセットIDが混在し、SWE-bench Live Liteは追加行の対象タスク数が既存と異なる。GAIAは91.36%の同点境界のみ変動。",
+  "retrieved": "2026-12-20"
+}

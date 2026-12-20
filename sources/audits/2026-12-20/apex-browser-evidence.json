@@ -1,0 +1,173 @@
+{
+  "retrieved": "2026-12-20",
+  "method": "Embedded JSON leaderboardData from official public pages, exact canonical full score-field projection reassembly; no sample trajectories, self-reported model-card scores, or benchmark reruns.",
+  "tables": [
+    {
+      "id": "apex-agents",
+      "before": 82,
+      "after": 87,
+      "source": "https://www.mercor.com/apex/apex-agents-leaderboard/",
+      "snapshot": "sources/apex-agents/leaderboard_data_2026-12-20.json",
+      "source_digest": "a473ed40dbb82c8f89d0f4777a534f66",
+      "new_models": [
+        [
+          "GPT-6.3 Astra",
+          88.9,
+          79.9
+        ],
+        [
+          "Gemini 4 Helium",
+          87.6,
+          82
+        ],
+        [
+          "DeepSeek-V4.1-Flash-1214",
+          83.1,
+          74
+        ],
+        [
+          "Mistral 5 Flash",
+          76,
+          66.2
+        ],
+        [
+          "Mistral 5 Nano",
+          74.6,
+          63.2
+        ]
+      ],
+      "updated_dates": 2,
+      "snapshot_sha256": "df1f7f655b92d576e1175e3eba9f912904ba0b0ca176930ab79292c4e128a6f8"
+    },
+    {
+      "id": "apex-agents-corporate-lawyer",
+      "before": 81,
+      "after": 85,
+      "source": "https://www.mercor.com/apex/apex-agents-leaderboard/corporate-lawyer-agent/",
+      "snapshot": "sources/apex-agents-corporate-lawyer/leaderboard_data_2026-12-20.json",
+      "source_digest": "4cb07412dbe3c6a4826effcfcb766993",
+      "new_models": [
+        [
+          "Gemini 4 Helium",
+          88.8,
+          75.3
+        ],
+        [
+          "GPT-6.3 Astra",
+          88.4,
+          67.5
+        ],
+        [
+          "Mistral 5 Nano",
+          81.1,
+          62.5
+        ],
+        [
+          "Mistral 5 Flash",
+          78,
+          61.3
+        ]
+      ],
+      "updated_dates": 2,
+      "snapshot_sha256": "0c702c745b4e43a8b6bdcfe3bf1a44b83cca6d6f7e81733730d9d3b4f7e7eff9"
+    },
+    {
+      "id": "apex-agents-management-consultant",
+      "before": 81,
+      "after": 85,
+      "source": "https://www.mercor.com/apex/apex-agents-leaderboard/management-consultant-agent/",
+      "snapshot": "sources/apex-agents-management-consultant/leaderboard_data_2026-12-20.json",
+      "source_digest": "866b48911338378020f2f94d9b1f6ec5",
+      "new_models": [
+        [
+          "Gemini 4 Helium",
+          95.3,
+          94.1
+        ],
+        [
+          "GPT-6.3 Astra",
+          92.1,
+          87.8
+        ],
+        [
+          "Mistral 5 Flash",
+          77.5,
+          69.1
+        ],
+        [
+          "Mistral 5 Nano",
+          75.9,
+          64.7
+        ]
+      ],
+      "updated_dates": 2,
+      "snapshot_sha256": "be10b9a72525d67b8c6f9d084be7d82447f13cc1baef38b6ab48b072ffad6396"
+    },
+    {
+      "id": "apex-agents-investment-banking",
+      "before": 81,
+      "after": 85,
+      "source": "https://www.mercor.com/apex/apex-agents-leaderboard/investment-banking-analyst-agent/",
+      "snapshot": "sources/apex-agents-investment-banking/leaderboard_data_2026-12-20.json",
+      "source_digest": "450cfc316140880011e434a8088d20d7",
+      "new_models": [
+        [
+          "GPT-6.3 Astra",
+          86.1,
+          84.4
+        ],
+        [
+          "Gemini 4 Helium",
+          78.6,
+          76.6
+        ],
+        [
+          "Mistral 5 Flash",
+          72.4,
+          68.4
+        ],
+        [
+          "Mistral 5 Nano",
+          66.8,
+          62.5
+        ]
+      ],
+      "updated_dates": 2,
+      "snapshot_sha256": "01f4238e4372f04edb324ff159adf6347b071f4ba4e5292dc3392e9186e16070"
+    }
+  ],
+  "model_sources": [
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "vendor": "DeepSeek",
+      "open_weights": true,
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "provider_release_note": null
+    },
+    {
+      "id": "gemini-4-helium",
+      "name": "Gemini 4 Helium",
+      "vendor": "Google",
+      "open_weights": null,
+      "source": "https://www.mercor.com/apex/apex-agents-leaderboard/",
+      "provider_release_note": null
+    },
+    {
+      "id": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "vendor": "Mistral AI",
+      "open_weights": true,
+      "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "provider_release_note": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+    },
+    {
+      "id": "mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "vendor": "Mistral AI",
+      "open_weights": true,
+      "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "provider_release_note": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+    }
+  ]
+}
