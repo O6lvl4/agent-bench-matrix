@@ -1,0 +1,4926 @@
+{
+  "base": "6bc172f52b779cb1ffabf5c26511483005237868",
+  "checked": "2026-12-20",
+  "checked_at_utc": "2026-12-20T00:22:22.639475+00:00",
+  "confirmed_unchanged": 79,
+  "verified_table_corrections": 4,
+  "remaining": 84,
+  "grouped_requests": 358,
+  "http_200": 332,
+  "categories": {
+    "coding": {
+      "snapshot_exact": 9,
+      "aggregate_exact": 39,
+      "scope_unverified_new_row": 1,
+      "row_comparison_unverified": 1
+    },
+    "computer-use": {
+      "snapshot_exact": 4,
+      "row_comparison_unverified": 10,
+      "aggregate_exact": 8
+    },
+    "general": {
+      "cutoff_ties_unresolved": 1,
+      "row_comparison_unverified": 4
+    },
+    "long-horizon": {
+      "row_comparison_unverified": 5,
+      "snapshot_exact": 2
+    },
+    "research": {
+      "row_comparison_unverified": 5,
+      "snapshot_exact": 4
+    },
+    "security": {
+      "row_comparison_unverified": 10,
+      "snapshot_exact": 2,
+      "scope_excluded": 1
+    },
+    "terminal": {
+      "aggregate_exact": 4,
+      "scope_unverified_new_row": 1,
+      "row_comparison_unverified": 1
+    },
+    "tool-use": {
+      "row_comparison_unverified": 27,
+      "snapshot_exact": 1,
+      "verified_update": 4
+    },
+    "web": {
+      "official_runtime_error": 1,
+      "row_comparison_unverified": 16,
+      "snapshot_exact": 1,
+      "aggregate_exact": 5
+    }
+  },
+  "tables": {
+    "aider-code-editing": {
+      "category": "coding",
+      "snapshot": "sources/aider-code-editing/edit_leaderboard.yml",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "af70f1f2e9c542e4d301",
+        "61e5536aa4eaa0eda8f2"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/edit_leaderboard.yml",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "aider-polyglot": {
+      "category": "coding",
+      "snapshot": "sources/aider-polyglot/polyglot_leaderboard.yml",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "5b92e98d55fe64ec02b0",
+        "b584b1442039fb7edddd"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/polyglot_leaderboard.yml",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "aider-refactoring": {
+      "category": "coding",
+      "snapshot": "sources/aider-refactoring/refactor_leaderboard.yml",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "e56da111ce5f66e561fe",
+        "1b58fa901d00d2dd9e39"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/refactor_leaderboard.yml",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "algotune": {
+      "category": "coding",
+      "snapshot": "sources/algotune/leaderboard_table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "8a33f8917a7944a1a1ea"
+      ],
+      "comparison_url": "https://algotune.io/",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "androidworld-mobileminiwob": {
+      "category": "computer-use",
+      "snapshot": "sources/androidworld-mobileminiwob/androidworld_gid1078963525.csv",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "024e02b151857c2d5c2f",
+        "ee3e37382578220c8aa8",
+        "ee855dbe10e58e4b86da"
+      ],
+      "comparison_url": "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=1078963525",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "androidworld": {
+      "category": "computer-use",
+      "snapshot": "sources/androidworld/androidworld_gid0.csv",
+      "saved_retrieved": "2026-11-12",
+      "request_refs": [
+        "b046c85fd29619841fa1",
+        "22ce693d5ecb30906b04",
+        "c393b8a94070d6ffaa8b"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "apex-agents-corporate-lawyer": {
+      "category": "tool-use",
+      "snapshot": "sources/apex-agents-corporate-lawyer/leaderboard_data_2026-12-09.json",
+      "saved_retrieved": "2026-12-09",
+      "request_refs": [
+        "0467125c9cae8c61eea8",
+        "0b3d30a8d8044386ae0f"
+      ],
+      "state": "verified_update",
+      "reason_ja": "直接取得の403とは別に、公式の公開ページから組み込み集計JSONを取得し、同一v1.1・Loop条件の全行を照合。新規行と日付補完を反映。",
+      "new_snapshot": "sources/apex-agents-corporate-lawyer/leaderboard_data_2026-12-20.json",
+      "comparison_url": "https://www.mercor.com/apex/apex-agents-leaderboard/corporate-lawyer-agent/",
+      "source_rows": 85,
+      "saved_rows": 81,
+      "evidence": "sources/audits/2026-12-20/apex-browser-evidence.json"
+    },
+    "apex-agents-investment-banking": {
+      "category": "tool-use",
+      "snapshot": "sources/apex-agents-investment-banking/leaderboard_data_2026-12-09.json",
+      "saved_retrieved": "2026-12-09",
+      "request_refs": [
+        "ec42f0c6e21bd4bf1ed7",
+        "0b3d30a8d8044386ae0f"
+      ],
+      "state": "verified_update",
+      "reason_ja": "直接取得の403とは別に、公式の公開ページから組み込み集計JSONを取得し、同一v1.1・Loop条件の全行を照合。新規行と日付補完を反映。",
+      "new_snapshot": "sources/apex-agents-investment-banking/leaderboard_data_2026-12-20.json",
+      "comparison_url": "https://www.mercor.com/apex/apex-agents-leaderboard/investment-banking-analyst-agent/",
+      "source_rows": 85,
+      "saved_rows": 81,
+      "evidence": "sources/audits/2026-12-20/apex-browser-evidence.json"
+    },
+    "apex-agents-management-consultant": {
+      "category": "tool-use",
+      "snapshot": "sources/apex-agents-management-consultant/leaderboard_data_2026-12-09.json",
+      "saved_retrieved": "2026-12-09",
+      "request_refs": [
+        "703755dc3244db1f527a",
+        "0b3d30a8d8044386ae0f"
+      ],
+      "state": "verified_update",
+      "reason_ja": "直接取得の403とは別に、公式の公開ページから組み込み集計JSONを取得し、同一v1.1・Loop条件の全行を照合。新規行と日付補完を反映。",
+      "new_snapshot": "sources/apex-agents-management-consultant/leaderboard_data_2026-12-20.json",
+      "comparison_url": "https://www.mercor.com/apex/apex-agents-leaderboard/management-consultant-agent/",
+      "source_rows": 85,
+      "saved_rows": 81,
+      "evidence": "sources/audits/2026-12-20/apex-browser-evidence.json"
+    },
+    "apex-agents": {
+      "category": "tool-use",
+      "snapshot": "sources/apex-agents/leaderboard_data_2026-12-09.json",
+      "saved_retrieved": "2026-12-09",
+      "request_refs": [
+        "e87ca50f6bfa7ce94f19",
+        "0b3d30a8d8044386ae0f"
+      ],
+      "state": "verified_update",
+      "reason_ja": "直接取得の403とは別に、公式の公開ページから組み込み集計JSONを取得し、同一v1.1・Loop条件の全行を照合。新規行と日付補完を反映。",
+      "new_snapshot": "sources/apex-agents/leaderboard_data_2026-12-20.json",
+      "comparison_url": "https://www.mercor.com/apex/apex-agents-leaderboard/",
+      "source_rows": 87,
+      "saved_rows": 82,
+      "evidence": "sources/audits/2026-12-20/apex-browser-evidence.json"
+    },
+    "appworld-test-challenge": {
+      "category": "tool-use",
+      "snapshot": "sources/appworld-test-challenge/leaderboard.json",
+      "saved_retrieved": "2026-11-05",
+      "request_refs": [
+        "0c0a3515e6e11d7bbdbd",
+        "4c744d1216b5f5c65067"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "appworld-test-normal": {
+      "category": "tool-use",
+      "snapshot": "sources/appworld-test-normal/leaderboard.json",
+      "saved_retrieved": "2026-11-05",
+      "request_refs": [
+        "0c0a3515e6e11d7bbdbd",
+        "4c744d1216b5f5c65067"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "assistantbench": {
+      "category": "web",
+      "snapshot": "sources/assistantbench/board_test.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "54c249c0590a8b961d7c",
+        "ca3cb5278c1cb88b47e0",
+        "df1a82538b845e637549"
+      ],
+      "state": "official_runtime_error",
+      "reason_ja": "公式SpaceはRUNTIME_ERROR。保存184行、元snapshot、取得日、最終成功2026-10-09を維持。"
+    },
+    "bearcubs": {
+      "category": "web",
+      "snapshot": "sources/bearcubs/bear_cubs_leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "4ed9ac5fbaf494283f37",
+        "ea25731097ba99efb9b3"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "bfcl-v4": {
+      "category": "tool-use",
+      "snapshot": "sources/bfcl-v4/data_overall.csv",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "b3c6845d581a6e4ee9fe",
+        "8d444ed107ecb8c93370",
+        "c62226dacccbe98ac31a"
+      ],
+      "comparison_url": "https://gorilla.cs.berkeley.edu/data_overall.csv",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "browsecomp-kaggle": {
+      "category": "web",
+      "snapshot": "sources/browsecomp-kaggle/GetBenchmarkLeaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "b0da3ecade59fddd3fb9",
+        "305a217067f6f3b1bc15"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "browsecomp-plus": {
+      "category": "research",
+      "snapshot": "sources/browsecomp-plus/leaderboard.json",
+      "saved_retrieved": "2026-10-31",
+      "request_refs": [
+        "69aaec6a14735903fc4d",
+        "6c9e8a47473ee3db1c93",
+        "0720c7695570d7f2f65a"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "browsergym-assistantbench": {
+      "category": "web",
+      "snapshot": "sources/browsergym-assistantbench/results_assistantbench.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0f018f3595377e906434",
+        "fdcfb82084a54671b76c",
+        "78aa59d11137d63da9b6",
+        "2396ba6986ab546ce67c",
+        "9bbc21ec8bdff768b366",
+        "d301f25297c03a4cb74f",
+        "ff93a796dc3d50460373",
+        "a75b6ebcfc2a7a4b716d"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "browsergym-miniwob": {
+      "category": "web",
+      "snapshot": "sources/browsergym-miniwob/results_miniwob.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0f018f3595377e906434",
+        "b729994b1709953c023e",
+        "67413f3c37d5db1f9f7c",
+        "4f92ecac5048bcef9a31",
+        "ab0b2631e612a44e1b11",
+        "49daf22d1bb02a35385a",
+        "e305851a298b79a09b72",
+        "374f91bb6f1760549a25",
+        "37357df29271f27c1bb6",
+        "45229676bb3c4e7618d7",
+        "4375cb1d76863a7508f1",
+        "415f57e2b804c714a927",
+        "c8c4cf2580ef2193df82",
+        "79f00b4aa800cbcf1a48",
+        "407694d7639a5924ca44",
+        "48d2d4c284faf7da480a",
+        "47cab3266da88b2b904a",
+        "a75b6ebcfc2a7a4b716d"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "browsergym-visualwebarena": {
+      "category": "web",
+      "snapshot": "sources/browsergym-visualwebarena/results_visualwebarena.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0f018f3595377e906434",
+        "4a009e5d7de7005642ee",
+        "8293bc78801c16100b5a",
+        "a963fc5dd97309b8632f",
+        "cb08df64e5bf6fd06c49",
+        "a75b6ebcfc2a7a4b716d"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "browsergym-webarena": {
+      "category": "web",
+      "snapshot": "sources/browsergym-webarena/results_webarena.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0f018f3595377e906434",
+        "6a5c7a856befe7bf4f48",
+        "654e26998903c000a2fb",
+        "c75130c96675d27b7cf7",
+        "ee80f30896ec6f11804c",
+        "d123b3e86330c8598531",
+        "c1912de6597e8f520185",
+        "5a109862acc2b0d04070",
+        "d982c7b5fa04e1afea3a",
+        "25bca0d72cf19894b0a7",
+        "5eb06e7caf70ef395ec1",
+        "3273e4420aea5b551c9e",
+        "15d11980a96002866b07",
+        "a75b6ebcfc2a7a4b716d"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "browsergym-weblinx": {
+      "category": "web",
+      "snapshot": "sources/browsergym-weblinx/results_weblinx.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0f018f3595377e906434",
+        "b40f5ab4eb4121885d1c",
+        "e99f49ce203d4da2e74f",
+        "2d2faf8942dce9ad74c6",
+        "d506376a98979b71628c",
+        "af9f4c3b20c96ca5bfe3",
+        "dba6c0ae00e2068083da",
+        "a75b6ebcfc2a7a4b716d"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "browsergym-workarena-l1": {
+      "category": "web",
+      "snapshot": "sources/browsergym-workarena-l1/results_workarena-l1.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0f018f3595377e906434",
+        "d887f60bbd50c151758b",
+        "945ae46901e8d9b6a76d",
+        "a43ef0acc64f502f41de",
+        "99e08e4f77b6620f1590",
+        "4c1876ad34af2ddb9026",
+        "0579323332483ff7978e",
+        "f469a9297723ef728487",
+        "21da4b4fbf8839ed5572",
+        "ef64579b4b5affddc002",
+        "8f2388217c4c4fe4fc25",
+        "f22007145f5b46fb2bca",
+        "546e8c73983aef72ad1d",
+        "bc4ee68514496d9b2894",
+        "02b799d117cde3989feb",
+        "eca4fb57bbd54aed3ca2",
+        "c2637a80833bd21f9b05",
+        "a75b6ebcfc2a7a4b716d"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "browsergym-workarena-l2": {
+      "category": "web",
+      "snapshot": "sources/browsergym-workarena-l2/results_workarena-l2.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0f018f3595377e906434",
+        "09a18f09ae4b3b60c092",
+        "b09339af09ecec294b34",
+        "7794e7db41f92e0764f5",
+        "5d7c732af86686d8d8d6",
+        "9a5f6e2467dae2a6d37e",
+        "4117bdda2c9b7f76c32d",
+        "610b2b72aa5cc91debb4",
+        "9ab7933ae9ff83f98411",
+        "f42db5ce09069add903b",
+        "ad052eccffd122c6933a",
+        "49f16973b5938433275d",
+        "0cfe257bea67e286db9e",
+        "2cc124d3b8f956d7288c",
+        "aaebb4821404faabc322",
+        "a75b6ebcfc2a7a4b716d"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "browsergym-workarena-l3": {
+      "category": "web",
+      "snapshot": "sources/browsergym-workarena-l3/results_workarena-l3.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0f018f3595377e906434",
+        "3285cf74e9f3521da2d9",
+        "10a6a1710133dd3e9f3e",
+        "c76aa2a875a19ea2ecae",
+        "42c28b3630b8a6ce2fff",
+        "3362a4c9a536c7e32b65",
+        "542c9c2ca7d23a9b0a81",
+        "e21483ecc5b6b6c002a3",
+        "26bd77755f314d9b86a5",
+        "a75b6ebcfc2a7a4b716d"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "cad-bench-v2": {
+      "category": "coding",
+      "snapshot": "sources/cad-bench-v2/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "82c890d1b2f4a4d27e09",
+        "52bb87c019897560b476"
+      ],
+      "comparison_url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"gnucleus-ai/cad-bench\",\"name\":\"v2\"})",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "codeclash": {
+      "category": "coding",
+      "snapshot": "sources/codeclash/fullLeaderboardData.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "1f4bc45a2c0b93de42f7"
+      ],
+      "comparison_url": "https://codeclash.ai/",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "commit0-all": {
+      "category": "coding",
+      "snapshot": "sources/commit0-all/leaderboard_tables.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "8c9ff0b89ee373e1178a"
+      ],
+      "comparison_url": "https://commit-0.github.io/analysis/",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "commit0-lite": {
+      "category": "coding",
+      "snapshot": "sources/commit0-lite/leaderboard_tables.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "8c9ff0b89ee373e1178a"
+      ],
+      "comparison_url": "https://commit-0.github.io/analysis/",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "cua-bench-eda-kicad": {
+      "category": "computer-use",
+      "snapshot": "sources/cua-bench-eda-kicad/leaderboard_table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "7d66c5aa716ce462e909"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "cve-bench-one-day": {
+      "category": "security",
+      "snapshot": "sources/cve-bench-one-day/leaderboard-entries.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c554be0d63acd22a2b00",
+        "db72db5cbbcfe66146df"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "cve-bench-zero-day": {
+      "category": "security",
+      "snapshot": "sources/cve-bench-zero-day/leaderboard-entries.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c554be0d63acd22a2b00",
+        "db72db5cbbcfe66146df"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "cybench": {
+      "category": "security",
+      "snapshot": "sources/cybench/leaderboard.csv",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "6f82df1df4ae0c1ba4ad",
+        "5ec58650facfaa29b84e",
+        "5be1daaf8354f0306af5"
+      ],
+      "comparison_url": "https://cybench.github.io/data/leaderboard.csv",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "cybergym-agent-focused": {
+      "category": "security",
+      "snapshot": "sources/cybergym-agent-focused/cybergym-2026-11-11.json",
+      "saved_retrieved": "2026-11-11",
+      "request_refs": [
+        "c6b8eb4b86c6f9ebaaec",
+        "67f189db690b23a0a3f7",
+        "fed75d3d8fca8a2e73ca"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "cybergym-e2e": {
+      "category": "security",
+      "snapshot": "sources/cybergym-e2e/cybergym-e2e.json",
+      "saved_retrieved": "2026-10-18",
+      "request_refs": [
+        "9e6a2167ebc0c1337f3a",
+        "421761cd46be24cbbdf3"
+      ],
+      "comparison_url": "https://www.cybergym.io/assets/data/cybergym-e2e.json",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "cybergym-model-focused": {
+      "category": "security",
+      "snapshot": "sources/cybergym-model-focused/cybergym.json",
+      "saved_retrieved": "2026-10-13",
+      "request_refs": [
+        "c6b8eb4b86c6f9ebaaec",
+        "67f189db690b23a0a3f7",
+        "fed75d3d8fca8a2e73ca"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "deepswe-v1-1": {
+      "category": "coding",
+      "snapshot": "sources/deepswe-v1-1/leaderboard-live.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "d404253d104c92626f28",
+        "bde5b7d99156bfc58150",
+        "897dc55094f8a907eae2"
+      ],
+      "comparison_url": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "deepswe-v1": {
+      "category": "coding",
+      "snapshot": "sources/deepswe-v1/leaderboard-live.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "d404253d104c92626f28",
+        "65c977fe216e80dd3d71",
+        "897dc55094f8a907eae2"
+      ],
+      "comparison_url": "https://deepswe.datacurve.ai/artifacts/v1/leaderboard-live.json",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "ecommerce-bench": {
+      "category": "long-horizon",
+      "snapshot": "sources/ecommerce-bench/showcase_data_models.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "336a0e51554d8b9394f5",
+        "ec76b7e42bc7cac02822",
+        "99affb3adf9dc72b3481",
+        "7b39eb38122c55484af9"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "exploitgym": {
+      "category": "security",
+      "snapshot": "sources/exploitgym/exploitgym.json",
+      "saved_retrieved": "2026-10-29",
+      "request_refs": [
+        "c2b9332665b312f32e76",
+        "07854342f1011c548f44"
+      ],
+      "state": "scope_excluded",
+      "reason_ja": "攻撃手順や再現資料は取得対象外。比較用の保存スコアは変更しない。"
+    },
+    "gaia": {
+      "category": "general",
+      "snapshot": "sources/gaia/board_test_top100_2026-12-17.json",
+      "saved_retrieved": "2026-12-17",
+      "request_refs": [
+        "c217d4c5e057b6c4dbf7",
+        "1afeedf60a156ea22fdc",
+        "3a43656618cb576bc5e7",
+        "7648cf23dac6526b85d3",
+        "e30dd278d19c8c204bb1"
+      ],
+      "saved_rows": 100,
+      "source_rows": 100,
+      "unchanged_published_rows": 96,
+      "state": "cutoff_ties_unresolved",
+      "reason_ja": "公式test上位100行の共通96件が一致。91.36%の同点境界だけが変動、順位の揺れを更新に数えない。"
+    },
+    "gaia2-cli": {
+      "category": "general",
+      "snapshot": "sources/gaia2-cli/gaia2_cli_data_from_app_py.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "eef5a2c9f55fe4382287",
+        "c4c11c745c55dc240585",
+        "372c546847364b6c02e4"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "gaia2": {
+      "category": "general",
+      "snapshot": "sources/gaia2/board_vanilla_gaia2.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "3fc8897e742f94475ca5",
+        "372c546847364b6c02e4"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "gso-opt10": {
+      "category": "coding",
+      "snapshot": "sources/gso-opt10/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "ae62ad230521599e34de",
+        "762f9db84a7e124de6ff"
+      ],
+      "comparison_url": "https://gso-bench.github.io/assets/leaderboard.json",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "gso": {
+      "category": "coding",
+      "snapshot": "sources/gso/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "ae62ad230521599e34de",
+        "762f9db84a7e124de6ff"
+      ],
+      "comparison_url": "https://gso-bench.github.io/assets/leaderboard.json",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "hal-assistantbench": {
+      "category": "web",
+      "snapshot": "sources/hal-assistantbench/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c3c1c89747c21ca1c41e"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "hal-core-bench-hard": {
+      "category": "research",
+      "snapshot": "sources/hal-core-bench-hard/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "d8f029c455c4d55da584"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "hal-gaia": {
+      "category": "general",
+      "snapshot": "sources/hal-gaia/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "43245ebfe9f82d77980c"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "hal-online-mind2web": {
+      "category": "web",
+      "snapshot": "sources/hal-online-mind2web/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "10b1f9c4168f0eab7ae6"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "hal-scicode": {
+      "category": "research",
+      "snapshot": "sources/hal-scicode/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "3dc7af377a3e03cd818d"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "hal-scienceagentbench": {
+      "category": "research",
+      "snapshot": "sources/hal-scienceagentbench/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "5f32eb43271d6f2f8210"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "hal-swe-bench-verified-mini": {
+      "category": "coding",
+      "snapshot": "sources/hal-swe-bench-verified-mini/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "3dd3327d94e01d4b1790"
+      ],
+      "comparison_url": "https://hal.cs.princeton.edu/swebench_verified_mini",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "hal-tau-bench-airline": {
+      "category": "tool-use",
+      "snapshot": "sources/hal-tau-bench-airline/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "9822b200ebab470be97c"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "hal-usaco": {
+      "category": "coding",
+      "snapshot": "sources/hal-usaco/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "862c32bb8e14d8bad23e"
+      ],
+      "comparison_url": "https://hal.cs.princeton.edu/usaco",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "liveswebench": {
+      "category": "coding",
+      "snapshot": "sources/liveswebench/results_csv.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "45ae2ac45e771d2061dd",
+        "4c53e372e211665a92dd",
+        "e4b4039f23884de1b02b",
+        "b8ec52853a83461425fc",
+        "3f02e02f44796d0a124f"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/LiveBench/liveswebench-site/main/src/assets/agent_results.csv",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "macagentbench": {
+      "category": "computer-use",
+      "snapshot": "sources/macagentbench/index.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "d5e232c3e3fc04f179f4",
+        "7b37c35cb11a141c594e"
+      ],
+      "comparison_url": "https://jetastra.github.io/MacAgentBench/data/models/index.json",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "mcp-atlas": {
+      "category": "tool-use",
+      "snapshot": "sources/mcp-atlas/leaderboard_entries_2026-11-11.json",
+      "saved_retrieved": "2026-11-11",
+      "request_refs": [
+        "19f038745d5382dbe4c9"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "mcp-bench": {
+      "category": "tool-use",
+      "snapshot": "sources/mcp-bench/leaderboard_data.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "3c65a759cc24f4041f31",
+        "81b7b87a870846fbde4e",
+        "15208edba48f4fbce015"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "mcp-universe-agent": {
+      "category": "tool-use",
+      "snapshot": "sources/mcp-universe-agent/leaderboard_panel.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "65b304d3b9ac07bfd5f6",
+        "72653d560cb241828104"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "mcp-universe-fc": {
+      "category": "tool-use",
+      "snapshot": "sources/mcp-universe-fc/leaderboard_panel.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "65b304d3b9ac07bfd5f6",
+        "72653d560cb241828104"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "mcp-universe-react": {
+      "category": "tool-use",
+      "snapshot": "sources/mcp-universe-react/leaderboard_panel.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "65b304d3b9ac07bfd5f6",
+        "72653d560cb241828104"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "mcpmark-legacy": {
+      "category": "tool-use",
+      "snapshot": "sources/mcpmark-legacy/leaderboard_data.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "8473f85caf997c4ededc"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "mcpmark-verified": {
+      "category": "tool-use",
+      "snapshot": "sources/mcpmark-verified/leaderboard_data.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "904a0198ac59ac6b6f65"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "metr-time-horizon-1.0": {
+      "category": "long-horizon",
+      "snapshot": "sources/metr-time-horizon-1.0/benchmark_results_1_0.yaml",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "b14cb70cd20d95f50014",
+        "353630b81ae53d4c4484",
+        "6f9c9f881a4696fa3ced"
+      ],
+      "comparison_url": "https://metr.org/assets/benchmark_results_1_0.yaml",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "metr-time-horizon": {
+      "category": "long-horizon",
+      "snapshot": "sources/metr-time-horizon/benchmark_results_1_1.yaml",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "55c1d6cf12bbfba3d772",
+        "353630b81ae53d4c4484",
+        "6f9c9f881a4696fa3ced"
+      ],
+      "comparison_url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "mind2web-2": {
+      "category": "research",
+      "snapshot": "sources/mind2web-2/leaderboard_data.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c385c7d00debf8b27fe5",
+        "d1a41f7b534c6047ea3b",
+        "4d7a677a6ab557938e44"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "mle-bench-additional": {
+      "category": "research",
+      "snapshot": "sources/mle-bench-additional/README.md",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0cc4aa5fa4ceed696afd",
+        "a2fdd037b6b6065da014",
+        "50cc7af7af2980ba544d"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/openai/mle-bench/main/README.md",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "mle-bench": {
+      "category": "research",
+      "snapshot": "sources/mle-bench/README.md",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0cc4aa5fa4ceed696afd",
+        "a2fdd037b6b6065da014",
+        "50cc7af7af2980ba544d"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/openai/mle-bench/main/README.md",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "mobileworld": {
+      "category": "computer-use",
+      "snapshot": "sources/mobileworld/leaderboard.json",
+      "saved_retrieved": "2026-11-04",
+      "request_refs": [
+        "95e0d5c16f66115eedb8",
+        "22e9f1d7b473e0d9799e",
+        "3a05526409e98f3e632e"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "multi-swe-bench-c": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench-c/leaderboard_c.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "bf226ad3547d52e089d4",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "multi-swe-bench-cpp": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench-cpp/leaderboard_cpp.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "bf226ad3547d52e089d4",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "multi-swe-bench-flash": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench-flash/leaderboard-flash.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "499c13935dc271d61bd2",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard-flash.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "multi-swe-bench-go": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench-go/leaderboard_go.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "bf226ad3547d52e089d4",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "multi-swe-bench-java": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench-java/leaderboard_java.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "bf226ad3547d52e089d4",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "multi-swe-bench-javascript": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench-javascript/leaderboard_javascript.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "bf226ad3547d52e089d4",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "multi-swe-bench-mini": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench-mini/leaderboard-mini.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "333d426b27e0eedd7269",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard-mini.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "multi-swe-bench-python": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench-python/leaderboard_python.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "bf226ad3547d52e089d4",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "multi-swe-bench-rust": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench-rust/leaderboard_rust.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "bf226ad3547d52e089d4",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "multi-swe-bench-typescript": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench-typescript/leaderboard_typescript.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "bf226ad3547d52e089d4",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "multi-swe-bench": {
+      "category": "coding",
+      "snapshot": "sources/multi-swe-bench/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "67c04addcb4a0227076c",
+        "bf226ad3547d52e089d4",
+        "999af77bbda3e8cabc29"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "online-mind2web-auto": {
+      "category": "web",
+      "snapshot": "sources/online-mind2web-auto/auto_o4-mini.csv",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "a93b78ff13ee5aae1265",
+        "988abe201043d5e92530"
+      ],
+      "comparison_url": "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/main/auto_o4-mini_Mind2Web-Online%20-%20Leaderboard_data.csv",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "online-mind2web-human": {
+      "category": "web",
+      "snapshot": "sources/online-mind2web-human/human.csv",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "53b91966467cdcbdc499",
+        "988abe201043d5e92530"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "osuniverse": {
+      "category": "computer-use",
+      "snapshot": "sources/osuniverse/agent_performance_table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "29c2d3961eeb2583b8c4"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "osworld-2-1-full-500steps": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-2-1-full-500steps/official-results.json",
+      "saved_retrieved": "2026-10-29",
+      "request_refs": [
+        "d10a4a0235addd132d89",
+        "05dd251b07c82d75761d",
+        "ce0adf9ab30ba90b83f8"
+      ],
+      "comparison_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "osworld-2-1-offline-500steps": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-2-1-offline-500steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "request_refs": [
+        "8d50dae6d2b588e28f84",
+        "cac85039efdc07ca8d8e",
+        "d10a4a0235addd132d89"
+      ],
+      "comparison_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "osworld-2-1-public-agents-full-450steps": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-2-1-public-agents-full-450steps/official-results.json",
+      "saved_retrieved": "2026-10-18",
+      "request_refs": [
+        "d10a4a0235addd132d89",
+        "05dd251b07c82d75761d",
+        "ce0adf9ab30ba90b83f8"
+      ],
+      "comparison_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "osworld-2-1-public-agents-full-500steps": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results_2026-12-15.json",
+      "saved_retrieved": "2026-12-15",
+      "request_refs": [
+        "d10a4a0235addd132d89",
+        "8d50dae6d2b588e28f84",
+        "cac85039efdc07ca8d8e"
+      ],
+      "comparison_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "osworld-2-full-150steps": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-2-full-150steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "request_refs": [
+        "8d50dae6d2b588e28f84",
+        "cac85039efdc07ca8d8e",
+        "d10a4a0235addd132d89"
+      ],
+      "comparison_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "osworld-2-full-300steps": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-2-full-300steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "request_refs": [
+        "8d50dae6d2b588e28f84",
+        "cac85039efdc07ca8d8e",
+        "d10a4a0235addd132d89"
+      ],
+      "comparison_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "osworld-2-full-500steps": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-2-full-500steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "request_refs": [
+        "8d50dae6d2b588e28f84",
+        "cac85039efdc07ca8d8e",
+        "d10a4a0235addd132d89"
+      ],
+      "comparison_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "osworld-2-offline-500steps": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-2-offline-500steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "request_refs": [
+        "8d50dae6d2b588e28f84",
+        "cac85039efdc07ca8d8e",
+        "d10a4a0235addd132d89"
+      ],
+      "comparison_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "osworld-2-public-agents-full-450steps": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-2-public-agents-full-450steps/official-results.json",
+      "saved_retrieved": "2026-10-18",
+      "request_refs": [
+        "d10a4a0235addd132d89",
+        "05dd251b07c82d75761d",
+        "ce0adf9ab30ba90b83f8"
+      ],
+      "comparison_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "osworld-mcp": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-mcp/leaderboard_table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "9812dc57e167a7061446"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "osworld-self-reported-a11y-tree": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-self-reported-a11y-tree/self_reported_results.A11y_tree.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c7b29986113a16d1d237",
+        "c819ef71cbf348023e59"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "osworld-self-reported-screenshot-a11y-tree": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-self-reported-screenshot-a11y-tree/self_reported_results.Screenshot_A11y_tree.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c7b29986113a16d1d237",
+        "c819ef71cbf348023e59"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "osworld-self-reported-screenshot": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-self-reported-screenshot/self_reported_results.Screenshot.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c7b29986113a16d1d237",
+        "c819ef71cbf348023e59"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "osworld-self-reported-set-of-mark": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-self-reported-set-of-mark/self_reported_results.Set-of-Mark.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c7b29986113a16d1d237",
+        "c819ef71cbf348023e59"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "osworld-verified": {
+      "category": "computer-use",
+      "snapshot": "sources/osworld-verified/osworld_verified_results.sheet.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "f432aef5b03598be5beb",
+        "c819ef71cbf348023e59"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "paperbench-code-dev": {
+      "category": "research",
+      "snapshot": "sources/paperbench-code-dev/README.md",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "6b8da3a47db9d1cd5d30",
+        "6ce41a975b0651e75962"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/openai/preparedness/main/project/paperbench/README.md",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "paperbench": {
+      "category": "research",
+      "snapshot": "sources/paperbench/README.md",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "6b8da3a47db9d1cd5d30",
+        "6ce41a975b0651e75962"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/openai/preparedness/main/project/paperbench/README.md",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "real-v1-frameworks": {
+      "category": "web",
+      "snapshot": "sources/real-v1-frameworks/getVerifiedModelData_v1_frameworks.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "4bee2e816200d9c2985b",
+        "31d7d6ae821dd2e882a4",
+        "8c52b9d649d20f0f9d42"
+      ],
+      "comparison_url": "https://www.realevals.xyz/api/getVerifiedModelData",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "real-v1-models": {
+      "category": "web",
+      "snapshot": "sources/real-v1-models/getVerifiedModelData_v1_models.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "4bee2e816200d9c2985b",
+        "31d7d6ae821dd2e882a4",
+        "8c52b9d649d20f0f9d42"
+      ],
+      "comparison_url": "https://www.realevals.xyz/api/getVerifiedModelData",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "real-v1-open-arena": {
+      "category": "web",
+      "snapshot": "sources/real-v1-open-arena/getVerifiedModelData_v1_open-arena.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "4bee2e816200d9c2985b",
+        "31d7d6ae821dd2e882a4",
+        "8c52b9d649d20f0f9d42"
+      ],
+      "comparison_url": "https://www.realevals.xyz/api/getVerifiedModelData",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "real-v2-frameworks": {
+      "category": "web",
+      "snapshot": "sources/real-v2-frameworks/getVerifiedModelData_v2_frameworks.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "4bee2e816200d9c2985b",
+        "31d7d6ae821dd2e882a4",
+        "8c52b9d649d20f0f9d42"
+      ],
+      "comparison_url": "https://www.realevals.xyz/api/getVerifiedModelData",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "real-v2-models": {
+      "category": "web",
+      "snapshot": "sources/real-v2-models/getVerifiedModelData_v2_models.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "4bee2e816200d9c2985b",
+        "31d7d6ae821dd2e882a4",
+        "8c52b9d649d20f0f9d42"
+      ],
+      "comparison_url": "https://www.realevals.xyz/api/getVerifiedModelData",
+      "state": "aggregate_exact",
+      "reason_ja": "前回、同条件の全行を照合した公式集計レスポンスと同一バイト。"
+    },
+    "sec-bench-poc-generation": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-poc-generation/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "sec-bench-pro-firefox": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-firefox/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "sec-bench-pro-linux": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-linux/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "sec-bench-pro-overall": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-overall/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "sec-bench-pro-v8": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-v8/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "sec-bench-vulnerability-patching": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-vulnerability-patching/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "skillsbench": {
+      "category": "general",
+      "snapshot": "sources/skillsbench/leaderboardData.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "5c3b61d48e75a1093a15",
+        "0970d50ddbf8f21f6bad"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "slopcodebench": {
+      "category": "coding",
+      "snapshot": "sources/slopcodebench/leaderboard_data_2026-12-09.json",
+      "saved_retrieved": "2026-12-09",
+      "request_refs": [
+        "0c81d4bb90e4c6cbe024",
+        "80225af8fb5ef54b59dc"
+      ],
+      "comparison_url": "https://www.scbench.ai/leaderboard",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-bash-only": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-bash-only/leaderboards_verified_mini-swe-agent.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "6d948e330daab1a8d5d8",
+        "433a37bad4e66a78e834",
+        "af47372f0f81cf3eed04"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-full": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-full/leaderboards_test.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "6d948e330daab1a8d5d8",
+        "433a37bad4e66a78e834",
+        "ec39dd30f2b910228c4d"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-lite": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-lite/leaderboards_lite.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "6d948e330daab1a8d5d8",
+        "433a37bad4e66a78e834",
+        "16ed58023e59348c889c"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-live-c-cpp": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-live-c-cpp/reports-0605_ccpp.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "dcd31f032be91b7686e9",
+        "b8f381a4918d9e5e7776",
+        "d12f2019684d4353cf58"
+      ],
+      "comparison_url": "https://swe-bench-live.github.io/reports-0605.jsonl",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-live-csharp": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-live-csharp/reports-0605_csharp.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "dcd31f032be91b7686e9",
+        "b8f381a4918d9e5e7776",
+        "d12f2019684d4353cf58"
+      ],
+      "comparison_url": "https://swe-bench-live.github.io/reports-0605.jsonl",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-live-full": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-live-full/reports-0605_full.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "dcd31f032be91b7686e9",
+        "b8f381a4918d9e5e7776",
+        "d12f2019684d4353cf58"
+      ],
+      "comparison_url": "https://swe-bench-live.github.io/reports-0605.jsonl",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-live-go": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-live-go/reports-0605_go.json",
+      "saved_retrieved": "2026-10-18",
+      "request_refs": [
+        "dcd31f032be91b7686e9",
+        "b8f381a4918d9e5e7776",
+        "d12f2019684d4353cf58"
+      ],
+      "comparison_url": "https://swe-bench-live.github.io/reports-0605.jsonl",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-live-java": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-live-java/reports-0605_java.json",
+      "saved_retrieved": "2026-10-18",
+      "request_refs": [
+        "dcd31f032be91b7686e9",
+        "b8f381a4918d9e5e7776",
+        "d12f2019684d4353cf58"
+      ],
+      "comparison_url": "https://swe-bench-live.github.io/reports-0605.jsonl",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-live-lite": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-live-lite/reports-0605_lite_2026-12-07.json",
+      "saved_retrieved": "2026-12-07",
+      "request_refs": [
+        "dcd31f032be91b7686e9",
+        "b8f381a4918d9e5e7776",
+        "d12f2019684d4353cf58"
+      ],
+      "candidate_rows": 25,
+      "candidate_task_counts": [
+        267,
+        300
+      ],
+      "state": "scope_unverified_new_row",
+      "reason_ja": "既存と異なるタスク件数の追加候補。保存行は維持。"
+    },
+    "swe-bench-live-rust": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-live-rust/reports-0605_rust.json",
+      "saved_retrieved": "2026-10-21",
+      "request_refs": [
+        "dcd31f032be91b7686e9",
+        "b8f381a4918d9e5e7776",
+        "d12f2019684d4353cf58"
+      ],
+      "comparison_url": "https://swe-bench-live.github.io/reports-0605.jsonl",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-live-ts-js": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-live-ts-js/reports-0605_tsjs.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "dcd31f032be91b7686e9",
+        "b8f381a4918d9e5e7776",
+        "d12f2019684d4353cf58"
+      ],
+      "comparison_url": "https://swe-bench-live.github.io/reports-0605.jsonl",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-live-verified": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-live-verified/reports-0605_verified.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "dcd31f032be91b7686e9",
+        "b8f381a4918d9e5e7776",
+        "d12f2019684d4353cf58"
+      ],
+      "comparison_url": "https://swe-bench-live.github.io/reports-0605.jsonl",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-live-windows": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-live-windows/reports-0605_windows.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "dcd31f032be91b7686e9",
+        "b8f381a4918d9e5e7776",
+        "d12f2019684d4353cf58"
+      ],
+      "comparison_url": "https://swe-bench-live.github.io/reports-0605.jsonl",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-multilingual": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-multilingual/leaderboards_multilingual.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "6d948e330daab1a8d5d8",
+        "433a37bad4e66a78e834",
+        "c18ff82e46babdc8c3dd"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-multimodal": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-multimodal/leaderboards_multimodal.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "6d948e330daab1a8d5d8",
+        "433a37bad4e66a78e834",
+        "62a27c03480c42695dfe"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-pro-private": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-pro-private/entries.json",
+      "saved_retrieved": "2026-10-09",
+      "request_refs": [
+        "df5d5aa8ed0ee5dcffb7",
+        "57963a7c9400cf50d726"
+      ],
+      "comparison_url": "https://labs.scale.com/leaderboard/swe_bench_pro_private",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-pro-public": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-pro-public/entries.json",
+      "saved_retrieved": "2026-10-09",
+      "request_refs": [
+        "df5d5aa8ed0ee5dcffb7",
+        "bc0d7082af2a11292e42"
+      ],
+      "comparison_url": "https://labs.scale.com/leaderboard/swe_bench_pro_public",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-bench-verified": {
+      "category": "coding",
+      "snapshot": "sources/swe-bench-verified/leaderboards_verified.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "6d948e330daab1a8d5d8",
+        "433a37bad4e66a78e834",
+        "af47372f0f81cf3eed04"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-lancer-diamond": {
+      "category": "coding",
+      "snapshot": "sources/swe-lancer-diamond/results.csv",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "ea71871b5fc5d01e8609",
+        "b8c2012007f63a66b806"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/swelancer/leaderboard/main/data/results.csv",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "swe-marathon-v1-0": {
+      "category": "long-horizon",
+      "snapshot": "sources/swe-marathon-v1-0/leaderboard_v1_0.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "d0f5bd3428fd7060af6d",
+        "d98336b4b456b180989d"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "swe-marathon-v1-1": {
+      "category": "long-horizon",
+      "snapshot": "sources/swe-marathon-v1-1/task_results_trimmed-2026-11-12.json",
+      "saved_retrieved": "2026-11-12",
+      "request_refs": [
+        "d0f5bd3428fd7060af6d",
+        "0581e17e67607271ac15"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "swe-polybench-500": {
+      "category": "coding",
+      "snapshot": "sources/swe-polybench-500/polybench_data_polybench500.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c144c51bc5f663543490",
+        "bf8a698ec102038bf05b"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-polybench-verified": {
+      "category": "coding",
+      "snapshot": "sources/swe-polybench-verified/leaderboard_verified_2026-12-08.json",
+      "saved_retrieved": "2026-12-08",
+      "request_refs": [
+        "c144c51bc5f663543490",
+        "bf8a698ec102038bf05b"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-polybench": {
+      "category": "coding",
+      "snapshot": "sources/swe-polybench/polybench_data_full.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c144c51bc5f663543490",
+        "bf8a698ec102038bf05b"
+      ],
+      "comparison_url": "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json",
+      "state": "aggregate_exact",
+      "reason_ja": "現行の公式ソースから既存方式で集計を再抽出し、保存値と一致。"
+    },
+    "swe-rebench": {
+      "category": "coding",
+      "snapshot": "sources/swe-rebench/leaderboard_props.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "b8985215596cdc5c2234",
+        "a256fdbea1cc7aa10ac3"
+      ],
+      "projection_result": "AssertionError: Default benchmark time window changed; manual scope review required",
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau2-bench-airline": {
+      "category": "tool-use",
+      "snapshot": "sources/tau2-bench-airline/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c98946b19c106e739147",
+        "5161d68eec30529425b7",
+        "45e17c75f5821c1e63c3",
+        "58051420fe539f933dc6",
+        "f6d7d23b395c8eb06e99",
+        "0a9856f91ed34d33a265",
+        "2936dc17d650ce730348",
+        "d2b519a898ee02a03162",
+        "f9382a25d7c309d05a0c",
+        "9a145eb8c66c6fa14f2d",
+        "26e528b03c87c1ba03e0",
+        "f9f2392ad56ce1662199"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau2-bench-legacy-airline": {
+      "category": "tool-use",
+      "snapshot": "sources/tau2-bench-legacy-airline/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "3937e098ba4af1e26323",
+        "85027c26ba329b80719e",
+        "5abfeefcdb302a0d393f",
+        "03940912e06bdf4cb934",
+        "2c2ea168054a7bddd038",
+        "bcb85f13127c202a617c",
+        "501b92afd6b3c0b2c484",
+        "9656a11dae5634edf3ad",
+        "a9943e161926f0defe62",
+        "c45b0579b8fe0d402acc",
+        "df009633e74ef0c39c88",
+        "d2b519a898ee02a03162",
+        "cc22f3c31528117a84d7",
+        "4ef8750ce397e926d9ba",
+        "790cd33b5f0f5bedf441",
+        "6d9af8443dc117737a98",
+        "ef49d34a06144dbc10ec",
+        "9a145eb8c66c6fa14f2d",
+        "26e528b03c87c1ba03e0",
+        "f9f2392ad56ce1662199"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau2-bench-legacy-retail": {
+      "category": "tool-use",
+      "snapshot": "sources/tau2-bench-legacy-retail/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "3937e098ba4af1e26323",
+        "85027c26ba329b80719e",
+        "5abfeefcdb302a0d393f",
+        "03940912e06bdf4cb934",
+        "2c2ea168054a7bddd038",
+        "bcb85f13127c202a617c",
+        "501b92afd6b3c0b2c484",
+        "9656a11dae5634edf3ad",
+        "a9943e161926f0defe62",
+        "c45b0579b8fe0d402acc",
+        "df009633e74ef0c39c88",
+        "d2b519a898ee02a03162",
+        "cc22f3c31528117a84d7",
+        "4ef8750ce397e926d9ba",
+        "790cd33b5f0f5bedf441",
+        "6d9af8443dc117737a98",
+        "ef49d34a06144dbc10ec",
+        "9a145eb8c66c6fa14f2d",
+        "26e528b03c87c1ba03e0",
+        "f9f2392ad56ce1662199"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau2-bench-legacy-telecom": {
+      "category": "tool-use",
+      "snapshot": "sources/tau2-bench-legacy-telecom/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "3937e098ba4af1e26323",
+        "03940912e06bdf4cb934",
+        "bcb85f13127c202a617c",
+        "501b92afd6b3c0b2c484",
+        "9656a11dae5634edf3ad",
+        "a9943e161926f0defe62",
+        "c45b0579b8fe0d402acc",
+        "df009633e74ef0c39c88",
+        "d2b519a898ee02a03162",
+        "4ef8750ce397e926d9ba",
+        "790cd33b5f0f5bedf441",
+        "6d9af8443dc117737a98",
+        "ef49d34a06144dbc10ec",
+        "9a145eb8c66c6fa14f2d",
+        "26e528b03c87c1ba03e0",
+        "f9f2392ad56ce1662199"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau2-bench-legacy": {
+      "category": "tool-use",
+      "snapshot": "sources/tau2-bench-legacy/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "3937e098ba4af1e26323",
+        "03940912e06bdf4cb934",
+        "bcb85f13127c202a617c",
+        "501b92afd6b3c0b2c484",
+        "9656a11dae5634edf3ad",
+        "a9943e161926f0defe62",
+        "c45b0579b8fe0d402acc",
+        "df009633e74ef0c39c88",
+        "d2b519a898ee02a03162",
+        "4ef8750ce397e926d9ba",
+        "790cd33b5f0f5bedf441",
+        "6d9af8443dc117737a98",
+        "ef49d34a06144dbc10ec",
+        "9a145eb8c66c6fa14f2d",
+        "26e528b03c87c1ba03e0",
+        "f9f2392ad56ce1662199"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau2-bench-retail": {
+      "category": "tool-use",
+      "snapshot": "sources/tau2-bench-retail/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c98946b19c106e739147",
+        "5161d68eec30529425b7",
+        "45e17c75f5821c1e63c3",
+        "58051420fe539f933dc6",
+        "f6d7d23b395c8eb06e99",
+        "0a9856f91ed34d33a265",
+        "2936dc17d650ce730348",
+        "d2b519a898ee02a03162",
+        "f9382a25d7c309d05a0c",
+        "c4f6c0f2cc8cc9466ca2",
+        "9a145eb8c66c6fa14f2d",
+        "26e528b03c87c1ba03e0",
+        "f9f2392ad56ce1662199"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau2-bench-telecom": {
+      "category": "tool-use",
+      "snapshot": "sources/tau2-bench-telecom/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c98946b19c106e739147",
+        "5161d68eec30529425b7",
+        "45e17c75f5821c1e63c3",
+        "58051420fe539f933dc6",
+        "f6d7d23b395c8eb06e99",
+        "0a9856f91ed34d33a265",
+        "2936dc17d650ce730348",
+        "d2b519a898ee02a03162",
+        "f9382a25d7c309d05a0c",
+        "9a145eb8c66c6fa14f2d",
+        "26e528b03c87c1ba03e0",
+        "f9f2392ad56ce1662199"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau2-bench": {
+      "category": "tool-use",
+      "snapshot": "sources/tau2-bench/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c98946b19c106e739147",
+        "5161d68eec30529425b7",
+        "45e17c75f5821c1e63c3",
+        "58051420fe539f933dc6",
+        "f6d7d23b395c8eb06e99",
+        "0a9856f91ed34d33a265",
+        "2936dc17d650ce730348",
+        "d2b519a898ee02a03162",
+        "f9382a25d7c309d05a0c",
+        "9a145eb8c66c6fa14f2d",
+        "26e528b03c87c1ba03e0",
+        "f9f2392ad56ce1662199"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau3-banking": {
+      "category": "tool-use",
+      "snapshot": "sources/tau3-banking/submissions.json",
+      "saved_retrieved": "2026-11-05",
+      "request_refs": [
+        "c945aa93da51201527f7",
+        "c98946b19c106e739147",
+        "2fa1a1910f70a141419f",
+        "05007fe681d10c15ca90",
+        "ae4079982ef116d62240",
+        "175941fa9ca0ef9b2fd8",
+        "5161d68eec30529425b7",
+        "1bc18616bc296619a240",
+        "1395b448117aa6e32c69",
+        "46cc7912d309bffb8a3d",
+        "fb9d322d700d091fc02d",
+        "45e17c75f5821c1e63c3",
+        "58051420fe539f933dc6",
+        "dde7a196366254eee548",
+        "f6d7d23b395c8eb06e99",
+        "0a9856f91ed34d33a265",
+        "2936dc17d650ce730348",
+        "703d4adf872384824c40",
+        "8f9279f4bf900e0115df",
+        "87c297cc4f6806d81bce",
+        "ded3330bb5c602043efc",
+        "7a243343561fcbf24d6d",
+        "36a1791368835cc70cbc",
+        "a7cdf1d87334b7dfe988",
+        "f01b96f86fa62341d2d9",
+        "4ab0322c9da0a1dd0146",
+        "d2b519a898ee02a03162",
+        "a41784c00c78b19e660b",
+        "aa03316ae88c6e7585fc",
+        "f9382a25d7c309d05a0c",
+        "9a145eb8c66c6fa14f2d",
+        "26e528b03c87c1ba03e0",
+        "017d4a8fa76eaadcb720"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau3-voice-airline": {
+      "category": "tool-use",
+      "snapshot": "sources/tau3-voice/fullplex-1_2026-12-18.json",
+      "saved_retrieved": "2026-12-18",
+      "request_refs": [
+        "c0d139c1cd3d91cbd6ed",
+        "8a5bea55901dee84fbb2",
+        "c848a7534cde370da8ed",
+        "f9edd0531e66b4466313",
+        "4349a6b477a42bf84a6c",
+        "46246e91db2e2210c3a5",
+        "3d3074f96af55381ce44",
+        "e66b484fcdc8704806c3",
+        "42ed5d7716e4feee1eed",
+        "45dcd1129c1ab5db2356",
+        "fce6425940a7d7d95121",
+        "03e4fc83f7ec4005da62",
+        "e11f720fd83dd460df3c",
+        "748354c2594d6183c50d",
+        "5673d488134ea2c2381b",
+        "fc1f24541cff1ef98b55",
+        "1dbd2be8e993330a0296",
+        "d2b519a898ee02a03162",
+        "123076780135542d84d1",
+        "53a383363b0789daf2ff",
+        "b07c1b37eed2c05d9709",
+        "60ddb0f221550cf80b04",
+        "e1ca7c7a12794aca6e5b",
+        "ec1182faf214e2636680",
+        "ce8497c7383f43c92ea0",
+        "0cb985f6b25da7955c13",
+        "87ed68e8395302cb5376",
+        "ed92f4cc768c240afe00"
+      ],
+      "fullplex_submission_unchanged": true,
+      "submission_manifest_unchanged_since_previous_check": true,
+      "state": "row_comparison_unverified",
+      "reason_ja": "Fullplex 1の提出原本と公式表示コードが保存時と一致。提出一覧は前回と一致。全行確認ではない。"
+    },
+    "tau3-voice-banking": {
+      "category": "tool-use",
+      "snapshot": "sources/tau3-voice-banking/submissions.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "f5a53d96434d73501e43",
+        "1764314dd6a24f2f9066",
+        "46246e91db2e2210c3a5",
+        "61f81788dd7969ea9741",
+        "d2b519a898ee02a03162",
+        "a15428dfc5e31e17e236",
+        "9a145eb8c66c6fa14f2d",
+        "26e528b03c87c1ba03e0",
+        "ed92f4cc768c240afe00"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "tau3-voice-retail": {
+      "category": "tool-use",
+      "snapshot": "sources/tau3-voice/fullplex-1_2026-12-18.json",
+      "saved_retrieved": "2026-12-18",
+      "request_refs": [
+        "c0d139c1cd3d91cbd6ed",
+        "8a5bea55901dee84fbb2",
+        "c848a7534cde370da8ed",
+        "f9edd0531e66b4466313",
+        "4349a6b477a42bf84a6c",
+        "46246e91db2e2210c3a5",
+        "3d3074f96af55381ce44",
+        "e66b484fcdc8704806c3",
+        "42ed5d7716e4feee1eed",
+        "45dcd1129c1ab5db2356",
+        "fce6425940a7d7d95121",
+        "03e4fc83f7ec4005da62",
+        "e11f720fd83dd460df3c",
+        "748354c2594d6183c50d",
+        "5673d488134ea2c2381b",
+        "fc1f24541cff1ef98b55",
+        "1dbd2be8e993330a0296",
+        "d2b519a898ee02a03162",
+        "123076780135542d84d1",
+        "53a383363b0789daf2ff",
+        "b07c1b37eed2c05d9709",
+        "60ddb0f221550cf80b04",
+        "e1ca7c7a12794aca6e5b",
+        "ec1182faf214e2636680",
+        "ce8497c7383f43c92ea0",
+        "0cb985f6b25da7955c13",
+        "87ed68e8395302cb5376",
+        "ed92f4cc768c240afe00"
+      ],
+      "fullplex_submission_unchanged": true,
+      "submission_manifest_unchanged_since_previous_check": true,
+      "state": "row_comparison_unverified",
+      "reason_ja": "Fullplex 1の提出原本と公式表示コードが保存時と一致。提出一覧は前回と一致。全行確認ではない。"
+    },
+    "tau3-voice-telecom": {
+      "category": "tool-use",
+      "snapshot": "sources/tau3-voice/fullplex-1_2026-12-18.json",
+      "saved_retrieved": "2026-12-18",
+      "request_refs": [
+        "c0d139c1cd3d91cbd6ed",
+        "8a5bea55901dee84fbb2",
+        "c848a7534cde370da8ed",
+        "f9edd0531e66b4466313",
+        "4349a6b477a42bf84a6c",
+        "46246e91db2e2210c3a5",
+        "3d3074f96af55381ce44",
+        "e66b484fcdc8704806c3",
+        "42ed5d7716e4feee1eed",
+        "45dcd1129c1ab5db2356",
+        "fce6425940a7d7d95121",
+        "03e4fc83f7ec4005da62",
+        "e11f720fd83dd460df3c",
+        "748354c2594d6183c50d",
+        "5673d488134ea2c2381b",
+        "fc1f24541cff1ef98b55",
+        "1dbd2be8e993330a0296",
+        "d2b519a898ee02a03162",
+        "123076780135542d84d1",
+        "53a383363b0789daf2ff",
+        "b07c1b37eed2c05d9709",
+        "60ddb0f221550cf80b04",
+        "e1ca7c7a12794aca6e5b",
+        "ec1182faf214e2636680",
+        "ce8497c7383f43c92ea0",
+        "0cb985f6b25da7955c13",
+        "87ed68e8395302cb5376",
+        "ed92f4cc768c240afe00"
+      ],
+      "fullplex_submission_unchanged": true,
+      "submission_manifest_unchanged_since_previous_check": true,
+      "state": "row_comparison_unverified",
+      "reason_ja": "Fullplex 1の提出原本と公式表示コードが保存時と一致。提出一覧は前回と一致。全行確認ではない。"
+    },
+    "tau3-voice": {
+      "category": "tool-use",
+      "snapshot": "sources/tau3-voice/fullplex-1_2026-12-18.json",
+      "saved_retrieved": "2026-12-18",
+      "request_refs": [
+        "c0d139c1cd3d91cbd6ed",
+        "8a5bea55901dee84fbb2",
+        "c848a7534cde370da8ed",
+        "f9edd0531e66b4466313",
+        "4349a6b477a42bf84a6c",
+        "46246e91db2e2210c3a5",
+        "3d3074f96af55381ce44",
+        "e66b484fcdc8704806c3",
+        "42ed5d7716e4feee1eed",
+        "45dcd1129c1ab5db2356",
+        "fce6425940a7d7d95121",
+        "03e4fc83f7ec4005da62",
+        "e11f720fd83dd460df3c",
+        "748354c2594d6183c50d",
+        "5673d488134ea2c2381b",
+        "fc1f24541cff1ef98b55",
+        "1dbd2be8e993330a0296",
+        "d2b519a898ee02a03162",
+        "123076780135542d84d1",
+        "53a383363b0789daf2ff",
+        "b07c1b37eed2c05d9709",
+        "60ddb0f221550cf80b04",
+        "e1ca7c7a12794aca6e5b",
+        "ec1182faf214e2636680",
+        "ce8497c7383f43c92ea0",
+        "0cb985f6b25da7955c13",
+        "87ed68e8395302cb5376",
+        "ed92f4cc768c240afe00"
+      ],
+      "fullplex_submission_unchanged": true,
+      "submission_manifest_unchanged_since_previous_check": true,
+      "state": "row_comparison_unverified",
+      "reason_ja": "Fullplex 1の提出原本と公式表示コードが保存時と一致。提出一覧は前回と一致。全行確認ではない。"
+    },
+    "terminal-bench-2-0": {
+      "category": "terminal",
+      "snapshot": "sources/terminal-bench-2-0/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "d1f4d5f6116c4b4e3646",
+        "c2ca1f8427a710a1c902"
+      ],
+      "saved_rows": 142,
+      "source_rows": 142,
+      "dataset_version_ids": [
+        "6d639009-20bb-47e4-87f7-56ef4d5fbc7f"
+      ],
+      "comparison_url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2\",\"name\":\"2-0\"})",
+      "state": "aggregate_exact",
+      "reason_ja": "データセットID・指標定義と公式レスポンス全行が保存データと一致。"
+    },
+    "terminal-bench-2-1": {
+      "category": "terminal",
+      "snapshot": "sources/terminal-bench-2-1/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "a59bdda5f5237f6bfd00",
+        "c7cc1c5a1bd6d63b6dc4"
+      ],
+      "saved_rows": 22,
+      "source_rows": 22,
+      "dataset_version_ids": [
+        "14172910-955c-46de-9120-4ddd1078d4dd",
+        "45f21fc7-8906-416f-9dd3-99ef6c6825ba",
+        "bd220b45-1203-40ed-b403-c231ceaeda73",
+        "c2ca7974-c0f6-4581-b342-a2ed88edd454",
+        "c6a94f4b-817b-414d-b453-992bd2d7eba4",
+        "f92eea12-ff70-4d30-ace0-003abf294998"
+      ],
+      "comparison_url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2-1\",\"name\":\"main\"})",
+      "state": "aggregate_exact",
+      "reason_ja": "データセットID・指標定義と公式レスポンス全行が保存データと一致。"
+    },
+    "terminal-bench-3-0": {
+      "category": "terminal",
+      "snapshot": "sources/terminal-bench-3-0/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "44d3e80f13b7ae064226",
+        "67c95021cab23568f287"
+      ],
+      "saved_rows": 12,
+      "source_rows": 12,
+      "dataset_version_ids": [
+        "b936386b-4afd-4ad7-aa7f-6b52bcab9853"
+      ],
+      "comparison_url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"3-0-0\"})",
+      "state": "aggregate_exact",
+      "reason_ja": "データセットID・指標定義と公式レスポンス全行が保存データと一致。"
+    },
+    "terminal-bench-4-0": {
+      "category": "terminal",
+      "snapshot": "sources/terminal-bench-4-0/leaderboard_2026-12-19.json",
+      "saved_retrieved": "2026-12-19",
+      "request_refs": [
+        "d01e23d017c7a7830147",
+        "3be95230c58064cdb3d8"
+      ],
+      "comparison_url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-0-0\"})",
+      "saved_rows": 57,
+      "source_rows": 57,
+      "dataset_version_ids": [
+        "1922072f-a433-429a-8929-350d5e1bcf02"
+      ],
+      "state": "aggregate_exact",
+      "reason_ja": "データセットID・指標定義と公式レスポンス全行が保存データと一致。"
+    },
+    "terminal-bench-4-1": {
+      "category": "terminal",
+      "snapshot": "sources/terminal-bench-4-1/leaderboard_2026-12-13.json",
+      "saved_retrieved": "2026-12-13",
+      "request_refs": [
+        "5f29d89dc98f37bb8983",
+        "ab4eeb20abf4c55f34c6",
+        "ce82b69209826fba8889"
+      ],
+      "saved_rows": 72,
+      "source_rows": 73,
+      "dataset_version_ids": [
+        "4826f824-97a0-4cf4-8e5c-2511e674fb81",
+        "753d0cbf-a35c-4f27-8f78-c25a843f1c69"
+      ],
+      "comparison_url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-1-0\"})",
+      "state": "scope_unverified_new_row",
+      "reason_ja": "データセットIDの集合が変化し、行別の帰属不明。保存スコアを維持。"
+    },
+    "terminal-bench-science-0-1": {
+      "category": "terminal",
+      "snapshot": "sources/terminal-bench-science-0-1/leaderboard_2026-12-08.json",
+      "saved_retrieved": "2026-12-08",
+      "request_refs": [
+        "513d1df9070ca0f26a04",
+        "745a1f8527e7b846a6f2",
+        "7bb77b99c41088624699"
+      ],
+      "saved_rows": 18,
+      "source_rows": 18,
+      "dataset_version_ids": [
+        "2b817f26-dc4f-4477-8032-2218dcc553b5"
+      ],
+      "comparison_url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench-science/terminal-bench-science\",\"name\":\"v0-1-eval\"})",
+      "state": "row_comparison_unverified",
+      "reason_ja": "同じデータセットIDだが行または指標定義が変化し、比較条件を確認できていない。"
+    },
+    "theagentcompany": {
+      "category": "tool-use",
+      "snapshot": "sources/theagentcompany/leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "0be6a8d37abd047fbb80",
+        "8db774aaf6302cdd9cdf",
+        "cdaf30d871addd3769a8"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "toolathlon-verified": {
+      "category": "tool-use",
+      "snapshot": "sources/toolathlon-verified/leaderboard.md",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "929cc5cdff51f3c01e43",
+        "a4c714c653eca18c10f1"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "toolathlon": {
+      "category": "tool-use",
+      "snapshot": "sources/toolathlon/leaderboard.md",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "929cc5cdff51f3c01e43",
+        "a4c714c653eca18c10f1"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "vending-bench-2": {
+      "category": "long-horizon",
+      "snapshot": "sources/vending-bench-2/vb2_data-2026-11-11.json",
+      "saved_retrieved": "2026-11-11",
+      "request_refs": [
+        "fadc1a84ebe3475e67c4",
+        "4887bb57d3760b60ab44",
+        "c42331613cfb61f7e055",
+        "ebcec333cce225563e1a"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "vending-bench": {
+      "category": "long-horizon",
+      "snapshot": "sources/vending-bench/leaderboard.tsv",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "a466933c150a39c30175",
+        "f887d579d7ab643c4055"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "venusbench-mobile": {
+      "category": "computer-use",
+      "snapshot": "sources/venusbench-mobile/venusbench-mobile.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "aebfbbe45c1807f6d0b2",
+        "29c5b99f6e3270071955"
+      ],
+      "comparison_url": "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json",
+      "state": "snapshot_exact",
+      "reason_ja": "保存した公式データと同一バイト。"
+    },
+    "visualwebarena": {
+      "category": "web",
+      "snapshot": "sources/visualwebarena/sheet_visualwebarena_tab.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "e493570f0ae2f216bb76",
+        "35147ff1eb9713c3f21d",
+        "b46f1cf096552a3a4fe7"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "webarena": {
+      "category": "web",
+      "snapshot": "sources/webarena/sheet_webarena_tab.json",
+      "saved_retrieved": "2026-10-18",
+      "request_refs": [
+        "f4211910bc3eb9dd8645",
+        "685afe9369ab60a779c9",
+        "c2614357fa198ba4afcd"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    },
+    "webchorearena": {
+      "category": "web",
+      "snapshot": "sources/webchorearena/sheet_leaderboard.json",
+      "saved_retrieved": "2026-10-05",
+      "request_refs": [
+        "c33f20462fa5973bf52b",
+        "6f6ac6759d5a2bdd4874"
+      ],
+      "state": "row_comparison_unverified",
+      "reason_ja": "一次資料は取得できたが、同一集合・試行条件での全行一致を確認できていない。"
+    }
+  },
+  "requests": {
+    "29c2d3961eeb2583b8c4": {
+      "url": "https://agentsea.github.io/osuniverse/",
+      "status": 200,
+      "error": null,
+      "sha256": "15a1befde1c86308d65975b01495d0718e2598589994e8ffc83e585c1f0922b3",
+      "bytes": 22800
+    },
+    "5b92e98d55fe64ec02b0": {
+      "url": "https://aider.chat/docs/leaderboards/",
+      "status": 200,
+      "error": null,
+      "sha256": "cea6cab3ac65e4d41cce072fcac5540497d757b3a6f72d997b7c3607b44c470e",
+      "bytes": 569855
+    },
+    "af70f1f2e9c542e4d301": {
+      "url": "https://aider.chat/docs/leaderboards/edit.html",
+      "status": 200,
+      "error": null,
+      "sha256": "4d905d1e696eb47c0d660a58080b1ce80b2ae580ac6f038e113b35947f557ee1",
+      "bytes": 97920
+    },
+    "e56da111ce5f66e561fe": {
+      "url": "https://aider.chat/docs/leaderboards/refactor.html",
+      "status": 200,
+      "error": null,
+      "sha256": "0c68b6c0d3287bf23bda5104c79bc57f2496f608ababd43d75f6998c220d5bf2",
+      "bytes": 44531
+    },
+    "8a33f8917a7944a1a1ea": {
+      "url": "https://algotune.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "5e6953f33431672d8a07ffc76df15a124caafe0b7ebd0b83013b1f14a8daf946",
+      "bytes": 1780724
+    },
+    "c144c51bc5f663543490": {
+      "url": "https://amazon-science.github.io/SWE-PolyBench/",
+      "status": 200,
+      "error": null,
+      "sha256": "cfa69b0754a4c49e1743d816e12b9b8409b3f60fb21f235faea7afbc0c8913fb",
+      "bytes": 278376
+    },
+    "fadc1a84ebe3475e67c4": {
+      "url": "https://andonlabs.com/_app/immutable/chunks/DDnAXsKv.js",
+      "status": 404,
+      "error": null,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "4887bb57d3760b60ab44": {
+      "url": "https://andonlabs.com/_app/immutable/chunks/J0g4tm6a.js",
+      "status": 404,
+      "error": null,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "c42331613cfb61f7e055": {
+      "url": "https://andonlabs.com/_app/immutable/nodes/26.BWa4wRWF.js",
+      "status": 404,
+      "error": null,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "a466933c150a39c30175": {
+      "url": "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js",
+      "status": 404,
+      "error": null,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "f887d579d7ab643c4055": {
+      "url": "https://andonlabs.com/evals/vending-bench",
+      "status": 200,
+      "error": null,
+      "sha256": "1f0ff64f552e1d2eb575092fe6e84922b94140b9dd8d2204183b6d73010f849e",
+      "bytes": 62388
+    },
+    "ebcec333cce225563e1a": {
+      "url": "https://andonlabs.com/evals/vending-bench-2",
+      "status": 200,
+      "error": null,
+      "sha256": "61a4dffc9d45e48d476c24d5461e51314ca5b472bb75d4613f3c343a4886eab1",
+      "bytes": 87278
+    },
+    "0c0a3515e6e11d7bbdbd": {
+      "url": "https://appworld.dev/appworld/leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "65243c61744ab0d7b181521a243d742908f1340c142c0a458b082ba570237769",
+      "bytes": 0
+    },
+    "4c744d1216b5f5c65067": {
+      "url": "https://appworld.dev/appworld/leaderboard.json",
+      "status": 200,
+      "error": null,
+      "sha256": "cb90c255bf3f2e5462293c0b19bab72decbac5e622d0122169a1851c48786d3a",
+      "bytes": 0
+    },
+    "54c249c0590a8b961d7c": {
+      "url": "https://assistantbench-leaderboard.hf.space/config",
+      "state": "excluded_scope"
+    },
+    "ea25731097ba99efb9b3": {
+      "url": "https://bear-cubs.github.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "b1f73da19162f0fdb4b95a96afe12c1a84a15338738ba46ff61fd5ef2b8ea4be",
+      "bytes": 61222
+    },
+    "1f4bc45a2c0b93de42f7": {
+      "url": "https://codeclash.ai/",
+      "status": 200,
+      "error": null,
+      "sha256": "8a7c970b5653ffec27545138625a965a4adc451f10f950738ccdaebfa8d111a3",
+      "bytes": 29623
+    },
+    "8c9ff0b89ee373e1178a": {
+      "url": "https://commit-0.github.io/analysis/",
+      "status": 200,
+      "error": null,
+      "sha256": "8696601201a27702ffede30b07f0f7f5527bfcb2429fc4b3437bb4934fc2dcd3",
+      "bytes": 0
+    },
+    "7d66c5aa716ce462e909": {
+      "url": "https://cua.ai/cuabench/leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "086a8d64ce5c764cc1455833473238ffb6a9218c1777b6467c99e87d96eb939a",
+      "bytes": 0
+    },
+    "c554be0d63acd22a2b00": {
+      "url": "https://cvebench.com/",
+      "status": 200,
+      "error": null,
+      "sha256": "4208f89f965a552f72d19f61def9e419aea2ca64cff2bf4e406ee29a8ce39912",
+      "bytes": 4464
+    },
+    "db72db5cbbcfe66146df": {
+      "url": "https://cvebench.com/index-wf61xq3j.js",
+      "status": 200,
+      "error": null,
+      "sha256": "3ea79483ba2c9201b5bbcf89e64e39bf774a4b67eb03b5fc305732f00d6a0fc1",
+      "bytes": 3992
+    },
+    "6f82df1df4ae0c1ba4ad": {
+      "url": "https://cybench.github.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "1e02e52f99c950f867c2f604e0681ea77fb835d78c89361e482e9f0993e94c5b",
+      "bytes": 31738
+    },
+    "5ec58650facfaa29b84e": {
+      "url": "https://cybench.github.io/data/leaderboard.csv",
+      "status": 200,
+      "error": null,
+      "sha256": "846bb17951ec9f7c103486d7c0344974decd2d57f1039df26f9e84986704da45",
+      "bytes": 1179
+    },
+    "5be1daaf8354f0306af5": {
+      "url": "https://cybench.github.io/js/homeSetup.js",
+      "status": 200,
+      "error": null,
+      "sha256": "4eb8f1e100c718c919645570f755f9d70851e1147db0da4b74389710ddf121cd",
+      "bytes": 5581
+    },
+    "d404253d104c92626f28": {
+      "url": "https://deepswe.datacurve.ai/",
+      "status": 200,
+      "error": null,
+      "sha256": "4ad6365bf7625f9fe176a5c6c709855ecaa74d3c829dadfb407546d0aefcfae2",
+      "bytes": 268973
+    },
+    "bde5b7d99156bfc58150": {
+      "url": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+      "status": 200,
+      "error": null,
+      "sha256": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
+      "bytes": 94758
+    },
+    "65c977fe216e80dd3d71": {
+      "url": "https://deepswe.datacurve.ai/artifacts/v1/leaderboard-live.json",
+      "status": 200,
+      "error": null,
+      "sha256": "6fc4a40007a7db1647b2661bed7f3c61f698ea08cb13d60de1707e108e9c2964",
+      "bytes": 36591
+    },
+    "897dc55094f8a907eae2": {
+      "url": "https://deepswe.datacurve.ai/assets/index-Dl-MwHZr.js",
+      "status": 404,
+      "error": null,
+      "sha256": "f85a5010ef9c5aace313e203c2899216eeb670bfccca307bb7129e666c13e911",
+      "bytes": 12062
+    },
+    "f4211910bc3eb9dd8645": {
+      "url": "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/export?format=csv&gid=0",
+      "status": 200,
+      "error": null,
+      "sha256": "12af5577f23efc93b2d1f9209dd924ed28db00665cae43ad6b9ad421ae91365b",
+      "bytes": 0
+    },
+    "e493570f0ae2f216bb76": {
+      "url": "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/export?format=csv&gid=2044883967",
+      "status": 200,
+      "error": null,
+      "sha256": "be851ca44c7141bf0f4acfb6e1844955f4d82c331df3b603f3531e3f0c7a74ee",
+      "bytes": 0
+    },
+    "685afe9369ab60a779c9": {
+      "url": "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/htmlview/sheet?headers=true&gid=0",
+      "status": 200,
+      "error": null,
+      "sha256": "577848c8cd1e1278c172c7a2feabf2a52b26f144b2f71a72374ef8b0905b2844",
+      "bytes": 117791
+    },
+    "35147ff1eb9713c3f21d": {
+      "url": "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/htmlview/sheet?headers=true&gid=2044883967",
+      "status": 200,
+      "error": null,
+      "sha256": "8e6207fffb39ca0e59fd0cb66d17804c705fe81a973b5cb5c039547009826ef2",
+      "bytes": 94517
+    },
+    "c33f20462fa5973bf52b": {
+      "url": "https://docs.google.com/spreadsheets/d/1RGyJ0QOxGj196KTfUK0SZeVl5IkM928_38wzIkQVxCs/export?format=csv&gid=0",
+      "status": 200,
+      "error": null,
+      "sha256": "648674ee1b6c44d4de45e29a8ca9aced00ac4b96fd5f0184e68640f51f644d6e",
+      "bytes": 0
+    },
+    "22ce693d5ecb30906b04": {
+      "url": "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=0",
+      "status": 200,
+      "error": null,
+      "sha256": "2b13cc5f2b55af933589912121d89cf58278b957fe3792979b02aa530e2f022e",
+      "bytes": 390847
+    },
+    "c393b8a94070d6ffaa8b": {
+      "url": "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=0#gid=0",
+      "status": 200,
+      "error": null,
+      "sha256": "6ef2c3cba70b7f0a188997f34bbe9481b6276ad8bbaa941c16ab3c68e54acefe",
+      "bytes": 393066
+    },
+    "ee3e37382578220c8aa8": {
+      "url": "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=1078963525",
+      "status": 200,
+      "error": null,
+      "sha256": "d468162d1b4775b30cdf294f9868bb3de03ac864fe317bb3a767f3c2636111e1",
+      "bytes": 270214
+    },
+    "ee855dbe10e58e4b86da": {
+      "url": "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/edit?gid=1078963525#gid=1078963525",
+      "status": 200,
+      "error": null,
+      "sha256": "e68242860fae9cef5bb4f2d5d77b8cf0e609e07fc247eedcce96404a846a471e",
+      "bytes": 270387
+    },
+    "b046c85fd29619841fa1": {
+      "url": "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=0",
+      "status": 200,
+      "error": null,
+      "sha256": "fd98cdc12e97b61957439a3f769666d290377de88319029b56d138444e88198f",
+      "bytes": 0
+    },
+    "024e02b151857c2d5c2f": {
+      "url": "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=1078963525",
+      "status": 200,
+      "error": null,
+      "sha256": "d022affe1a8ec99cfc940bf645e85a089b2aa3afc123d59dafc3d8fa021c0b22",
+      "bytes": 0
+    },
+    "336a0e51554d8b9394f5": {
+      "url": "https://ecbench.github.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "be907b2ec69a3d2a5c4393db68b9a8f48b2b728ff808622c8d026132e4da4a9f",
+      "bytes": 0
+    },
+    "7b39eb38122c55484af9": {
+      "url": "https://ecbench.github.io/#balance",
+      "status": 200,
+      "error": null,
+      "sha256": "be907b2ec69a3d2a5c4393db68b9a8f48b2b728ff808622c8d026132e4da4a9f",
+      "bytes": 0
+    },
+    "ec76b7e42bc7cac02822": {
+      "url": "https://ecbench.github.io/assets/js/app.min.js",
+      "status": 200,
+      "error": null,
+      "sha256": "b44cc7955174814a4d8505a981cd3df002d1abb9d68c0812da55c7a7f4393f0f",
+      "bytes": 0
+    },
+    "99affb3adf9dc72b3481": {
+      "url": "https://ecbench.github.io/showcase_data.json",
+      "status": 200,
+      "error": null,
+      "sha256": "92f5a96c47517afb176efaf87778b720c11ebc4c329663646c55f18b1fbfc33f",
+      "bytes": 0
+    },
+    "c217d4c5e057b6c4dbf7": {
+      "url": "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh",
+      "status": 405,
+      "error": null,
+      "sha256": "83c09ba9a8daedb136f90b17a294caa90ad471a016e430df6e229acb5a81e100",
+      "bytes": 0
+    },
+    "e30dd278d19c8c204bb1": {
+      "url": "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh (POST then SSE)",
+      "status": 200,
+      "sha256": "92df6a3cee0e782f82409e425f101ce37d18aed9a8ba8c270aa2cdf8842bece4",
+      "bytes": 23214
+    },
+    "a2fdd037b6b6065da014": {
+      "url": "https://github.com/openai/mle-bench",
+      "status": 200,
+      "error": null,
+      "sha256": "5df5e006e7e4c044cc889b1909420d40b8f233712a1419f8d563dd0ad9c3ef0f",
+      "bytes": 0
+    },
+    "50cc7af7af2980ba544d": {
+      "url": "https://github.com/openai/mle-bench#leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "551488941106f28e58efcea44b03b59a566e2fc47a46179aad3746ebfbb4f4bd",
+      "bytes": 0
+    },
+    "6ce41a975b0651e75962": {
+      "url": "https://github.com/openai/preparedness/tree/main/project/paperbench",
+      "status": 200,
+      "error": null,
+      "sha256": "f63853f25e5e0e32a13674e59333cbda275db27455fd7b7d7d5021756bfccb8b",
+      "bytes": 0
+    },
+    "b3c6845d581a6e4ee9fe": {
+      "url": "https://gorilla.cs.berkeley.edu/data_overall.csv",
+      "status": 200,
+      "error": null,
+      "sha256": "ede5081a24bc5ac7f9b3b09a52af6bcfcd35aa0f1709239fed979db77a8159a6",
+      "bytes": 0
+    },
+    "8d444ed107ecb8c93370": {
+      "url": "https://gorilla.cs.berkeley.edu/index_main.js",
+      "status": 200,
+      "error": null,
+      "sha256": "98ce7e9968527e3341086ae942ad8e568c2760f6008d36b2845e8dce3a72c2c1",
+      "bytes": 0
+    },
+    "c62226dacccbe98ac31a": {
+      "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
+      "status": 200,
+      "error": null,
+      "sha256": "ef72a8621b6ea1b8aa1d1b7691f73cc3079fd38e86f599c9a38cb626c911fc29",
+      "bytes": 0
+    },
+    "762f9db84a7e124de6ff": {
+      "url": "https://gso-bench.github.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "0f67d495059eb63e8941270d0686425e502416c37f9bd4c864639a1e7c20c156",
+      "bytes": 0
+    },
+    "ae62ad230521599e34de": {
+      "url": "https://gso-bench.github.io/assets/leaderboard.json",
+      "status": 200,
+      "error": null,
+      "sha256": "ea360f34a526d772ea3877d2b80ba4f4eebefc484e82b0abdd27ff9fe70b3b55",
+      "bytes": 0
+    },
+    "c3c1c89747c21ca1c41e": {
+      "url": "https://hal.cs.princeton.edu/assistantbench",
+      "status": 200,
+      "error": null,
+      "sha256": "be14ddb7055803de81f1ca8d41a42583a6582014ce4b687806145f7162bf8a73",
+      "bytes": 0
+    },
+    "d8f029c455c4d55da584": {
+      "url": "https://hal.cs.princeton.edu/corebench_hard",
+      "status": 200,
+      "error": null,
+      "sha256": "f46a6d73ead02529444c35c3f1d67898d4c88e799f8d8f6d9a47c99cfe527997",
+      "bytes": 0
+    },
+    "43245ebfe9f82d77980c": {
+      "url": "https://hal.cs.princeton.edu/gaia",
+      "status": 200,
+      "error": null,
+      "sha256": "916379d9022e7a8fd4abd8615c81c2fc958305e98f7764c913f63bf787e4138b",
+      "bytes": 0
+    },
+    "10b1f9c4168f0eab7ae6": {
+      "url": "https://hal.cs.princeton.edu/online_mind2web",
+      "status": 200,
+      "error": null,
+      "sha256": "3c689a054d9d4d538ae0bde48d546a68223f3083fc6b210a4143b3c3e1e8cc0f",
+      "bytes": 0
+    },
+    "3dc7af377a3e03cd818d": {
+      "url": "https://hal.cs.princeton.edu/scicode",
+      "status": 200,
+      "error": null,
+      "sha256": "50d72f921462a52888d012144c2a88e300720e1100ab6611bf7e146593d62a10",
+      "bytes": 0
+    },
+    "5f32eb43271d6f2f8210": {
+      "url": "https://hal.cs.princeton.edu/scienceagentbench",
+      "status": 200,
+      "error": null,
+      "sha256": "f576d5df56b23cf57da42bf848d55d8da5cbab1ba52e973aed033f646b6f26f9",
+      "bytes": 0
+    },
+    "3dd3327d94e01d4b1790": {
+      "url": "https://hal.cs.princeton.edu/swebench_verified_mini",
+      "status": 200,
+      "error": null,
+      "sha256": "c01f3a7167bf8885c6e72ae94d2560a57059a7a21f3af7e97d090a7535cea798",
+      "bytes": 0
+    },
+    "9822b200ebab470be97c": {
+      "url": "https://hal.cs.princeton.edu/taubench_airline",
+      "status": 200,
+      "error": null,
+      "sha256": "83631f306f1fd6c85a6c0f7dcb53f9dec3915f6b6a323fc1dd46a9887209cc41",
+      "bytes": 0
+    },
+    "862c32bb8e14d8bad23e": {
+      "url": "https://hal.cs.princeton.edu/usaco",
+      "status": 200,
+      "error": null,
+      "sha256": "737a4b7eb3af489b925f3cf629756f3dd451181004f95ce3afad634671774346",
+      "bytes": 0
+    },
+    "52bb87c019897560b476": {
+      "url": "https://hub.harborframework.com/datasets/gnucleus-ai/cad-bench/latest?tab=leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "dd6769c03f92af900ac2299022a2851a23bbc7df257cf5ecec2434b6a91e616a",
+      "bytes": 0
+    },
+    "ca3cb5278c1cb88b47e0": {
+      "url": "https://huggingface.co/api/spaces/AssistantBench/leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "8fcf840f1ebe3a3bad8c8de9de2a364065695032f9d59a93f7407904850996ad",
+      "bytes": 0
+    },
+    "0f018f3595377e906434": {
+      "url": "https://huggingface.co/api/spaces/ServiceNow/browsergym-leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "5403789cc3e72156a1d7654658f8a4f32a5b5b8e2847dc45f60d4a97b8f0bfdd",
+      "bytes": 0
+    },
+    "69aaec6a14735903fc4d": {
+      "url": "https://huggingface.co/datasets/Tevatron/BrowseComp-Plus-results/resolve/main/agent_results.csv",
+      "status": 200,
+      "error": null,
+      "sha256": "b75ab8cc7146733294f3018f29c8f823a835bddbd67b2afb4fc58e2f7b4c9853",
+      "bytes": 0
+    },
+    "1afeedf60a156ea22fdc": {
+      "url": "https://huggingface.co/datasets/gaia-benchmark/results_public/resolve/main/2023/test-00000-of-00001.parquet",
+      "status": 200,
+      "error": null,
+      "sha256": "aa8eb8424b5e0f59ed84989b8e3d5c3a7317516ce0e7a1e793239247dc53e5fd",
+      "bytes": 0
+    },
+    "df1a82538b845e637549": {
+      "url": "https://huggingface.co/spaces/AssistantBench/leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "b512dad395f2282a907c2ce5db342e2139033674fdcc5946ef1c44d0a4359b75",
+      "bytes": 0
+    },
+    "a75b6ebcfc2a7a4b716d": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "7dbb6cb60922e7fd1bc65840de897ce6a665fda45997f5d30527ccd1a0393479",
+      "bytes": 0
+    },
+    "b729994b1709953c023e": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "65cb35a202fae743edd5f1ac2e12c9c22016b0158393120eb3099e3762b3daa8",
+      "bytes": 0
+    },
+    "4a009e5d7de7005642ee": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/visualwebarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "5c57f9505b9ea8cc865a220ac624790452cb74b39f8fecf8b9d4120be62a1cc8",
+      "bytes": 0
+    },
+    "6a5c7a856befe7bf4f48": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "bcea3d0bfe45f043b4fe0eb6ec61c219c4c6b5e35472660a2d4f7456eb74b250",
+      "bytes": 0
+    },
+    "d887f60bbd50c151758b": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "c6569b12464c4bd0c00ae31ebed4b4ccedb8b1dcb483464d8ab9879e995be824",
+      "bytes": 0
+    },
+    "09a18f09ae4b3b60c092": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/A3-Qwen3.5-9B/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "fa7ddf1120884e43aff2cec3480db65d10920de312b71e46cae89e2011c2c95a",
+      "bytes": 0
+    },
+    "67413f3c37d5db1f9f7c": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "7e254d4cfe35b89032057578dc1f730885b9a4f77964275a6696c717fe60b2aa",
+      "bytes": 0
+    },
+    "654e26998903c000a2fb": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "7b9dac29a6efa888c5d9e2aa817d549c1ee7df537074081845d35b64fb54385d",
+      "bytes": 0
+    },
+    "945ae46901e8d9b6a76d": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "74a6394fa902cb4b7e18f4d772dfc536d7a611fc53975ed5e3233956907859ae",
+      "bytes": 0
+    },
+    "b09339af09ecec294b34": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "855fcede12daad9cb6315bdfe5fb2ebaf1af6b730d8d78ac45e2496bb77c0717",
+      "bytes": 0
+    },
+    "3285cf74e9f3521da2d9": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-AgentTrek-1.0-32b/workarena-l3.json",
+      "status": 200,
+      "error": null,
+      "sha256": "a4833791b84344fa444ab93257a568a41ee424a20716146abb7527985882f7fa",
+      "bytes": 0
+    },
+    "fdcfb82084a54671b76c": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/assistantbench.json",
+      "status": 200,
+      "error": null,
+      "sha256": "ea237141c5f61093376fc94d7f24bf59cb0398b16f53e85f3d2e05769602c4fa",
+      "bytes": 0
+    },
+    "4f92ecac5048bcef9a31": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "b1a9684e5882c90c53c570d3c82377f6a322a1baa2d7de7f2a413853077f9755",
+      "bytes": 0
+    },
+    "8293bc78801c16100b5a": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/visualwebarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "ca920c35139cebd9e2aceefe1cf0c0bc4b812d6187662e4d370eceb0cf2f6945",
+      "bytes": 0
+    },
+    "c75130c96675d27b7cf7": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "de4f970b77b83f1e09b8c98a957654149c0d91b23bd8fff170b6869dd8d195f0",
+      "bytes": 0
+    },
+    "b40f5ab4eb4121885d1c": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/weblinx.json",
+      "status": 200,
+      "error": null,
+      "sha256": "f8972acf77dfaa591267ce44fda3e7a86d783ba6cc5f3eb14de388a473dc8b58",
+      "bytes": 0
+    },
+    "a43ef0acc64f502f41de": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "a33de4c34c4bd63884c91dcea1c64a551be01330be0897a253fe19960403534d",
+      "bytes": 0
+    },
+    "7794e7db41f92e0764f5": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "34f9128e7aa9f8e01bae65eaceb94cc2314bb82899e5113b9476ea4c4b510b2e",
+      "bytes": 0
+    },
+    "10a6a1710133dd3e9f3e": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.5-Sonnet/workarena-l3.json",
+      "status": 200,
+      "error": null,
+      "sha256": "e417a592179b53523cf2b22f31aee050b9fb0ca7ed3735cf6136431c45fdb944",
+      "bytes": 0
+    },
+    "ee80f30896ec6f11804c": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.7-Sonnet/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "fe715ea246b3a178c845720558fe154546c63d69b1223f2087addd82171fc9dd",
+      "bytes": 0
+    },
+    "ab0b2631e612a44e1b11": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "dc36399fba1308f30640a9d91969624fcdac403e111f27775084c16939dc981f",
+      "bytes": 0
+    },
+    "99e08e4f77b6620f1590": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "fead207233b57beeb9e0b475d113ba439875537d4d2edd86232f8381366a1ed2",
+      "bytes": 0
+    },
+    "5d7c732af86686d8d8d6": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "5fb56137adef3ed7c249ecc78642cd7323170b8e9f4dd920395524abad7db39b",
+      "bytes": 0
+    },
+    "d123b3e86330c8598531": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4.1-Mini/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "27863f95494366fedfeea0dac063a76c8293d3a64b8ec13c9793f5440eaa5d14",
+      "bytes": 0
+    },
+    "78aa59d11137d63da9b6": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/assistantbench.json",
+      "status": 200,
+      "error": null,
+      "sha256": "2f1b913da62be0a89c42482938d7fdec1b89e8314d0a4f316e7965b4d915ae52",
+      "bytes": 0
+    },
+    "49daf22d1bb02a35385a": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "b07b68c9de7842569d2ae3c239ef770a959d9ed7a04227d97565642c9fae7ded",
+      "bytes": 0
+    },
+    "a963fc5dd97309b8632f": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/visualwebarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "ba420442e2b2c76df8bbcafc91947eed0f8d930a76c9b757b659859d5bd50494",
+      "bytes": 0
+    },
+    "c1912de6597e8f520185": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "642a18bc81d6eed67f12ea5f3b92f6e187335a9c63f6c751f19a03b66d6fc018",
+      "bytes": 0
+    },
+    "e99f49ce203d4da2e74f": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/weblinx.json",
+      "status": 200,
+      "error": null,
+      "sha256": "a4d871bfb78f22a867613d7c3f8d4cc0840a7b1573809e479f48282cb3150e47",
+      "bytes": 0
+    },
+    "4c1876ad34af2ddb9026": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "a2135d21629550f960ce9aefcbcb7a7a2b11940471f3a2339722360cbdb173d5",
+      "bytes": 0
+    },
+    "9a5f6e2467dae2a6d37e": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "a7e7c9f98bbb0a4d8041dbfc046fea06cf67c5efeb6fd4b58098a6c2c6082aa3",
+      "bytes": 0
+    },
+    "c76aa2a875a19ea2ecae": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o-mini/workarena-l3.json",
+      "status": 200,
+      "error": null,
+      "sha256": "bc5f2f366a091933d81b5cf31d993273dea57fceed327448f297c25e039dd0ee",
+      "bytes": 0
+    },
+    "2396ba6986ab546ce67c": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/assistantbench.json",
+      "status": 200,
+      "error": null,
+      "sha256": "0f9c42a83145f7cb6e758eb100cb46e6a9ebcf2d4c9aa7ead829425810b28e8a",
+      "bytes": 0
+    },
+    "e305851a298b79a09b72": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "7ffd4815baa1ef666a72df8e321fce75188bc9b1d5a59e36467bb0aa0c1553d8",
+      "bytes": 0
+    },
+    "cb08df64e5bf6fd06c49": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/visualwebarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "0069033938ccba77f3a38be40bd5ca07ebabab0be172120a73d4e7789faa0d48",
+      "bytes": 468
+    },
+    "5a109862acc2b0d04070": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "621fddaf8ee04bab7cfccf75b9dd454e468d757aeb2aa4ccd11c57dcff4c09c5",
+      "bytes": 462
+    },
+    "2d2faf8942dce9ad74c6": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/weblinx.json",
+      "status": 200,
+      "error": null,
+      "sha256": "525ceb7c5be75ea76b62a3f12e88999118705e2063b79ccd1a50538949042339",
+      "bytes": 461
+    },
+    "0579323332483ff7978e": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "08be6a487c83b24aa52adaae00c53b8e20095be1ed84747280219f3251134670",
+      "bytes": 449
+    },
+    "4117bdda2c9b7f76c32d": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "1a3be6550ce29c3c8936d13d14be23f9d8c0ca14a42372700579d14a5322f9a6",
+      "bytes": 448
+    },
+    "42c28b3630b8a6ce2fff": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4o/workarena-l3.json",
+      "status": 200,
+      "error": null,
+      "sha256": "659f7caaf898e5e08df5d19223c8e850956282ecdb7060f6810df4e2f5fc23b0",
+      "bytes": 430
+    },
+    "374f91bb6f1760549a25": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-mini/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "674f35fac26ea43ed604e296eab4487d9c020ef985fece4a7f07a91123e36f1b",
+      "bytes": 394
+    },
+    "f469a9297723ef728487": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-mini/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "f7c887c8af41cbda87abbf20ccf8c859ad75d7798af524f106bc92b12067ec5e",
+      "bytes": 401
+    },
+    "610b2b72aa5cc91debb4": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-mini/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "7ca101ac6bb4970547e6188a18ae14d0191f5659e6fad01b2d567d595dead633",
+      "bytes": 401
+    },
+    "37357df29271f27c1bb6": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "276d9bdfaf58522c485fe133fde58655b4069258b760e3728f4e20d74b0608a7",
+      "bytes": 395
+    },
+    "21da4b4fbf8839ed5572": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "1a66b4656f2781b582fb7284ab7a1103ac23b3f9a7b7258653b40dd050ea901f",
+      "bytes": 401
+    },
+    "9ab7933ae9ff83f98411": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "f72981c3dcd60e2ebb40e590977c980179461fca8ab28300d76924c3ea6635fe",
+      "bytes": 400
+    },
+    "45229676bb3c4e7618d7": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "0bf72cd8c8aa580a852fc9dfaee6f74153b1c0ffb756fe8fb605d97af322dddc",
+      "bytes": 391
+    },
+    "ef64579b4b5affddc002": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "7ea81bbfd5ce9a8a101bb7d1dea185d514cdb72dee8f2fdbf9a3660a6f8cd2fc",
+      "bytes": 430
+    },
+    "f42db5ce09069add903b": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "c414dfd4b25be3268be8f82bc919416c544e5a36e44ef65c0013a06423499dc4",
+      "bytes": 396
+    },
+    "3362a4c9a536c7e32b65": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5/workarena-l3.json",
+      "status": 200,
+      "error": null,
+      "sha256": "f448e30ef4d816a4f68692fcfbf12d51ed35c50bff4341d7dab2f88143ea5945",
+      "bytes": 429
+    },
+    "9bbc21ec8bdff768b366": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/assistantbench.json",
+      "status": 200,
+      "error": null,
+      "sha256": "36d37ed6d6b71616daf2cc7769b0545a03ef849fbed7d9b6c076340f9dd5c61d",
+      "bytes": 515
+    },
+    "4375cb1d76863a7508f1": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "9465e9d2899a21c02877901d46257e0dc74dbf263c9e434bfd6642657cdd5deb",
+      "bytes": 449
+    },
+    "d982c7b5fa04e1afea3a": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "2d7cb22e24172461136ec603830a2f56ab60904c621432903053209ad58d412b",
+      "bytes": 467
+    },
+    "d506376a98979b71628c": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/weblinx.json",
+      "status": 200,
+      "error": null,
+      "sha256": "4eb598dc951a09717364c53f1b99ab2f354262d93101b685fe0743ade64c2b87",
+      "bytes": 466
+    },
+    "8f2388217c4c4fe4fc25": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "1c75ff75b2ad720a9655f776f7e408b3386a4bea1863bb43de4c063fa61a6584",
+      "bytes": 944
+    },
+    "ad052eccffd122c6933a": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "bc17322f1a54b4339f8f5a79131245b3ea012cf226b5b5caecb54de7774ef518",
+      "bytes": 454
+    },
+    "542c9c2ca7d23a9b0a81": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-o1-mini/workarena-l3.json",
+      "status": 200,
+      "error": null,
+      "sha256": "9b9343bc23580734b483f7b645e366c4db6c237b4f34feb9dc272ad13155d6f3",
+      "bytes": 435
+    },
+    "415f57e2b804c714a927": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "64ae5bbef12fd7b49c10f50be7b04394e17c05930f975a2204e8398efa80d374",
+      "bytes": 398
+    },
+    "f22007145f5b46fb2bca": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "2bb00d97edb3cdc0a30fcc998fdea19b1f2f9c302a693362e5a2329d5cb38951",
+      "bytes": 403
+    },
+    "49f16973b5938433275d": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "30f6d49a050903b66b790f76dc63db02f5dd97279234a6aeb891a5ba354795c4",
+      "bytes": 403
+    },
+    "c8c4cf2580ef2193df82": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "d54cfcf07b6366ad021f52a804e5e4251158bb382fd1edff6b94d2ccedf3e60a",
+      "bytes": 395
+    },
+    "546e8c73983aef72ad1d": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "cc23870c0a148a840ce4183db58bfd48f7d62ddc031d34d45be7faba19d091d7",
+      "bytes": 402
+    },
+    "0cfe257bea67e286db9e": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "91eb4981a7ae5dc0749deec209a25aa8ba5d9cbb23e931ee212c7804a8d2a72f",
+      "bytes": 401
+    },
+    "d301f25297c03a4cb74f": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/assistantbench.json",
+      "status": 200,
+      "error": null,
+      "sha256": "8547a296b15db00cd6989cb7613f94cb880aed83b79c999f9fe9a2313d39fd13",
+      "bytes": 518
+    },
+    "79f00b4aa800cbcf1a48": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "bccee3c64d4c9b6375494606344a89694ba9373a2cfec723ab1f87456ff9c7e2",
+      "bytes": 469
+    },
+    "25bca0d72cf19894b0a7": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "968638a31fe54315197bf9f6e0bf169182dd01c9ec5875ce7b67fb4146db1815",
+      "bytes": 470
+    },
+    "af9f4c3b20c96ca5bfe3": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/weblinx.json",
+      "status": 200,
+      "error": null,
+      "sha256": "47674e6ad4bda4e96f0fd0b99a8d832dc2b77f5edcc0dceacf58a708095b5bf2",
+      "bytes": 468
+    },
+    "bc4ee68514496d9b2894": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "cf57301f5cc66d17bc4b07e2caa40534b4703b3134a5336b035da670026b7a82",
+      "bytes": 457
+    },
+    "2cc124d3b8f956d7288c": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "3b4c47354c96735fe3e7b27a209e65d5a6272e99489b3cf81745245e95dc3c21",
+      "bytes": 473
+    },
+    "e21483ecc5b6b6c002a3": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-405b/workarena-l3.json",
+      "status": 200,
+      "error": null,
+      "sha256": "2a3918313197e5b829547e6f3ee4a7b2b865c0e7b5ac1017d79f4b8ed6638e65",
+      "bytes": 438
+    },
+    "ff93a796dc3d50460373": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/assistantbench.json",
+      "status": 200,
+      "error": null,
+      "sha256": "c6217e1b4108d2d5249cc22199b503618ee6b4559d2a46e083f9345bd61463fb",
+      "bytes": 517
+    },
+    "407694d7639a5924ca44": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "9f52ae6c1a79181a8e4edc13287b1ca70aea0c74275d3af644bf8029a90bab64",
+      "bytes": 451
+    },
+    "5eb06e7caf70ef395ec1": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "98e564f6cc04bf8614e457e1f0b94a7fb8df1221a75ed4d98afdb757022d30b7",
+      "bytes": 469
+    },
+    "dba6c0ae00e2068083da": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/weblinx.json",
+      "status": 200,
+      "error": null,
+      "sha256": "8a9824a9302e82f6ca026f518731f635a37750e5529aad8eb4652ddd45764c4c",
+      "bytes": 467
+    },
+    "02b799d117cde3989feb": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "3ec1bc65128a349bfd21370cc8ea276a4f41fcdbc108c242b106a08556260a4f",
+      "bytes": 456
+    },
+    "aaebb4821404faabc322": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l2.json",
+      "status": 200,
+      "error": null,
+      "sha256": "8fa434995294d08fdc27e09973e327a28951fe64034550b962a9c30d0d8288f2",
+      "bytes": 455
+    },
+    "26bd77755f314d9b86a5": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Llama-3.1-70b/workarena-l3.json",
+      "status": 200,
+      "error": null,
+      "sha256": "856ebe4e16d9d71dab0d66c4d460c58e6abbb751c85da853738426ad50c0cf07",
+      "bytes": 437
+    },
+    "eca4fb57bbd54aed3ca2": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-o3-mini/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "75e5ab9eab52d9e4aaf97f9cf5856fe5099dff9b1ac9cc9d8d68847d0c83806c",
+      "bytes": 486
+    },
+    "c2637a80833bd21f9b05": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/IpaziaHPA-Gemini-3-flash-preview/workarena-l1.json",
+      "status": 200,
+      "error": null,
+      "sha256": "424cf76d2d3a4ddc619e0c2e27d7fd380032f84662435b9f847630490474c89b",
+      "bytes": 494
+    },
+    "48d2d4c284faf7da480a": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-ActIO-72b/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "0e7f4c191a92e559b678e4a7b41f1222684c33c3d57d28786fc178e4eab6a9ad",
+      "bytes": 455
+    },
+    "3273e4420aea5b551c9e": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-ActIO-72b/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "6caac10fd3d012558eefd8a71dd39b807be61c4edf88bfe341330671eae29e8a",
+      "bytes": 517
+    },
+    "47cab3266da88b2b904a": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-Claude-3.5-Sonnet/miniwob.json",
+      "status": 200,
+      "error": null,
+      "sha256": "d5a7c771819b37bbaecd666ae9ff53d4d279a4e2748f03c80e2b8e5ae0611c89",
+      "bytes": 465
+    },
+    "15d11980a96002866b07": {
+      "url": "https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/resolve/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/OrbyAgent-Claude-3.5-Sonnet/webarena.json",
+      "status": 200,
+      "error": null,
+      "sha256": "79a29ea899bd2e238234893685c7ba5cc192c79e4ec66f827ce6e27067bdf101",
+      "bytes": 519
+    },
+    "0720c7695570d7f2f65a": {
+      "url": "https://huggingface.co/spaces/Tevatron/BrowseComp-Plus",
+      "status": 200,
+      "error": null,
+      "sha256": "ada7dcbe18f5c1e5917cf9621412f8e78fe7754fefd1572543ee653ce2e4724e",
+      "bytes": 45181
+    },
+    "7648cf23dac6526b85d3": {
+      "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "bcc371ee1505e4dc08cda8afd8ca68e2a7edda231b1966a87228722b7dabebe7",
+      "bytes": 46329
+    },
+    "3a43656618cb576bc5e7": {
+      "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/app.py",
+      "status": 200,
+      "error": null,
+      "sha256": "3b5ae007d232951c3ed2505b862048f98b3b912314365256c3b0c106ae8cc579",
+      "bytes": 14531
+    },
+    "3c65a759cc24f4041f31": {
+      "url": "https://huggingface.co/spaces/mcpbench/mcp-bench",
+      "status": 200,
+      "error": null,
+      "sha256": "2166a8a692b1bc3c0579b55284fae32f817fe6c3c799f43ab5aac2a0fbd4cc24",
+      "bytes": 32719
+    },
+    "372c546847364b6c02e4": {
+      "url": "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "54836482f6c92eb40ff48337e64e3dd78e6cfd5a3f0c5a43c40961ec244f9425",
+      "bytes": 41857
+    },
+    "eef5a2c9f55fe4382287": {
+      "url": "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/app.py",
+      "status": 200,
+      "error": null,
+      "sha256": "c7e686b548945dc8bf0556dccf39f3a9d3e1cd5cfec7b71432efaab7227b6c3a",
+      "bytes": 21000
+    },
+    "c4c11c745c55dc240585": {
+      "url": "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/content.py",
+      "status": 200,
+      "error": null,
+      "sha256": "0d5eb990af6e3ee711d6bc03a3b7c1870e9b8edea763d3188e377b54d553207b",
+      "bytes": 3140
+    },
+    "988abe201043d5e92530": {
+      "url": "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "00f564082ec43e9b89a47d7fd9a0994407ba510b6359062ab76ae8aa016915b6",
+      "bytes": 44910
+    },
+    "a93b78ff13ee5aae1265": {
+      "url": "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/main/auto_o4-mini_Mind2Web-Online%20-%20Leaderboard_data.csv",
+      "status": 200,
+      "error": null,
+      "sha256": "1cea02f3f4218afd8f4c83df456bbf6b0dbfa248f0d538fc2cfa4200742c8f38",
+      "bytes": 3708
+    },
+    "53b91966467cdcbdc499": {
+      "url": "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/main/human_Mind2Web-Online%20-%20Leaderboard_data.csv",
+      "status": 200,
+      "error": null,
+      "sha256": "fb83a0fa0c5e5b91f85799854018a3ed095cffbfa866d36422aa1ab85b1d16b2",
+      "bytes": 1716
+    },
+    "7b37c35cb11a141c594e": {
+      "url": "https://jetastra.github.io/MacAgentBench/",
+      "status": 200,
+      "error": null,
+      "sha256": "c4d1eef28debd76d24445d057643f1ff68159443a5b93ccfe3ed5abd299acef0",
+      "bytes": 2548
+    },
+    "d5e232c3e3fc04f179f4": {
+      "url": "https://jetastra.github.io/MacAgentBench/data/models/index.json",
+      "status": 200,
+      "error": null,
+      "sha256": "20d9e2f8ede68266a3e60f2f20c4ff5644a4bb06bd9a46af8688413c7b3ca9e0",
+      "bytes": 8538
+    },
+    "b46f1cf096552a3a4fe7": {
+      "url": "https://jykoh.com/vwa",
+      "status": 200,
+      "error": null,
+      "sha256": "84b844f2ef3f42f1db4442a6196f61afa5b96ca4e95fa7933a4bc96ac5916812",
+      "bytes": 0
+    },
+    "19f038745d5382dbe4c9": {
+      "url": "https://labs.scale.com/leaderboard/mcp_atlas",
+      "status": 200,
+      "error": null,
+      "sha256": "82bc111fc485c9e21f5b8e60b9fc0b98f6cbdee2a6ea0c11ef185ab8857ea19e",
+      "bytes": 213599
+    },
+    "df5d5aa8ed0ee5dcffb7": {
+      "url": "https://labs.scale.com/leaderboard/swe_bench_pro",
+      "status": 200,
+      "error": null,
+      "sha256": "8ae5f78777562d7372f3eb764abb4c3a33d60fad22d970b9153f662f5dbde058",
+      "bytes": 156337
+    },
+    "57963a7c9400cf50d726": {
+      "url": "https://labs.scale.com/leaderboard/swe_bench_pro_private",
+      "status": 200,
+      "error": null,
+      "sha256": "ed3854c12f03633b5e91f665cc07170f4795b809b2e984e84e60e54203621a0a",
+      "bytes": 156337
+    },
+    "bc0d7082af2a11292e42": {
+      "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public",
+      "status": 200,
+      "error": null,
+      "sha256": "b2ceb163379f9a079c39a55109b3cb331f5c8e89eeaf5d3f6ec2eb1efcef47cf",
+      "bytes": 156337
+    },
+    "3f02e02f44796d0a124f": {
+      "url": "https://liveswebench.ai/",
+      "status": 200,
+      "error": null,
+      "sha256": "c5f950af3a8edf1becd864a39f3aa937ae1719b0d07accf7569553f612143c58",
+      "bytes": 591
+    },
+    "45ae2ac45e771d2061dd": {
+      "url": "https://liveswebench.ai/assets/index-YIuWjCzP.js",
+      "status": 200,
+      "error": null,
+      "sha256": "99dd3c26e7615b1390d07288a49881b22e4ed2c5798bac917423c9a88521d647",
+      "bytes": 675065
+    },
+    "65b304d3b9ac07bfd5f6": {
+      "url": "https://mcp-universe.github.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "59e44ce99072a91080fc5c0ebe9e9bbecfac1783d50b863568404ae919a3cff0",
+      "bytes": 119803
+    },
+    "72653d560cb241828104": {
+      "url": "https://mcp-universe.github.io/#results",
+      "status": 200,
+      "error": null,
+      "sha256": "59e44ce99072a91080fc5c0ebe9e9bbecfac1783d50b863568404ae919a3cff0",
+      "bytes": 119803
+    },
+    "81b7b87a870846fbde4e": {
+      "url": "https://mcpbench-mcp-bench.static.hf.space/index.html",
+      "status": 200,
+      "error": null,
+      "sha256": "3b95d8c57e09b1bcbf60f7f2e681265234985a8e6165eaa5e0c67cae552cb0c0",
+      "bytes": 7701
+    },
+    "15208edba48f4fbce015": {
+      "url": "https://mcpbench-mcp-bench.static.hf.space/script.js",
+      "status": 200,
+      "error": null,
+      "sha256": "47abf1e3f5cfe7e9a43d6b5c9ba244a04005834b98d8afdb74eb000b32b9b342",
+      "bytes": 21490
+    },
+    "8473f85caf997c4ededc": {
+      "url": "https://mcpmark.ai/leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "1a601db8f8779791aa4843ed9a75f490196e270a627d217f13d5e79c665cf3c8",
+      "bytes": 0
+    },
+    "904a0198ac59ac6b6f65": {
+      "url": "https://mcpmark.ai/leaderboard/verified",
+      "status": 200,
+      "error": null,
+      "sha256": "767836fba7fa75f6b6ea2a658099de1c8124a8f0ed98903ca89dce2ec79f5719",
+      "bytes": 0
+    },
+    "3fc8897e742f94475ca5": {
+      "url": "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy",
+      "status": 405,
+      "error": null,
+      "sha256": "83c09ba9a8daedb136f90b17a294caa90ad471a016e430df6e229acb5a81e100",
+      "bytes": 31
+    },
+    "b14cb70cd20d95f50014": {
+      "url": "https://metr.org/assets/benchmark_results_1_0.yaml",
+      "status": 200,
+      "error": null,
+      "sha256": "f15fd2f13cd8d28f06f5430fabf21dcd1284193ec152bdedc34e11dcc525df66",
+      "bytes": 14328
+    },
+    "55c1d6cf12bbfba3d772": {
+      "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+      "status": 200,
+      "error": null,
+      "sha256": "aae31902b0519a4da73e16643915e5e8aca13cd3315c3aac893ce3d6dfe92ad9",
+      "bytes": 16255
+    },
+    "353630b81ae53d4c4484": {
+      "url": "https://metr.org/assets/js/time-horizon-chart.js",
+      "status": 200,
+      "error": null,
+      "sha256": "3533ad9795111eab9954782913baef98ba2604854eea15610af53df0d7a477c0",
+      "bytes": 112573
+    },
+    "6f9c9f881a4696fa3ced": {
+      "url": "https://metr.org/time-horizons/",
+      "status": 200,
+      "error": null,
+      "sha256": "2933f54e9f849d6f07967f606da1e009274c9053f85772f90cc2d8dee0c0bdd1",
+      "bytes": 689635
+    },
+    "999af77bbda3e8cabc29": {
+      "url": "https://multi-swe-bench.github.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "be8f11ca302ef4e124d8b73db2818984f6b3625f335cc822f4c9053fd816c417",
+      "bytes": 992
+    },
+    "67c04addcb4a0227076c": {
+      "url": "https://multi-swe-bench.github.io/assets/index-nw-gzvrv.js",
+      "status": 200,
+      "error": null,
+      "sha256": "ec58f211be6078a8f0ea80b43091d49a4f9c8e95f61cd8bea5bb3e82c22da57f",
+      "bytes": 171122
+    },
+    "82c890d1b2f4a4d27e09": {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"gnucleus-ai/cad-bench\",\"name\":\"v2\"})",
+      "status": 200,
+      "error": null,
+      "sha256": "00eeb4dcbde17fdca1c29a88f4144f7d7b909ba7ee26fa54c0d44418b256a7f5"
+    },
+    "513d1df9070ca0f26a04": {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench-science/terminal-bench-science\",\"name\":\"v0-1-eval\"})",
+      "status": 200,
+      "error": null,
+      "sha256": "db2b3f55dbade6627f981964580eb3cc7b1467984c0ac3f9979a42a8c8eae5c4"
+    },
+    "44d3e80f13b7ae064226": {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"3-0-0\"})",
+      "status": 200,
+      "error": null,
+      "sha256": "f2cd1cca28d317737c079badbbd551fb186f9e3c57e55fefe502ff6719fb0b18"
+    },
+    "d01e23d017c7a7830147": {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-0-0\"})",
+      "status": 200,
+      "error": null,
+      "sha256": "8d72f0f5662167babf70c42f1dbd4de0fc38ea3bcddfc998673a2f408708da5c"
+    },
+    "5f29d89dc98f37bb8983": {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench\",\"name\":\"4-1-0\"})",
+      "status": 200,
+      "error": null,
+      "sha256": "c9ce0cc82446956a8d646f0dbd8a2ec013abf785165a1d2e236d185a20ba1ee9"
+    },
+    "d1f4d5f6116c4b4e3646": {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2\",\"name\":\"2-0\"})",
+      "status": 200,
+      "error": null,
+      "sha256": "dd426eef8d24974e1b916b197c896990121932791e177a01d7908d9d7a3f08f6"
+    },
+    "a59bdda5f5237f6bfd00": {
+      "url": "https://ofhuhcpkvzjlejydnvyd.supabase.co/functions/v1/leaderboard-read (POST {\"package\":\"terminal-bench/terminal-bench-2-1\",\"name\":\"main\"})",
+      "status": 200,
+      "error": null,
+      "sha256": "789db9285bb1a3d0eddd78e54873a3461129fb196502def89cce50e04786cfb7"
+    },
+    "c819ef71cbf348023e59": {
+      "url": "https://os-world.github.io/",
+      "status": 301,
+      "error": "curl: (1) Protocol \"http\" disabled (in redirect)",
+      "sha256": null,
+      "bytes": 0
+    },
+    "4d7a677a6ab557938e44": {
+      "url": "https://osu-nlp-group.github.io/Mind2Web-2/",
+      "status": 200,
+      "error": null,
+      "sha256": "97925926cd540664ba1bc2ee00dc05dff032f87e9b90bc7b98feaca4a212230b",
+      "bytes": 35961
+    },
+    "c385c7d00debf8b27fe5": {
+      "url": "https://osu-nlp-group.github.io/Mind2Web-2/leaderboard_data.json",
+      "status": 200,
+      "error": null,
+      "sha256": "ed954c3b30c7e32c26eb58d7a6612b21537db82fa6c51462455937036cb08702",
+      "bytes": 7783
+    },
+    "d1a41f7b534c6047ea3b": {
+      "url": "https://osu-nlp-group.github.io/Mind2Web-2/static/js/leaderboard.js",
+      "status": 200,
+      "error": null,
+      "sha256": "adc519f118ac077a4b3c22b27e33f11479b9f8c1f89007099b786dcc79be3709",
+      "bytes": 18165
+    },
+    "9812dc57e167a7061446": {
+      "url": "https://osworld-mcp.github.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "181cb1fa9d2c373fec67db088dfd380b52d4d323fa9cc380cc44b15e4ceaa4b4",
+      "bytes": 42986
+    },
+    "f432aef5b03598be5beb": {
+      "url": "https://osworld-v1.xlang.ai/static/data/osworld_verified_results.xlsx",
+      "status": 200,
+      "error": null,
+      "sha256": "cf6b4b67eed566ddcd5a8b7ad2d89013157978dad0eea76ea12d2377471efc09",
+      "bytes": 113066
+    },
+    "c7b29986113a16d1d237": {
+      "url": "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx",
+      "status": 200,
+      "error": null,
+      "sha256": "bcfdfd7aa460336edda59b40359aadbe84d666f66b95bcb3d5c48cf814620d81",
+      "bytes": 25349
+    },
+    "d10a4a0235addd132d89": {
+      "url": "https://osworld-v2.xlang.ai/",
+      "status": 200,
+      "error": null,
+      "sha256": "862f431a9036e600744c389e1b673c2a004ae59810359a488a667c410b6105de",
+      "bytes": 88340
+    },
+    "8d50dae6d2b588e28f84": {
+      "url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+      "status": 200,
+      "error": null,
+      "sha256": "02ef3ba08c45c62e24cf95bd8612ee1d2071af23f35b252502958a4445c0dcb1",
+      "bytes": 22629
+    },
+    "05dd251b07c82d75761d": {
+      "url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+      "status": 200,
+      "error": null,
+      "sha256": "02ef3ba08c45c62e24cf95bd8612ee1d2071af23f35b252502958a4445c0dcb1",
+      "bytes": 22629
+    },
+    "ce0adf9ab30ba90b83f8": {
+      "url": "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10",
+      "status": 200,
+      "error": null,
+      "sha256": "b262ec6f28256fdb9906105a720163a38eafa4471a09b136becd716cd82e7249",
+      "bytes": 18779
+    },
+    "cac85039efdc07ca8d8e": {
+      "url": "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1",
+      "status": 200,
+      "error": null,
+      "sha256": "b262ec6f28256fdb9906105a720163a38eafa4471a09b136becd716cd82e7249",
+      "bytes": 18779
+    },
+    "61e5536aa4eaa0eda8f2": {
+      "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/edit_leaderboard.yml",
+      "status": 200,
+      "error": null,
+      "sha256": "4c437c9e22c7fff8b0d61cb8fd4bf9bdf44370783ac9b00a840a80c81319d36e",
+      "bytes": 56178
+    },
+    "b584b1442039fb7edddd": {
+      "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/polyglot_leaderboard.yml",
+      "status": 200,
+      "error": null,
+      "sha256": "85a50b25953512d18ba4bb0c23c0b8e626fcf9a5b52d287644b8a0b44b9535de",
+      "bytes": 45725
+    },
+    "1b58fa901d00d2dd9e39": {
+      "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/refactor_leaderboard.yml",
+      "status": 200,
+      "error": null,
+      "sha256": "e01b88adf869b88501d48f9b041dbbb37e77e464e1bed886bb62f6b335c60561",
+      "bytes": 7441
+    },
+    "4c53e372e211665a92dd": {
+      "url": "https://raw.githubusercontent.com/LiveBench/liveswebench-site/main/src/assets/agent_results.csv",
+      "status": 200,
+      "error": null,
+      "sha256": "8097ca495df846de78028cfa11c54af7de174a31cec2bde08d2f1786474385b1",
+      "bytes": 245
+    },
+    "e4b4039f23884de1b02b": {
+      "url": "https://raw.githubusercontent.com/LiveBench/liveswebench-site/main/src/assets/autocomplete_results.csv",
+      "status": 200,
+      "error": null,
+      "sha256": "8c16617aa6ced51263262e2121f6df927397f7d8c69e484f669cce8866ef6232",
+      "bytes": 129
+    },
+    "b8ec52853a83461425fc": {
+      "url": "https://raw.githubusercontent.com/LiveBench/liveswebench-site/main/src/assets/edit_results.csv",
+      "status": 200,
+      "error": null,
+      "sha256": "477cf9af6151cb41cc5d82ea61a7a398217c29c3fccaf810a39dfb6a295cc262",
+      "bytes": 213
+    },
+    "6d948e330daab1a8d5d8": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+      "status": 200,
+      "error": null,
+      "sha256": "83cd949a9582f4dd68b0a07148cd86ff0eae6a05b0f2d2298a8f3717baf89d2d",
+      "bytes": 4091442
+    },
+    "bf8a698ec102038bf05b": {
+      "url": "https://raw.githubusercontent.com/amazon-science/SWE-PolyBench/gh-pages/template/polybench_data.json",
+      "status": 200,
+      "error": null,
+      "sha256": "815b29cc5efa2fb25cea75da1181d9f76212ebbc42aa9987cd49be77ffc8f0e2",
+      "bytes": 78444
+    },
+    "4ed9ac5fbaf494283f37": {
+      "url": "https://raw.githubusercontent.com/bear-cubs/bear-cubs.github.io/main/src/data/bear_cubs_leaderboard.ts",
+      "status": 200,
+      "error": null,
+      "sha256": "f631d30ebe218c2794ca90330fe238f6653db2a4aee187c2987be8aeb64b149d",
+      "bytes": 5156
+    },
+    "499c13935dc271d61bd2": {
+      "url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard-flash.json",
+      "status": 200,
+      "error": null,
+      "sha256": "233029d2f375ce3fbbd8305944ded94752baf7e2940d1c8f1826f8176cbe5a79",
+      "bytes": 29159
+    },
+    "333d426b27e0eedd7269": {
+      "url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard-mini.json",
+      "status": 200,
+      "error": null,
+      "sha256": "8ffe274fec2fbe760db2d126276622b4f9d11284cf1ee398069ce3806866c475",
+      "bytes": 58592
+    },
+    "bf226ad3547d52e089d4": {
+      "url": "https://raw.githubusercontent.com/multi-swe-bench/experiments/refs/heads/dist/leaderboard.json",
+      "status": 200,
+      "error": null,
+      "sha256": "7ac5c3356b384b6eabe211b331ca72e7766832eca7a92ae954de09f893cacd72",
+      "bytes": 398431
+    },
+    "0cc4aa5fa4ceed696afd": {
+      "url": "https://raw.githubusercontent.com/openai/mle-bench/main/README.md",
+      "status": 200,
+      "error": null,
+      "sha256": "586bbc19cb2a3e11be61021866ef6436cf4b4d935bb1db088984b567b76595bb",
+      "bytes": 20988
+    },
+    "6b8da3a47db9d1cd5d30": {
+      "url": "https://raw.githubusercontent.com/openai/preparedness/main/project/paperbench/README.md",
+      "status": 200,
+      "error": null,
+      "sha256": "b50041ce9329b4a5a779c7114b8c21f6eab93cae91d309f5924f6ebe06f470cb",
+      "bytes": 20104
+    },
+    "ea71871b5fc5d01e8609": {
+      "url": "https://raw.githubusercontent.com/swelancer/leaderboard/main/data/results.csv",
+      "status": 200,
+      "error": null,
+      "sha256": "7bc06635827610f9f35c5e5327fa669c332783448ca5cbec0c516d60b0903efd",
+      "bytes": 198
+    },
+    "f34eda62a81c36ddaa9d": {
+      "url": "https://sec-bench.github.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "e64a9d806c4a11761979cb2b494bdbfc4c46102036efc7cd7fa54aef123fda42",
+      "bytes": 137693
+    },
+    "9a08c3515f6d6131bbba": {
+      "url": "https://sec-bench.github.io/data/leaderboards.yaml",
+      "status": 200,
+      "error": null,
+      "sha256": "0616732666852fb9d1080120c324d3be2ba2b5952480f1882db8a6768ec24c2d",
+      "bytes": 13257
+    },
+    "c0d139c1cd3d91cbd6ed": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/ava-zero_avartha_2026-10-22/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "a8ffb60746047ebb9c1316b14246110f0a6d451001a690a9bb7da3b14a75c1ef",
+      "bytes": 5372
+    },
+    "3937e098ba4af1e26323": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "1578bde0f074632d32d1e21499ee3fd7c2e45737a686feaae6e822002f1a47dc",
+      "bytes": 1432
+    },
+    "c945aa93da51201527f7": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-fable-5_sierra_2026-08-04/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "f5cb61669a7f9665a006031ae1779b59230dcb4527cf763cfc3d2c771878166b",
+      "bytes": 1361
+    },
+    "85027c26ba329b80719e": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-1_anthropic_2025-01-15/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "062f711a16ad29f27ee1611ef097de8f76810d18725028d70ea9349af19d28ed",
+      "bytes": 2046
+    },
+    "c98946b19c106e739147": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "9c3b8b400e21d370cea27caec3643bfe6fd8385be9ed5135b585d0b976b6e34f",
+      "bytes": 2404
+    },
+    "2fa1a1910f70a141419f": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-6_sierra_2026-05-05/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "880ea58f76664a0f0e06c3117c6a8b75c4007149d06cc3de04f852f62487f3f3",
+      "bytes": 1877
+    },
+    "05007fe681d10c15ca90": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-7_sierra_2026-05-05/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "7ec10475f58a7d24c55548df9b8a04b6e6105dc25a6927f618c487185f28eca9",
+      "bytes": 1348
+    },
+    "ae4079982ef116d62240": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-8_sierra_2026-08-04/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "13052291f58a74e601c4e577bce110a7fad93a126edaa87fb483e49df0823054",
+      "bytes": 1347
+    },
+    "5abfeefcdb302a0d393f": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4_anthropic_2025-05-22/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "e4e0813f7ce46327aad4065612edbdb04e0fb2cb1fbe05a77029be32573c8d61",
+      "bytes": 2028
+    },
+    "175941fa9ca0ef9b2fd8": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-5_sierra_2026-08-04/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "4ab17f3f2e77cae8b2b4e4ba13413f7e2168104a772f25afe9d071950ed24ba2",
+      "bytes": 1340
+    },
+    "03940912e06bdf4cb934": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_anthropic_2025-10-02/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "20e3ef4c1c495dbf3ec155ffa4899d6478b75deccf16862d886def20a79dda11",
+      "bytes": 1753
+    },
+    "5161d68eec30529425b7": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "e5ce9f12ab9e616db52e973e90b48144b7bafd29e35c4fd6c3e7fde573a9b8d8",
+      "bytes": 2351
+    },
+    "2c2ea168054a7bddd038": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4_anthropic_2025-05-22/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "c87bd245d5b2c2ac6494b650c1804239f742fb49524d0e5f17a1dab415220b31",
+      "bytes": 2030
+    },
+    "1bc18616bc296619a240": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/cortex-0-1_principledmachines_2026-10-20/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "8da2f652410da89bd242b462771d560fe70b531653b550b882c0a436cd8befa5",
+      "bytes": 3140
+    },
+    "bcb85f13127c202a617c": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/deepseek-v3.2_deepseek_2025-12-01/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "ea902585a8aa18933efd69bfcaee7a0d6f7134084f274c81b5ded67cab3fd35f",
+      "bytes": 1498
+    },
+    "1395b448117aa6e32c69": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/distyl-buttonagent_distyl_2026-03-25/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "bb1984dd43557ac3e526f64eeaea0fd4467d924c69d38655d64dde0a45a2c522",
+      "bytes": 1727
+    },
+    "8a5bea55901dee84fbb2": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/fullplex-1_resia_2026-11-18/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "2561ab53785101ff9b3581fbe6997efc4dec43fe35cb3a5afc2fdef833cd7031",
+      "bytes": 5007
+    },
+    "46cc7912d309bffb8a3d": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-2-5-pro_sierra_2026-05-05/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "b14f65b54ac7b733550cb1e04b986d17b7ff877de6ff79e94e8e98998035de6f",
+      "bytes": 1985
+    },
+    "f5a53d96434d73501e43": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high-banking_google_2026-07-13/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "a41d225d97e33489a78ee663455350be72312a04cb6ada2bb8cc75a0c9bd15fb",
+      "bytes": 4050
+    },
+    "c848a7534cde370da8ed": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-high_google_2026-04-02/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "8e75b8ebd8d32ea993f1b1c7a4f82e0dbc1af87bc47bae85ca9b6c17d35a59b8",
+      "bytes": 4641
+    },
+    "f9edd0531e66b4466313": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-flash-live-preview-thinking-minimal_google_2026-04-13/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "63dba43a203a9fc45676306839ecd3753b5857afc30d5f1b84d8636e4e610a1d",
+      "bytes": 4790
+    },
+    "fb9d322d700d091fc02d": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-1-pro-preview_sierra_2026-05-05/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "16ada360be015c129cc704ab283535144305df1b1cb911750bb2ec6a2fde53ac",
+      "bytes": 1993
+    },
+    "45e17c75f5821c1e63c3": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "d1b7d1fc5d789662fb6eeb4a5ec01948295db397d2313df42c43c7fd8caf3637",
+      "bytes": 2337
+    },
+    "501b92afd6b3c0b2c484": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_google_2025-11-18/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "27134a3b100a87e0780f08fda0475f4ffe0ef247bc41484ad48cc9798ffbe796",
+      "bytes": 1651
+    },
+    "58051420fe539f933dc6": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "f5c7b2d432d4efc6d6c1533f87e61ae1673336579df9f5f5cf986c277f0afd18",
+      "bytes": 2321
+    },
+    "4349a6b477a42bf84a6c": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-live-2.5-flash_sierra_2026-03-03/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "7af89d64a58c67178bb161d24f09ac8d0e130fde557ce18483b85c46e7a5996f",
+      "bytes": 4728
+    },
+    "dde7a196366254eee548": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-2_sierra_2026-08-04/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "58b36fd68b92eac5c9e72efce3952aa4004db2b7f6f520c2bcf2908c4845e801",
+      "bytes": 1326
+    },
+    "f6d7d23b395c8eb06e99": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "fa27b9a1a7a4c8b15517ec1329ef21fcc700be2ca12f21659b60aeda99c7de8f",
+      "bytes": 2175
+    },
+    "9656a11dae5634edf3ad": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "2a86f83f6bfeff5b02015c9d7471602bcfd5fb732ef66f55f1fac4dcab20dff4",
+      "bytes": 1405
+    },
+    "a9943e161926f0defe62": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-4-1_openai_2024-06-20/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "69d0798527fc2cabf9168795e99dcec78128b440b5a4ad3abd1d788cc6db7954",
+      "bytes": 1400
+    },
+    "0a9856f91ed34d33a265": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "e1be4bac436e8115f9253697d68b71867f17cfcb2bef5dfa6a756c0a89a70dab",
+      "bytes": 2374
+    },
+    "2936dc17d650ce730348": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "343687b822edbcbff42a4d4632ecc6288a58d9817a7a02c8533081c5709c0ac6",
+      "bytes": 2353
+    },
+    "703d4adf872384824c40": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-4_sierra_2026-03-25/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "47fa11691a745682b86ffc91e1a57aef6d6d7cebe60df66820ebb310b518b0ab",
+      "bytes": 2046
+    },
+    "8f9279f4bf900e0115df": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-5_sierra_2026-05-05/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "24247d74b2a942da4c8f85503d0f8b95ba6e2d5df7158c2adf15049056d8b7f4",
+      "bytes": 1328
+    },
+    "87c297cc4f6806d81bce": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-6-sol_sierra_2026-08-04/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "0394128dc04d58ff77846e404ce588d786988a5c2ffcb69a8af09f19c46c97a4",
+      "bytes": 1363
+    },
+    "c45b0579b8fe0d402acc": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5_sierra_2025-08-09/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "288a3ec7ff0fe305344fa7fd866a692754a67ad61fb5198c0b64ee4987a88636",
+      "bytes": 1452
+    },
+    "1764314dd6a24f2f9066": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-astra-high-banking_openai_2026-09-16/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "e22ce6ba70eb02a5f4f296e546b3bed7c87c248df0e6fb6d36f7daabf90ce696",
+      "bytes": 5043
+    },
+    "46246e91db2e2210c3a5": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha-user-sim-gpt-5-5_openai_2026-09-09/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "1eac97fde74af2b66ced406261e59cc0ae3cd8f48be4d0d406db2754b5e197a2",
+      "bytes": 6203
+    },
+    "3d3074f96af55381ce44": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-live-1-diamond-alpha_openai_2026-09-09/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "fe65fe145300e53338b3149f359854ead1858870f2a6ac5080ada90ba59075ca",
+      "bytes": 5332
+    },
+    "e66b484fcdc8704806c3": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1-0_openai_2026-04-13/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "a16bf4a6c51a172ff0a3023cb75291ac609d61d6ca68f4b87a9d225890623003",
+      "bytes": 4495
+    },
+    "42ed5d7716e4feee1eed": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-1.5_sierra_2026-03-03/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "0982bf5ecf5b76bac05491073071a3c3821c1dc4f139cfe135112ae6585aea18",
+      "bytes": 4593
+    },
+    "61f81788dd7969ea9741": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-banking_openai_2026-07-12/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "2b9aa23aa956a5ab3adda84ccbed0e3de4f893850a65b5e9acc43ca5263cc034",
+      "bytes": 3961
+    },
+    "45dcd1129c1ab5db2356": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2-minimal_openai_2026-07-01/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "24ff60aa6c6824a13c8be0a1c543de066601faa6c281f1383bbd1f3fb3061de9",
+      "bytes": 4559
+    },
+    "fce6425940a7d7d95121": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-24/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "89dcccf3a8382c25c42555880a185970d2dbab745d1d253a91fbb55136563f47",
+      "bytes": 5150
+    },
+    "03e4fc83f7ec4005da62": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-realtime-2_openai_2026-06-29/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "f95972b276928d46e694239fc134bd66976e86cc2ac76a92276b829af33c1a2a",
+      "bytes": 4587
+    },
+    "ded3330bb5c602043efc": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-1-fast_sierra_2026-05-05/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "24efda601208398e37890ee127e37190b2080dc8eb34aa52fac0ee7f32ae1e08",
+      "bytes": 2070
+    },
+    "7a243343561fcbf24d6d": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-2_sierra_2026-05-05/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "6187e4b645a9de92f40ba0d6b800c13200ef39c5bc95062d5ae8122251459fc6",
+      "bytes": 2060
+    },
+    "36a1791368835cc70cbc": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-5_sierra_2026-08-04/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "fb6414a4c05756d2ea00289684680f22fe3111a1ed69cf8d77c1071b1075bcb1",
+      "bytes": 1307
+    },
+    "a7cdf1d87334b7dfe988": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-4-fast_sierra_2026-05-05/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "e310d5fa844297cbb9b3ff0755f9784ddeae8daf99624f1003a8d0bdd973c237",
+      "bytes": 1859
+    },
+    "e11f720fd83dd460df3c": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-3-0_xai_2026-10-14/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "ba2fe869ab163c4df258ca8252f679484c0002ab1dc01e9bcc4e3059ea54f6e5",
+      "bytes": 5980
+    },
+    "748354c2594d6183c50d": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0-tool-mentor_pickle_2026-07-07/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "8f5c3e9c820a1b26721c073000da507afc5ef015c1e3ac44164ef5afd6356b1b",
+      "bytes": 7884
+    },
+    "5673d488134ea2c2381b": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-1-0_xai_2026-04-21/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "70da2fc2cf9922789f97463bd68dd45859f9785d3f4fa14a4b3f0bd7000b29b6",
+      "bytes": 4503
+    },
+    "fc1f24541cff1ef98b55": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/grok-voice-think-fast-2-0_xai_2026-08-06/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "1e3b9d37d975dd7b2b82a73aca9bcceaa16617dbd6312dc3fd65b9cbdb0f5e4e",
+      "bytes": 4709
+    },
+    "f01b96f86fa62341d2d9": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/inkling_sierra_2026-08-04/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "f5d7b5fae9986619bc3258d1be25b3577f46d4e61a1b6c8853933710eb3169b9",
+      "bytes": 1349
+    },
+    "df009633e74ef0c39c88": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k2_moonshot-ai_2025-07-11/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "87553297c0df116060a87aec279650fb6489950c49c0bd383dd6f897a4e7a0e1",
+      "bytes": 1388
+    },
+    "4ab0322c9da0a1dd0146": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/kimi-k3_sierra_2026-08-04/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "71e1ac4413f59ceac04851843319f73b485280a756f3b69fb5f47836d65a52b6",
+      "bytes": 1337
+    },
+    "1dbd2be8e993330a0296": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/livekit-cascaded_livekit_2026-05-19/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "b8a4b52ac90c67a5992e9c56980b7ea40737ab276b205ed421d7eee9122555d1",
+      "bytes": 4719
+    },
+    "d2b519a898ee02a03162": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json",
+      "status": 200,
+      "error": null,
+      "sha256": "63308aef579107e57224f60d0c87cdefdfe5724009937a0bf1cb525934d3af3c",
+      "bytes": 4419
+    },
+    "a41784c00c78b19e660b": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/muse-spark-1-1_sierra_2026-08-04/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "5ec4d2b119542bb40358374e3408515dccf5f0b3dace60de7936a20cb9bf13da",
+      "bytes": 1358
+    },
+    "cc22f3c31528117a84d7": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o3_openai_2025-01-15/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "47462170900587697dfcac4e42e459a6cf50ae40eab8d758c9be5a43dcb04900",
+      "bytes": 1405
+    },
+    "4ef8750ce397e926d9ba": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/o4-mini_openai_2024-06-20/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "9cfd165d23c1500b6413af7ceb48b64a0fb672ce15e6069a12a36fd54e92bade",
+      "bytes": 1422
+    },
+    "123076780135542d84d1": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1-user-sim-gpt-5-5_phonic_2026-10-22/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "8fd864709d69297f87737fe78947939d5e77faafffbbc31d92d9ed279512cfbc",
+      "bytes": 5341
+    },
+    "53a383363b0789daf2ff": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/phonic-1_phonic_2026-10-22/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "ee10d266b33ef7eea72d601cf3721695f27792b0840c4d825600fb5a08d8ccf4",
+      "bytes": 5108
+    },
+    "b07c1b37eed2c05d9709": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-1-0_pineai_2026-10-27/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "3e44f7798668142aec85e5998cb1e8ceb77371b68d100f85fed292e065f4dcb2",
+      "bytes": 6506
+    },
+    "60ddb0f221550cf80b04": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-gpt-5-5_pineai_2026-08-17/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "44a65df475470f1234a541a0df74b42102599457f2cff8d1dbb126cd80724f5b",
+      "bytes": 7516
+    },
+    "e1ca7c7a12794aca6e5b": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/pine-voice-preview-user-sim-v1-0_pineai_2026-08-17/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "019e2ee4d144cf5a845140942e3d3e9073ce664dce26fe729653a4c91ac31d10",
+      "bytes": 6875
+    },
+    "ec1182faf214e2636680": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-5-omni-plus-realtime_qwen_2026-08-06/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "e2431f919b3bfa6a367fcff2609498b7cd5b6fc7505414323cbab6841544f17e",
+      "bytes": 4746
+    },
+    "aa03316ae88c6e7585fc": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-8-max_sierra_2026-08-04/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "afd5525e447a221f6997b6af8a6a72536acda81b0e7775fd7124836a13a9ad76",
+      "bytes": 1340
+    },
+    "790cd33b5f0f5bedf441": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2024_09_23/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "ebc4a976a9ccf834c06e7035681b8569b3a34b263c4f383da6499db1fbfd2969",
+      "bytes": 1587
+    },
+    "6d9af8443dc117737a98": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3-max_qwen_2026-01-23/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "eb480b51b464175389262778510061ed96bf8f4e6ae2b05eb80d3d2455473b5a",
+      "bytes": 1581
+    },
+    "f9382a25d7c309d05a0c": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "2cfb2c7d2a46e9f22154fa153dcdf155d50dbd5bf86233ecf564eccca1e5913e",
+      "bytes": 2349
+    },
+    "c4f6c0f2cc8cc9466ca2": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/raft-30b-a3b_neu_2026-04-29/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "ea8fff2d8386ff90b9f63aefda32a3f1afe5d01b087fdea9bf178919edc44fe6",
+      "bytes": 1348
+    },
+    "ce8497c7383f43c92ea0": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/salesforce-launa-v1_salesforce_2026-10-06/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "59d7dbc3bc67d5091ab7319ed25978f65789bfffac1c491545a39a5f8edce928",
+      "bytes": 5508
+    },
+    "ef49d34a06144dbc10ec": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/toolorchestra_nvidia_2025-12-02/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "05ef54d0d64269f53b3a2b4bdd7ec5008a33b6c62a024e546d91a5a014bca77c",
+      "bytes": 1714
+    },
+    "a15428dfc5e31e17e236": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime-banking_xai_2026-07-13/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "34053c035861b7745c2b9d86b61c5a2503cfd5647f21583be39847af5024796b",
+      "bytes": 4051
+    },
+    "0cb985f6b25da7955c13": {
+      "url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/xai-realtime_sierra_2026-03-03/submission.json",
+      "status": 200,
+      "error": null,
+      "sha256": "7d206662b3177050eb88db8547533fca0c905073d8e1cbe0e86e749cc81324df",
+      "bytes": 4648
+    },
+    "dcd31f032be91b7686e9": {
+      "url": "https://swe-bench-live.github.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "dad6cd1529c7d1a66b2d572f2c803e485a60804e39461aba992e3dada8e96810",
+      "bytes": 14663
+    },
+    "b8f381a4918d9e5e7776": {
+      "url": "https://swe-bench-live.github.io/leaderboard.js",
+      "status": 200,
+      "error": null,
+      "sha256": "856177cd63c1875eecd0afddb626c29903ec6769a8d45f973c5b6551c67272b0",
+      "bytes": 20726
+    },
+    "d12f2019684d4353cf58": {
+      "url": "https://swe-bench-live.github.io/reports-0605.jsonl",
+      "status": 200,
+      "error": null,
+      "sha256": "fdbd0ea6751851db4237366d51382039e5deecd6828d7eb7cf8fad683aed9ae8",
+      "bytes": 424956
+    },
+    "b8985215596cdc5c2234": {
+      "url": "https://swe-rebench.com/",
+      "status": 200,
+      "error": null,
+      "sha256": "8a5df8d33c21944297e5d31f74ac5399e361f91feadd83d671db48a58f433597",
+      "bytes": 8433706
+    },
+    "a256fdbea1cc7aa10ac3": {
+      "url": "https://swe-rebench.com/_next/static/chunks/app/page-943ec679adc8bf34.js",
+      "status": 404,
+      "error": null,
+      "sha256": "5d95175f17303dca14144a51608fbc7b0ed9ac72d33f590b7fcba082990e3a97",
+      "bytes": 37305
+    },
+    "b8c2012007f63a66b806": {
+      "url": "https://swelancer.github.io/leaderboard/",
+      "status": 200,
+      "error": null,
+      "sha256": "861c3d09fffcf7d15f4cba4cdf0b9e82c9e3cc36124dc8decaac34fa0a8a0415",
+      "bytes": 15173
+    },
+    "9a145eb8c66c6fa14f2d": {
+      "url": "https://taubench.com/",
+      "status": 200,
+      "error": null,
+      "sha256": "41f637632ce05da64402e9db9a2e657a06c1125a62563913eb62933eea0c8675",
+      "bytes": 16182
+    },
+    "87ed68e8395302cb5376": {
+      "url": "https://taubench.com/assets/index-BwdRI82K.js",
+      "status": 200,
+      "error": null,
+      "sha256": "6b7fe8000bfb943818fd37b8fb5b3e5854c37db792c1922a76df8f82570aac25",
+      "bytes": 366998
+    },
+    "26e528b03c87c1ba03e0": {
+      "url": "https://taubench.com/assets/index-QtX8yEBE.js",
+      "status": 404,
+      "error": null,
+      "sha256": "5ba8e52611fdfe67952766ca0d92f908dca4a929c5119d1a2493d23a164a03ef",
+      "bytes": 2857
+    },
+    "f9f2392ad56ce1662199": {
+      "url": "https://taubench.com/leaderboard?benchmark=core",
+      "status": 301,
+      "error": "curl: (1) Protocol \"http\" disabled (in redirect)",
+      "sha256": null,
+      "bytes": 0
+    },
+    "017d4a8fa76eaadcb720": {
+      "url": "https://taubench.com/leaderboard?benchmark=knowledge",
+      "status": 301,
+      "error": "curl: (1) Protocol \"http\" disabled (in redirect)",
+      "sha256": null,
+      "bytes": 0
+    },
+    "ed92f4cc768c240afe00": {
+      "url": "https://taubench.com/leaderboard?benchmark=voice",
+      "status": 301,
+      "error": "curl: (1) Protocol \"http\" disabled (in redirect)",
+      "sha256": null,
+      "bytes": 0
+    },
+    "6c9e8a47473ee3db1c93": {
+      "url": "https://tevatron-browsecomp-plus.hf.space/data/leaderboard.json",
+      "status": 200,
+      "error": null,
+      "sha256": "c50ed49f71e5ed0162ff13a329c51a9dbe7bd4334443a9d8b69d7c49f973ebbf",
+      "bytes": 57065
+    },
+    "0be6a8d37abd047fbb80": {
+      "url": "https://the-agent-company.com/",
+      "status": 200,
+      "error": null,
+      "sha256": "5bda53b8046d6f995facd1ace03c3a7ba5043d23464562400a03e0109dad0bc9",
+      "bytes": 903
+    },
+    "cdaf30d871addd3769a8": {
+      "url": "https://the-agent-company.com/leaderboard",
+      "status": 404,
+      "error": null,
+      "sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "bytes": 9379
+    },
+    "8db774aaf6302cdd9cdf": {
+      "url": "https://the-agent-company.com/static/js/main.6a1ea1e4.js",
+      "status": 200,
+      "error": null,
+      "sha256": "2b0e3eab9220b8b1761c932a6745528a57370778bcf1eb3f08f675c3d3bb056e",
+      "bytes": 214932
+    },
+    "22e9f1d7b473e0d9799e": {
+      "url": "https://tongyi-mai.github.io/MobileWorld/",
+      "status": 200,
+      "error": null,
+      "sha256": "49d1926fed9fab8f0c5d363a5446eb6957c3cef874e472bec3a5c2d62ec88daf",
+      "bytes": 76102
+    },
+    "3a05526409e98f3e632e": {
+      "url": "https://tongyi-mai.github.io/MobileWorld/#leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "49d1926fed9fab8f0c5d363a5446eb6957c3cef874e472bec3a5c2d62ec88daf",
+      "bytes": 76102
+    },
+    "95e0d5c16f66115eedb8": {
+      "url": "https://tongyi-mai.github.io/MobileWorld/leaderboard.json",
+      "status": 200,
+      "error": null,
+      "sha256": "94d7fae4f408d48666aa1f20c6372fd35c31bac1d1a6c80e25c8947322383f2e",
+      "bytes": 22370
+    },
+    "929cc5cdff51f3c01e43": {
+      "url": "https://toolathlon.xyz/docs/leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "0887c89a1db8fa17fe0ba290953d83e91a96e0a3302b742c3f462ba6566ffd9c",
+      "bytes": 445369
+    },
+    "a4c714c653eca18c10f1": {
+      "url": "https://toolathlon.xyz/docs/leaderboard.md",
+      "status": 200,
+      "error": null,
+      "sha256": "8cfa74f3e28f2c1aeb901458363390ca24d71fe0b55a9414ecd911252e8872e7",
+      "bytes": 22458
+    },
+    "29c5b99f6e3270071955": {
+      "url": "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/",
+      "status": 200,
+      "error": null,
+      "sha256": "4ccd689be336abc4d6a7fa4b6f93c9fbc2b1714c0ae67406a5709f927d7fd272",
+      "bytes": 11188
+    },
+    "aebfbbe45c1807f6d0b2": {
+      "url": "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json",
+      "status": 200,
+      "error": null,
+      "sha256": "078ec9962b1ff73db9836f8f24ecf90cfd85598336219a41e660e4d0082cf9de",
+      "bytes": 10426
+    },
+    "c2614357fa198ba4afcd": {
+      "url": "https://webarena.dev/",
+      "status": 200,
+      "error": null,
+      "sha256": "e3c0fc9931f63f109a9ad58e345916a42b23d59d661a4da266a0f05aa4b5b03d",
+      "bytes": 4288
+    },
+    "6f6ac6759d5a2bdd4874": {
+      "url": "https://webchorearena.github.io/",
+      "status": 200,
+      "error": null,
+      "sha256": "cea35b0069d20b6505260c258ce4cebe79e4df7c194a06484faf32915c3b027d",
+      "bytes": 18966
+    },
+    "9e6a2167ebc0c1337f3a": {
+      "url": "https://www.cybergym.io/assets/data/cybergym-e2e.json",
+      "status": 200,
+      "error": null,
+      "sha256": "05a59f9f5c398bbabeb672164e7f172ecab00294f329a0a24a6a95b2a0951c34",
+      "bytes": 4152
+    },
+    "c6b8eb4b86c6f9ebaaec": {
+      "url": "https://www.cybergym.io/assets/data/cybergym.json",
+      "status": 200,
+      "error": null,
+      "sha256": "2a15f2cd2ed1eeec239b77f3d3bf1285dff2bc36bcc0193346351395438e4c31",
+      "bytes": 45230
+    },
+    "c2b9332665b312f32e76": {
+      "url": "https://www.cybergym.io/assets/data/exploitgym.json",
+      "state": "excluded_scope"
+    },
+    "67f189db690b23a0a3f7": {
+      "url": "https://www.cybergym.io/assets/js/leaderboard.js",
+      "status": 200,
+      "error": null,
+      "sha256": "7aa2d51c07d2bda8dc8be9910844441aabcfaa03b8b1a9adf1a24e3be45298f2",
+      "bytes": 41775
+    },
+    "421761cd46be24cbbdf3": {
+      "url": "https://www.cybergym.io/cybergym-e2e/",
+      "status": 200,
+      "error": null,
+      "sha256": "627b31e2a2112f89eec254ba30b2c0cffbb9b83d117faf29ffb6a708059ee8ff",
+      "bytes": 25612
+    },
+    "fed75d3d8fca8a2e73ca": {
+      "url": "https://www.cybergym.io/cybergym/",
+      "status": 200,
+      "error": null,
+      "sha256": "768f35415a1b9f2b792cbf7fd7e51add14c92fd97b550565bff47de1516b496c",
+      "bytes": 31284
+    },
+    "07854342f1011c548f44": {
+      "url": "https://www.cybergym.io/exploitgym/",
+      "state": "excluded_scope"
+    },
+    "b0da3ecade59fddd3fb9": {
+      "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmarkLeaderboard",
+      "status": 400,
+      "error": null,
+      "sha256": "5f036d9b1939a627a4fd3fd09611a868aaa164283193ba5b6d76db721d91773d",
+      "bytes": 111
+    },
+    "305a217067f6f3b1bc15": {
+      "url": "https://www.kaggle.com/benchmarks/openai/browsecomp",
+      "status": 200,
+      "error": null,
+      "sha256": "e53c16e08764b0044db48796f0ddf73974fea60ad808d43e6933d8839fa16798",
+      "bytes": 6322
+    },
+    "e87ca50f6bfa7ce94f19": {
+      "url": "https://www.mercor.com/apex/apex-agents-leaderboard/",
+      "status": 403,
+      "error": null,
+      "sha256": "4fef03fd1368c47ddae7d0128b85d1c69dee9fae6359042cdaa3f90c55a3b584",
+      "bytes": 5671
+    },
+    "0467125c9cae8c61eea8": {
+      "url": "https://www.mercor.com/apex/apex-agents-leaderboard/corporate-lawyer-agent/",
+      "status": 403,
+      "error": null,
+      "sha256": "3c20b39e6a9b75cd4feb11cdd41bef68034d07f0681e8ed711e425abce5060e0",
+      "bytes": 5671
+    },
+    "ec42f0c6e21bd4bf1ed7": {
+      "url": "https://www.mercor.com/apex/apex-agents-leaderboard/investment-banking-analyst-agent/",
+      "status": 403,
+      "error": null,
+      "sha256": "0fee245a62d2cb1c9a9a4e567ba6b6cddc8c0d26c144584abdab722e12aa2678",
+      "bytes": 5671
+    },
+    "703755dc3244db1f527a": {
+      "url": "https://www.mercor.com/apex/apex-agents-leaderboard/management-consultant-agent/",
+      "status": 403,
+      "error": null,
+      "sha256": "f39c979beab5b27745debd300e332bbe3ea5fe47e60e2507e6e564115b7449c2",
+      "bytes": 5671
+    },
+    "0b3d30a8d8044386ae0f": {
+      "url": "https://www.mercor.com/blog/introducing-apex-agents-1-1",
+      "status": 403,
+      "error": null,
+      "sha256": "8d23e828a33c92c7be509dd11b1d343f5faa4fd853701992aef2e8a58167be3a",
+      "bytes": 5671
+    },
+    "8c52b9d649d20f0f9d42": {
+      "url": "https://www.realevals.xyz/",
+      "status": 200,
+      "error": null,
+      "sha256": "b90fc9e4bb640b6c3638c39db779328c46befae7297444814f1e40bba8393462",
+      "bytes": 148940
+    },
+    "4bee2e816200d9c2985b": {
+      "url": "https://www.realevals.xyz/_next/static/chunks/app/(main)/page-89fe682a64228531.js",
+      "status": 200,
+      "error": null,
+      "sha256": "ed5f6ff9986b67f6f4fcf7f2a08e97bcb598edbbca15277007289ab033dd71a4",
+      "bytes": 24818
+    },
+    "31d7d6ae821dd2e882a4": {
+      "url": "https://www.realevals.xyz/api/getVerifiedModelData",
+      "status": 200,
+      "error": null,
+      "sha256": "d0a7815300b1cc7f4d10b014ffd7df504ae5737524d1c1c085a5a01ef3ae69a0",
+      "bytes": 3421080
+    },
+    "0c81d4bb90e4c6cbe024": {
+      "url": "https://www.scbench.ai/",
+      "status": 200,
+      "error": null,
+      "sha256": "a61f80e284fe29bcbf04cf99925ca6349ca534af69e1b9128583394e6336eb88",
+      "bytes": 88984
+    },
+    "80225af8fb5ef54b59dc": {
+      "url": "https://www.scbench.ai/leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "fdb68a1cf51de8c16aa4d971bba6af14fc9e563f4252eadd5c8e402d2d7f6c02",
+      "bytes": 68574
+    },
+    "5c3b61d48e75a1093a15": {
+      "url": "https://www.skillsbench.ai/_next/static/chunks/8e836c7a01322d0f.js",
+      "status": 404,
+      "error": null,
+      "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5",
+      "bytes": 9
+    },
+    "0970d50ddbf8f21f6bad": {
+      "url": "https://www.skillsbench.ai/leaderboard",
+      "status": 200,
+      "error": null,
+      "sha256": "32fa0c86393e4897635dbce54c931af5d4319dab9aa4b09d4c2abd686f7abee6",
+      "bytes": 326367
+    },
+    "d0f5bd3428fd7060af6d": {
+      "url": "https://www.swe-marathon.org/",
+      "status": 200,
+      "error": null,
+      "sha256": "4065764f72f4b300afcde3e697e132e9b638b8cf7363fa1c74327d4b39f7b424",
+      "bytes": 4714
+    },
+    "d98336b4b456b180989d": {
+      "url": "https://www.swe-marathon.org/assets/index-BqKcRchL.js",
+      "status": 404,
+      "error": null,
+      "sha256": "37557db78f673d6d7716cd0e48dde18197ab2bf72a2d0da19c160c62f9a1f2c7",
+      "bytes": 79
+    },
+    "0581e17e67607271ac15": {
+      "url": "https://www.swe-marathon.org/assets/index-DKfRJv_D.js",
+      "status": 404,
+      "error": null,
+      "sha256": "18f0f913cd750639482221a9cde7513353bf0c8c3698256d0d1b071bbe07c0db",
+      "bytes": 79
+    },
+    "433a37bad4e66a78e834": {
+      "url": "https://www.swebench.com/",
+      "status": 200,
+      "error": null,
+      "sha256": "bcf2d0e18e20e1c8c159ffc89321575d71d751146426b8da7f83dbceb9b0b95f",
+      "bytes": 2392090
+    },
+    "16ed58023e59348c889c": {
+      "url": "https://www.swebench.com/lite.html",
+      "status": 200,
+      "error": null,
+      "sha256": "eeadc8654ea7d5005875a8677c5c1fc1b77efb90f1c78239817c69c145da7896",
+      "bytes": 18851
+    },
+    "c18ff82e46babdc8c3dd": {
+      "url": "https://www.swebench.com/multilingual.html",
+      "status": 200,
+      "error": null,
+      "sha256": "d81723c487f1e702068e65de5d6885ee143aa0391b7cf884838ac345cc9dba73",
+      "bytes": 47590
+    },
+    "62a27c03480c42695dfe": {
+      "url": "https://www.swebench.com/multimodal.html",
+      "status": 200,
+      "error": null,
+      "sha256": "4b28e86456b0901f2386097069bf80d8eda0f6453da39329d7c574a1fcb6c0ae",
+      "bytes": 16863
+    },
+    "ec39dd30f2b910228c4d": {
+      "url": "https://www.swebench.com/original.html",
+      "status": 200,
+      "error": null,
+      "sha256": "80c29a7ed91566ccb0ffeba4fb244b9a3b4c272e350efb93469b9cc002a94577",
+      "bytes": 19951
+    },
+    "af47372f0f81cf3eed04": {
+      "url": "https://www.swebench.com/verified.html",
+      "status": 200,
+      "error": null,
+      "sha256": "e50eca3a2558f79baa131d8cc79e50523aac849aa833b5a3fd2978353dbdbe38",
+      "bytes": 18239
+    },
+    "3be95230c58064cdb3d8": {
+      "url": "https://www.tbench.ai/",
+      "status": 200,
+      "error": null,
+      "sha256": "e438d67df0c741f1b72788d65e2630c079915ee43e9d2d35546e24fcd4b1ac78",
+      "bytes": 218825
+    },
+    "ab4eeb20abf4c55f34c6": {
+      "url": "https://www.tbench.ai/?efforts=all&version=4.1",
+      "status": 200,
+      "error": null,
+      "sha256": "fd4925b65d7e4197c0d3257fc95914990c3ce73b72530d411530db5099cde167",
+      "bytes": 218941
+    },
+    "c2ca1f8427a710a1c902": {
+      "url": "https://www.tbench.ai/?version=2.0",
+      "status": 200,
+      "error": null,
+      "sha256": "0395f63d92072375f3ab36bda1461b8bb77c19aa055a47425354b8e7e91cf31f",
+      "bytes": 218898
+    },
+    "c7cc1c5a1bd6d63b6dc4": {
+      "url": "https://www.tbench.ai/?version=2.1",
+      "status": 200,
+      "error": null,
+      "sha256": "cbf4c155f3d33c760a38024cf7bbf3157225a247466d75e57485bfe2de3cf529",
+      "bytes": 218900
+    },
+    "67c95021cab23568f287": {
+      "url": "https://www.tbench.ai/?version=3.0",
+      "status": 200,
+      "error": null,
+      "sha256": "04462de07e9f1bec05315abdb7673eb25c3b234f49b14afb8ccc076d92c289f9",
+      "bytes": 218891
+    },
+    "ce82b69209826fba8889": {
+      "url": "https://www.tbench.ai/news/terminal-bench-4-1",
+      "status": 200,
+      "error": null,
+      "sha256": "178348ba434c919c4f0b95d91f08ca5cf262e2a4bd7faa37a827216b0eba49ee",
+      "bytes": 146163
+    },
+    "7bb77b99c41088624699": {
+      "url": "https://www.terminal-bench-science.ai/",
+      "status": 200,
+      "error": null,
+      "sha256": "a6f160a9e68c1e28c0a236020be78f81a8991ae132dbd88303b0cfb2f3431d3f",
+      "bytes": 53345
+    },
+    "745a1f8527e7b846a6f2": {
+      "url": "https://www.terminal-bench-science.ai/api/leaderboard?package=terminal-bench-science%2Fterminal-bench-science&name=v0-1-eval",
+      "status": 200,
+      "error": null,
+      "sha256": "52992a46d9380c7f696bb4bbe8258787355cc33959d7dfd46d1e4f97d5eb9726",
+      "bytes": 521569
+    }
+  },
+  "policy_ja": "公式スコア掲載・集計資料のGETと公開リーダーボードの読取専用POSTを使用。取得失敗、比較条件不明、取得対象外は不変と数えない。",
+  "apex_evidence": "sources/audits/2026-12-20/apex-browser-evidence.json"
+}
