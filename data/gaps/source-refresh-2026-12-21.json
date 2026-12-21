@@ -1,0 +1,12 @@
+{
+  "id": "source-refresh-2026-12-21",
+  "name": "公開ベンチマークの取得・比較条件の未確認（2026-12-21）",
+  "tried": [
+    "https://github.com/O6lvl4/agent-bench-matrix/blob/main/sources/audits/2026-12-21/source-check.json",
+    "https://huggingface.co/spaces/AssistantBench/leaderboard",
+    "https://www.tbench.ai/?efforts=all&version=4.1",
+    "https://swe-bench-live.github.io/"
+  ],
+  "reason_ja": "9分野167表を点検。81表は保存元または同条件の集計と一致。残り86表は公開データ未取得または全行・比較条件未確認。更新を検証できたスコア表はなし。AssistantBenchの公式SpaceはRUNTIME_ERROR。Terminal-Bench 4.1は74行（保存72行）だがデータセット版が2つ混在し、行単位で版を特定できないため保存値を維持。",
+  "retrieved": "2026-12-21"
+}
