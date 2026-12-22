@@ -1,0 +1,12 @@
+{
+  "id": "source-refresh-2026-12-22",
+  "name": "公開ベンチマークの取得・比較条件の未確認（2026-12-22）",
+  "tried": [
+    "https://github.com/O6lvl4/agent-bench-matrix/blob/main/sources/audits/2026-12-22/source-check.json",
+    "https://huggingface.co/spaces/AssistantBench/leaderboard",
+    "https://www.tbench.ai/?efforts=all&version=4.1",
+    "https://swe-bench-live.github.io/"
+  ],
+  "reason_ja": "既存9分野167表を点検し、77表は保存元または同条件の全行と一致。C#は比較集合の違う136問の1行を別表に収録。残り89表は取得・全行・比較条件が未確認。AssistantBenchは公式障害、Terminal-Bench 4.1は版を特定できず、SWE-bench-Live Liteの新着行は267問の独自集合のため既存300問表に未収録。",
+  "retrieved": "2026-12-22"
+}
