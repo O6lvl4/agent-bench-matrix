@@ -1,0 +1,49 @@
+{
+  "id": "swe-bench-live-csharp-136",
+  "family": "swe-bench-live",
+  "name": "SWE-bench-Live C# (136問)",
+  "board": "swe-bench-live.github.io",
+  "category": "coding",
+  "measures_ja": "SWE-bench-Live/MultiLang の C# タスクで、テストを通すパッチを作れるか。",
+  "tasks": 136,
+  "tasks_note": "公式C#ボードから136問の行を分離。既存の20・28・78問の表とは評価集合が異なり、直接比較しない。",
+  "metric": "Resolved (%)",
+  "unit": "%",
+  "higher_is_better": true,
+  "harness_ja": "提出者がそれぞれの足場で走らせた結果を載せる。メンテナ(Microsoft)が OpenHands・SWE-agent・Claude Code 等で走らせた参照行も含む。",
+  "source": "https://swe-bench-live.github.io/",
+  "fetched": [
+    "https://swe-bench-live.github.io/reports-0605.jsonl",
+    "https://raw.githubusercontent.com/SWE-bench-Live/submission/main/submissions/multilang/cs/TianxiBot/DeepSeek-V4.1-Flash/README.md"
+  ],
+  "retrieved": "2026-12-22",
+  "newest_row_date": "2026-12-21",
+  "snapshot": "sources/swe-bench-live-csharp-136/reports-2026-12-22.json",
+  "paper": "https://arxiv.org/abs/2505.23419",
+  "repo": "https://github.com/microsoft/SWE-bench-Live",
+  "notes_ja": "公式ボードの検証表示と掲載日を保持。提出資料の推論設定はmax、1試行/問。提供元の内部チェックポイントは非開示のため1214版とは断定しない。",
+  "rows": [
+    {
+      "rank": 1,
+      "system": "TianxiBot + DeepSeek 4.1 Flash",
+      "agent": "TianxiBot",
+      "model_raw": [
+        "DeepSeek 4.1 Flash"
+      ],
+      "model_ids": [
+        "deepseek-v4.1-flash"
+      ],
+      "model_config": "reasoning_effort=max; max_output_tokens=393216; pass@1",
+      "score": 59.6,
+      "score_extra": {
+        "resolved_count": 81,
+        "num_valid_inst": 136
+      },
+      "date": "2026-12-21",
+      "verified": true,
+      "open_source": null,
+      "org": "Tianxi AI Technology Platform, Lenovo",
+      "row_url": "https://github.com/SWE-bench-Live/submission/tree/main/submissions/multilang/cs/TianxiBot/DeepSeek-V4.1-Flash"
+    }
+  ]
+}
