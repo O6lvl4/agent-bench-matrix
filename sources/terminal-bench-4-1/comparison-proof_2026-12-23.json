@@ -1,0 +1,94 @@
+{
+  "checked": "2026-12-23",
+  "aggregate_api": "https://api.harborframework.com/functions/v1/leaderboard-read",
+  "aggregate_request": {
+    "package": "terminal-bench/terminal-bench",
+    "name": "4-1-0"
+  },
+  "aggregate_sha256": "720fd840c1db8ac7ac2a8d1c35f71bc67cff89ae30063a6ad9c23a35e49e7ba9",
+  "versions_source": "https://hub.harborframework.com/orgs/terminal-bench/datasets/terminal-bench/latest/versions",
+  "equivalence_pr": "https://github.com/harbor-framework/terminal-bench/pull/3022",
+  "versions": [
+    {
+      "id": "753d0cbf-a35c-4f27-8f78-c25a843f1c69",
+      "version": "4.1.0",
+      "revision": 5,
+      "content_hash": "5881c1b1c74a96f07baef00a7c869e09802704bc0dc912c870e7acccc11440da"
+    },
+    {
+      "id": "4826f824-97a0-4cf4-8e5c-2511e674fb81",
+      "version": "4.1.1",
+      "revision": 6,
+      "content_hash": "bdba8bc617c2c6564db8745ace4339142e1a2c72d134ac7573d806be98980aa6"
+    }
+  ],
+  "resolver_blob": "a3ce2e5d98211b05f44a21f71f2bff6c101d4938",
+  "resolver_url": "https://github.com/harbor-framework/terminal-bench/blob/ad13b64e201a6616a98e92dd6536d1ea0723ed20/leaderboard/src/leaderboard/core/targets.py",
+  "equivalence": "Harbor PR #3022 confirms the two links resolve to the same board and 66 canonical tasks. The resolver accepts multiple linked revisions only after exact nonempty task name→digest map agreement and validates against the oldest linked revision; the prior 72-row board associated that same revision alone. All four upstream submission PRs passed exact task-digest and 66-task coverage validation. Row revision UUID is not claimed.",
+  "rows": [
+    {
+      "row_id": "0c9ef603-73a4-49b1-9e93-4d7a3e290c56",
+      "model_id": "claude-opus-5.6",
+      "submission_pr": "https://github.com/harbor-framework/terminal-bench/pull/3089",
+      "submission_source": "https://github.com/harbor-framework/terminal-bench/blob/9de05c3a05684c7456b941d84ba4d002e06df537/leaderboard/submissions/2026-12-22-4-1-0-anthropic-claude-opus-5-6-max-claude-code.json",
+      "submission_sha256": "501d44fd78b6231be9b8b51c860f7999de7017f5b5f89c490f5d4ee424f25549",
+      "source_filter": {
+        "agent": "claude-code",
+        "agent_version": "2.1.354",
+        "model_name": "anthropic/claude-opus-5-6",
+        "reasoning_effort": "max"
+      },
+      "score": 70.3,
+      "successes": 232,
+      "trials": 330
+    },
+    {
+      "row_id": "a57f3d6c-8701-4315-ab63-8869ce2e2caa",
+      "model_id": "claude-sonnet-5.6",
+      "submission_pr": "https://github.com/harbor-framework/terminal-bench/pull/3093",
+      "submission_source": "https://github.com/harbor-framework/terminal-bench/blob/ad13b64e201a6616a98e92dd6536d1ea0723ed20/leaderboard/submissions/2026-12-22-4-1-0-anthropic-claude-sonnet-5-6-max-claude-code.json",
+      "submission_sha256": "28e349922a178b811860d3c272d8c3d68c2b5311859ea6c685477d218c9cc28a",
+      "source_filter": {
+        "agent": "claude-code",
+        "agent_version": "2.1.354",
+        "model_name": "anthropic/claude-sonnet-5-6",
+        "reasoning_effort": "max"
+      },
+      "score": 69.39,
+      "successes": 229,
+      "trials": 330
+    },
+    {
+      "row_id": "bf341a06-fbfb-495e-a5d4-2e7e68b67336",
+      "model_id": "gemini-4-helium",
+      "submission_pr": "https://github.com/harbor-framework/terminal-bench/pull/3077",
+      "submission_source": "https://github.com/harbor-framework/terminal-bench/blob/ffa7fd9b2615f3ba6cb3c5a89e41239724368b52/leaderboard/submissions/2026-12-19-4-1-0-gemini-gemini-helium-xhigh-antigravity-cli.json",
+      "submission_sha256": "02e6bb915b342a074f7c020a9790f0f44ba49c6f9a93e2bc95929d8dd6699f27",
+      "source_filter": {
+        "agent": "antigravity-cli",
+        "agent_version": "1.6.0",
+        "model_name": "gemini/gemini-helium",
+        "reasoning_effort": "xhigh"
+      },
+      "score": 60.61,
+      "successes": 200,
+      "trials": 330
+    },
+    {
+      "row_id": "fe3fac44-d90e-4dcb-a1dd-9067af9ad5a1",
+      "model_id": "deepseek-v4.1-flash-1214",
+      "submission_pr": "https://github.com/harbor-framework/terminal-bench/pull/3041",
+      "submission_source": "https://github.com/harbor-framework/terminal-bench/blob/b8d44913dc089f8e6d26c0e105b294514fb56449/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json",
+      "submission_sha256": "b36a9be3ff3afa8fbb3cd030b5faec55f34085b325df44146a75fa40d4d34cf6",
+      "source_filter": {
+        "agent": "claude-code",
+        "agent_version": "2.1.346",
+        "model_name": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+        "reasoning_effort": "max"
+      },
+      "score": 56.97,
+      "successes": 188,
+      "trials": 330
+    }
+  ]
+}
