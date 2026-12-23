@@ -13,17 +13,44 @@
   "harness_ja": "チームの評価と、軌跡を添えたコミュニティ提出（GitHub issue 経由）。足場は agent_type ごとに異なる。多くの行は max_steps=50 だが、LLM対話ターン・planner cycle・GUI操作数の数え方や上限が異なる提出もあるため、行別 model_config と score_extra を確認する。",
   "source": "https://tongyi-mai.github.io/MobileWorld/#leaderboard",
   "fetched": [
-    "https://tongyi-mai.github.io/MobileWorld/leaderboard.json"
+    "https://tongyi-mai.github.io/MobileWorld/leaderboard.json",
+    "https://huggingface.co/api/models/MadeAgents/ColorGUI-27B"
   ],
-  "retrieved": "2026-11-04",
-  "newest_row_date": "2026-10-29",
-  "snapshot": "sources/mobileworld/leaderboard.json",
+  "retrieved": "2026-12-23",
+  "newest_row_date": "2026-11-13",
+  "snapshot": "sources/mobileworld/leaderboard_2026-12-23.json",
   "paper": "https://arxiv.org/abs/2512.19432",
   "repo": "https://github.com/Tongyi-MAI/MobileWorld",
-  "notes_ja": "ボードの既定表示は Type=General+Specialized・Tasks=GUI-Only(Agentic は非表示)。ここでは3種すべてを含め GUI-Only 降順で順位を付けた。日付は公式JSONの表記を保持。2026-11-04に公式が訂正した4行の日付を反映（スコア・条件の変更なし）。 2026-11-03取得の追加2行はAgentic枠。MicarはSonnetとMiMoの複合構成で単独モデルに帰属させない。seek-useはアプリ知識ベースを使用し、GUI操作回数に上限を設けずplanner cycleを制限した提出である。",
+  "notes_ja": "ボードの既定表示は Type=General+Specialized・Tasks=GUI-Only(Agentic は非表示)。ここでは3種すべてを含め GUI-Only 降順で順位を付けた。日付は公式JSONの表記を保持。2026-11-04に公式が訂正した4行の日付を反映（スコア・条件の変更なし）。 2026-11-03取得の追加2行はAgentic枠。MicarはSonnetとMiMoの複合構成で単独モデルに帰属させない。seek-useはアプリ知識ベースを使用し、GUI操作回数に上限を設けずplanner cycleを制限した提出である。 ColorGUIは2モデル構成、GUI-Only 117タスク・1回。単独モデルの成績ではない。",
   "rows": [
     {
       "rank": 1,
+      "system": "ColorGUI (Qwen3.8-27B + ColorGUI-27B)",
+      "agent": "planner_executor",
+      "model_raw": [
+        "Qwen3.8-27B",
+        "ColorGUI-27B"
+      ],
+      "model_ids": [
+        "qwen3.8-27b",
+        "colorgui-27b"
+      ],
+      "model_config": "category=Agentic; model_type=Agentic Framework; agent_type=planner_executor; Planner: Qwen3.8-27B. GUI operator: ColorGUI-27B, an internally trained 27B model. Verifier: Qwen3.8-27B. Recovery: Qwen3.8-27B. The simulated user also used Qwen3.8-27B. One run on the official 117-task GUI-Only split.",
+      "score": 83.76,
+      "score_extra": {
+        "max_steps": 50,
+        "runs": 1,
+        "num_images_in_history": 3,
+        "gui_only_tasks": 117
+      },
+      "date": "2026-11-13",
+      "verified": null,
+      "open_source": null,
+      "org": "OPPO",
+      "row_url": null
+    },
+    {
+      "rank": 2,
       "system": "Qwen-UI-Agent",
       "agent": "mai_ui_agent",
       "model_raw": [
@@ -46,7 +73,7 @@
       "row_url": "https://tongyi-mai.github.io/Qwen-UI-Agent/"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "system": "seek-use (DeepSeek V4.1 Flash)",
       "agent": "seek-use-harness",
       "model_raw": [
@@ -69,7 +96,7 @@
       "row_url": "https://github.com/hyechow/seek-use"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "system": "Kimi-K3",
       "agent": "general_e2e",
       "model_raw": [
@@ -92,7 +119,7 @@
       "row_url": "https://www.kimi.com/blog/kimi-k3"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "system": "Wuying-Mobile-27B",
       "agent": "wuying_mobile_agent",
       "model_raw": [
@@ -117,7 +144,7 @@
       "row_url": null
     },
     {
-      "rank": 5,
+      "rank": 6,
       "system": "Micar-GUI-Agent (Claude Sonnet 5.5)",
       "agent": "micar_agent",
       "model_raw": [
@@ -142,7 +169,7 @@
       "row_url": null
     },
     {
-      "rank": 6,
+      "rank": 7,
       "system": "GPT-5.6-Sol",
       "agent": "general_e2e",
       "model_raw": [
@@ -165,7 +192,7 @@
       "row_url": "https://openai.com/index/gpt-5-6/"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "system": "MagicGUI-Agent (GPT-5.4 + Seed-1.8)",
       "agent": "MagicGUI-Agent",
       "model_raw": [
@@ -190,7 +217,7 @@
       "row_url": null
     },
     {
-      "rank": 8,
+      "rank": 9,
       "system": "KnowAct-GUIClaw",
       "agent": "KnowAct-GUIClaw",
       "model_raw": [],
@@ -209,7 +236,7 @@
       "row_url": "https://github.com/HITsz-TMG/KnowAct"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "system": "Seed-2.0-Pro",
       "agent": "seed_agent",
       "model_raw": [
@@ -233,7 +260,7 @@
       "row_url": "https://seed.bytedance.com/en/seed2"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "system": "Micar-GUI-Agent (MIMO-V2.6-Flash)",
       "agent": "micar_agent",
       "model_raw": [
@@ -256,7 +283,7 @@
       "row_url": null
     },
     {
-      "rank": 11,
+      "rank": 12,
       "system": "GPT-5.5",
       "agent": "general_e2e",
       "model_raw": [
@@ -280,7 +307,7 @@
       "row_url": "https://openai.com/index/introducing-gpt-5-5/"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "system": "Gemini-3.1-Pro-Preview",
       "agent": "general_e2e",
       "model_raw": [
@@ -304,7 +331,7 @@
       "row_url": "https://deepmind.google/models/gemini/pro/"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "system": "Claude-Opus-4.7",
       "agent": "general_e2e",
       "model_raw": [
@@ -328,7 +355,7 @@
       "row_url": "https://www.anthropic.com/news/claude-opus-4-7"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "system": "Kimi-K2.6",
       "agent": "general_e2e",
       "model_raw": [
@@ -352,7 +379,7 @@
       "row_url": "https://www.kimi.com/blog/kimi-k2-6"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "system": "Gemini-3-Pro + UI-Ins-7B",
       "agent": "planner_executor",
       "model_raw": [
@@ -379,7 +406,7 @@
       "row_url": "https://deepmind.google/models/gemini/pro/"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "system": "GPT-5 + UI-Ins-7B",
       "agent": "planner_executor",
       "model_raw": [
@@ -406,7 +433,7 @@
       "row_url": "https://openai.com/zh-Hans-CN/gpt-5/"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "system": "Seed-1.8",
       "agent": "seed_agent",
       "model_raw": [
@@ -430,7 +457,7 @@
       "row_url": "https://seed.bytedance.com/en/seed1_8"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "system": "Gemini-3-Pro",
       "agent": "general_e2e",
       "model_raw": [
@@ -454,7 +481,7 @@
       "row_url": "https://deepmind.google/models/gemini/pro/"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "system": "Kimi-K2.5",
       "agent": "general_e2e",
       "model_raw": [
@@ -478,7 +505,7 @@
       "row_url": "https://github.com/MoonshotAI/Kimi-K2.5/blob/master/tech_report.pdf"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "system": "Claude-4.5-Sonnet + UI-Ins-7B",
       "agent": "planner_executor",
       "model_raw": [
@@ -505,7 +532,7 @@
       "row_url": "https://www.anthropic.com/news/claude-sonnet-4-5"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "system": "Claude-Sonnet-4.5",
       "agent": "general_e2e",
       "model_raw": [
@@ -529,7 +556,7 @@
       "row_url": "https://www.anthropic.com/news/claude-sonnet-4-5"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "system": "Claude-Opus-4.6",
       "agent": "general_e2e",
       "model_raw": [
@@ -553,7 +580,7 @@
       "row_url": "https://www.anthropic.com/news/claude-opus-4-6"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "system": "GUI-Owl-1.5-32B-Instruct",
       "agent": "gui_owl_1_5",
       "model_raw": [
@@ -577,7 +604,7 @@
       "row_url": "https://arxiv.org/pdf/2602.16855"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "system": "Qwen3.5-397B-A17B",
       "agent": "general_e2e",
       "model_raw": [
@@ -601,7 +628,7 @@
       "row_url": "https://qwen.ai/blog?id=qwen3.5"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "system": "ForgeOwl-8B",
       "agent": "gui_owl_1_5",
       "model_raw": [
@@ -623,7 +650,7 @@
       "row_url": "https://arxiv.org/abs/2606.19930"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "system": "MAI-UI-235B-A22B",
       "agent": "mai_ui_agent",
       "model_raw": [
@@ -648,7 +675,7 @@
       "row_url": "https://tongyi-mai.github.io/MAI-UI/"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "system": "GUI-Owl-1.5-8B-Instruct",
       "agent": "gui_owl_1_5",
       "model_raw": [
@@ -672,7 +699,7 @@
       "row_url": "https://arxiv.org/pdf/2602.16855"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "system": "MAI-UI-32B",
       "agent": "mai_ui_agent",
       "model_raw": [
@@ -697,7 +724,7 @@
       "row_url": "https://tongyi-mai.github.io/MAI-UI/"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "system": "Qwen3.5-122B-A10B",
       "agent": "general_e2e",
       "model_raw": [
@@ -721,7 +748,7 @@
       "row_url": "https://qwen.ai/blog?id=qwen3.5"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "system": "GUI-Owl-1.5-2B-Instruct",
       "agent": "gui_owl_1_5",
       "model_raw": [
@@ -745,7 +772,7 @@
       "row_url": "https://arxiv.org/pdf/2602.16855"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "system": "MemGUI-Agent-235B",
       "agent": "memgui",
       "model_raw": [
@@ -767,7 +794,7 @@
       "row_url": "https://memgui-agent.github.io/"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "system": "MAI-UI-8B",
       "agent": "mai_ui_agent",
       "model_raw": [
@@ -792,7 +819,7 @@
       "row_url": "https://tongyi-mai.github.io/MAI-UI/"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "system": "Doubao-1.5-UI-TARS",
       "agent": null,
       "model_raw": [
@@ -815,7 +842,7 @@
       "row_url": "https://seed.bytedance.com/zh/ui-tars"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "system": "MemGUI-8B-SFT",
       "agent": "memgui",
       "model_raw": [
@@ -837,7 +864,7 @@
       "row_url": "https://memgui-agent.github.io/"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "system": "UI-Venus-1.5-30B-A3B",
       "agent": "ui_venus_agent",
       "model_raw": [
@@ -859,7 +886,7 @@
       "row_url": "https://github.com/inclusionAI/UI-Venus/tree/UI-Venus-1.5"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "system": "UI-Venus-72B",
       "agent": "ui_venus_agent",
       "model_raw": [
@@ -881,7 +908,7 @@
       "row_url": "https://arxiv.org/abs/2508.10833"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "system": "GELab-Zero-4B",
       "agent": "gelab_agent",
       "model_raw": [
@@ -904,7 +931,7 @@
       "row_url": "https://arxiv.org/abs/2512.15431"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "system": "Qwen3-VL-235B-A22B",
       "agent": "qwen3vl",
       "model_raw": [
@@ -929,7 +956,7 @@
       "row_url": "https://arxiv.org/abs/2511.21631"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "system": "Qwen3-VL-32B",
       "agent": "qwen3vl",
       "model_raw": [
@@ -954,7 +981,7 @@
       "row_url": "https://arxiv.org/abs/2511.21631"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "system": "ForgeQwen3-8B",
       "agent": "qwen3vl",
       "model_raw": [
@@ -976,7 +1003,7 @@
       "row_url": "https://arxiv.org/abs/2606.19930"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "system": "Qwen3-VL-8B",
       "agent": "qwen3vl",
       "model_raw": [
@@ -1001,7 +1028,7 @@
       "row_url": "https://arxiv.org/abs/2511.21631"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "system": "UI-Venus-7B",
       "agent": "ui_venus_agent",
       "model_raw": [
@@ -1023,7 +1050,7 @@
       "row_url": "https://arxiv.org/abs/2508.10833"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "system": "GUI-Owl-32B",
       "agent": "gui_owl_1_5",
       "model_raw": [
@@ -1045,7 +1072,7 @@
       "row_url": "https://arxiv.org/abs/2508.15144"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "system": "GUI-Owl-7B",
       "agent": "gui_owl_1_5",
       "model_raw": [

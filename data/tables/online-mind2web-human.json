@@ -13,11 +13,12 @@
   "harness_ja": "エージェントは提出者が走らせ、成否は人手で判定する。OSU NLP か第三者の評価機関が判定し、ボードは運営の検証済みとしている。",
   "source": "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard",
   "fetched": [
-    "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/main/human_Mind2Web-Online%20-%20Leaderboard_data.csv"
+    "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/main/human_Mind2Web-Online%20-%20Leaderboard_data.csv",
+    "https://huggingface.co/api/models/allenai/molmoweb2_27B"
   ],
-  "retrieved": "2026-10-05",
-  "newest_row_date": "2026-08-04",
-  "snapshot": "sources/online-mind2web-human/human.csv",
+  "retrieved": "2026-12-23",
+  "newest_row_date": "2026-12-02",
+  "snapshot": "sources/online-mind2web-human/human_2026-12-23.csv",
   "paper": "https://arxiv.org/abs/2504.01382",
   "repo": "https://github.com/OSU-NLP-Group/Online-Mind2Web",
   "notes_ja": "人手評価タブ。タブ全体に「Online-Mind2Web チームが検証済み」と表示されているので verified は全行 true。Source 列は評価者で、score_extra.source に入れた。",
@@ -118,6 +119,30 @@
     },
     {
       "rank": 5,
+      "system": "MolmoWeb2",
+      "agent": "MolmoWeb2",
+      "model_raw": [
+        "MolmoWeb2-27B"
+      ],
+      "model_ids": [
+        "molmoweb2-27b"
+      ],
+      "model_config": null,
+      "score": 72.7,
+      "score_extra": {
+        "easy": 83.8,
+        "medium": 68.1,
+        "hard": 69.6,
+        "source": "Careerflow.ai"
+      },
+      "date": "2026-12-02",
+      "verified": true,
+      "open_source": null,
+      "org": "Allen AI",
+      "row_url": "https://allenai.org/"
+    },
+    {
+      "rank": 6,
       "system": "Google Computer Use (09-2025)",
       "agent": "Google Computer Use (09-2025)",
       "model_raw": [
@@ -141,7 +166,7 @@
       "row_url": null
     },
     {
-      "rank": 6,
+      "rank": 7,
       "system": "Operator",
       "agent": "Operator",
       "model_raw": [
@@ -163,7 +188,7 @@
       "row_url": null
     },
     {
-      "rank": 7,
+      "rank": 8,
       "system": "ACT-1-20250814",
       "agent": "ACT-1-20250814",
       "model_raw": [
@@ -189,7 +214,7 @@
       "row_url": null
     },
     {
-      "rank": 8,
+      "rank": 9,
       "system": "Claude Computer Use 3.7 (w/o thinking)",
       "agent": "Claude Computer Use 3.7 (w/o thinking)",
       "model_raw": [
@@ -213,7 +238,7 @@
       "row_url": null
     },
     {
-      "rank": 9,
+      "rank": 10,
       "system": "ACT-1-20250703",
       "agent": "ACT-1-20250703",
       "model_raw": [
@@ -239,7 +264,7 @@
       "row_url": null
     },
     {
-      "rank": 10,
+      "rank": 11,
       "system": "SeeAct",
       "agent": "SeeAct",
       "model_raw": [
@@ -263,7 +288,7 @@
       "row_url": null
     },
     {
-      "rank": 11,
+      "rank": 12,
       "system": "Browser Use",
       "agent": "Browser Use",
       "model_raw": [
@@ -287,7 +312,7 @@
       "row_url": null
     },
     {
-      "rank": 12,
+      "rank": 13,
       "system": "Claude Computer Use 3.5",
       "agent": "Claude Computer Use 3.5",
       "model_raw": [
@@ -311,7 +336,7 @@
       "row_url": null
     },
     {
-      "rank": 13,
+      "rank": 14,
       "system": "Agent-E",
       "agent": "Agent-E",
       "model_raw": [
