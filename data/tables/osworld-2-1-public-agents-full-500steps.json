@@ -18,15 +18,39 @@
     "https://arxiv.org/abs/2612.29645",
     "https://github.com/NVIDIA/NOCA"
   ],
-  "retrieved": "2026-12-23",
+  "retrieved": "2026-12-24",
   "newest_row_date": null,
-  "snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results_2026-12-23.json",
+  "snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results_2026-12-24.json",
   "paper": "https://arxiv.org/abs/2606.29537",
   "repo": "https://github.com/xlang-ai/OSWorld-V2",
-  "notes_ja": "releaseVersion=v2.1、datasetScope=full、stepBudget=500。rank は同じ条件の All タブの表示順。NOCA は提出者の自己申告（official=false）、108問を1回。Sai は試行回数が非掲載のため、条件が完全に同じとは確認できない。basePlannerModel はシステム全体の単一モデル構成を保証しないため、モデル別マトリクス・推定から除外。両行とも実施日とオープン性は非掲載。公式JSONの updatedAt は 2026-12-01。",
+  "notes_ja": "releaseVersion=v2.1、datasetScope=full、stepBudget=500。rank は同じ条件の All タブの表示順。NOCA と openJiuwen は提出者の自己申告（official=false）、108問を1回。Sai は試行回数が非掲載のため、条件が完全に同じとは確認できない。basePlannerModel はシステム全体の単一モデル構成を保証しないため、モデル別マトリクス・推定から除外。3行とも実施日とオープン性は非掲載。公式JSONの updatedAt は 2026-12-23。",
   "rows": [
     {
       "rank": 1,
+      "system": "openJiuwen CUA Memory w/ DeepSeek V4.1 Flash 1214",
+      "agent": "openJiuwen CUA Memory",
+      "model_raw": [
+        "deepseek/deepseek-v4.1-flash-1214"
+      ],
+      "model_ids": [],
+      "model_config": "model_type=agent; model_scope=all; base_planner_model=deepseek/deepseek-v4.1-flash-1214; reasoning=default reasoning; tool_setting=GUI + terminal, screenshots only; step_budget=500; release=v2.1; dataset_scope=full; Self-reported · OSWorld-V2 3d778a3",
+      "score": 47.22,
+      "score_extra": {
+        "partial_score": 78.29,
+        "step_budget": 500,
+        "task_count": 108,
+        "run_count": 1,
+        "cost_per_task_usd": 0.389,
+        "estimated_cost_usd_total": 42.05
+      },
+      "date": null,
+      "verified": false,
+      "open_source": null,
+      "org": "openJiuwen",
+      "row_url": "https://huggingface.co/datasets/pvougiou/osworld-v2.1-openjiuwen-cua-memory-deepseek-v4.1-flash-trajectories"
+    },
+    {
+      "rank": 2,
       "system": "NVIDIA Open Computer Agent (NOCA) w/ Claude Opus 5.5",
       "agent": "NVIDIA Open Computer Agent (NOCA)",
       "model_raw": [
@@ -48,7 +72,7 @@
       "row_url": "https://arxiv.org/abs/2612.29645"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "system": "Sai w/ Claude Opus 5",
       "agent": null,
       "model_raw": [

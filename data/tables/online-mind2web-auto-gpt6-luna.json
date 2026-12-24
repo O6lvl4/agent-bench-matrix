@@ -1,0 +1,194 @@
+{
+  "id": "online-mind2web-auto-gpt6-luna",
+  "family": "online-mind2web",
+  "name": "Online-Mind2Web (Auto Evaluation, WebJudge GPT-6 Luna)",
+  "board": "huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard",
+  "category": "web",
+  "measures_ja": "136の実在する人気サイト上で、利用者が頼みそうな300の作業を実際のブラウザでやり遂げられるか。",
+  "tasks": 300,
+  "tasks_note": null,
+  "metric": "Average SR",
+  "unit": "%",
+  "higher_is_better": true,
+  "harness_ja": "エージェントは提出者が走らせ、成否は WebJudge (GPT-6 Luna) の自動判定。人手評価・o4-miniとは比較不可。",
+  "source": "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard",
+  "fetched": [
+    "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/5daa5fdf6846188722cf817c4487b73090d62989/auto_gpt6-luna_Mind2Web-Online%20-%20Leaderboard_data.csv",
+    "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/5daa5fdf6846188722cf817c4487b73090d62989/app.py",
+    "https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard/resolve/5daa5fdf6846188722cf817c4487b73090d62989/content.py"
+  ],
+  "retrieved": "2026-12-24",
+  "newest_row_date": "2026-12-02",
+  "snapshot": "sources/online-mind2web-auto-gpt6-luna/auto_gpt6-luna_2026-12-24.csv",
+  "paper": "https://arxiv.org/abs/2504.01382",
+  "repo": "https://github.com/OSU-NLP-Group/Online-Mind2Web",
+  "notes_ja": "公式自動評価タブの別judge。app.pyでは別CSVを選択し、異なるjudgeの成功率は直接比較できないと明記。verifiedを優先し平均成功率順に整列。",
+  "rows": [
+    {
+      "rank": 1,
+      "system": "MolmoWeb2",
+      "agent": "MolmoWeb2",
+      "model_raw": [
+        "MolmoWeb2-27B"
+      ],
+      "model_ids": [
+        "molmoweb2-27b"
+      ],
+      "model_config": null,
+      "score": 75.3,
+      "score_extra": {
+        "easy": 85.0,
+        "medium": 76.6,
+        "hard": 63.3,
+        "source": "Careerflow.ai"
+      },
+      "date": "2026-12-02",
+      "verified": true,
+      "open_source": null,
+      "org": "Allen AI",
+      "row_url": "https://www.careerflow.ai/human-data"
+    },
+    {
+      "rank": 2,
+      "system": "Operator",
+      "agent": "Operator",
+      "model_raw": [
+        "OpenAI Computer-Using Agent"
+      ],
+      "model_ids": [],
+      "model_config": null,
+      "score": 50.3,
+      "score_extra": {
+        "easy": 72.3,
+        "medium": 49.0,
+        "hard": 28.4,
+        "source": "OSU NLP"
+      },
+      "date": "2026-11-01",
+      "verified": true,
+      "open_source": null,
+      "org": "OpenAI",
+      "row_url": "https://arxiv.org/abs/2504.01382"
+    },
+    {
+      "rank": 3,
+      "system": "Claude Computer Use 3.7 (w/o thinking)",
+      "agent": "Claude Computer Use 3.7 (w/o thinking)",
+      "model_raw": [
+        "Claude-3-7-sonnet-20250219"
+      ],
+      "model_ids": [
+        "claude-3.7-sonnet"
+      ],
+      "model_config": "w/o thinking",
+      "score": 46.0,
+      "score_extra": {
+        "easy": 72.3,
+        "medium": 40.6,
+        "hard": 27.0,
+        "source": "OSU NLP"
+      },
+      "date": "2026-11-01",
+      "verified": true,
+      "open_source": null,
+      "org": "Anthropic",
+      "row_url": "https://arxiv.org/abs/2504.01382"
+    },
+    {
+      "rank": 4,
+      "system": "Agent-E",
+      "agent": "Agent-E",
+      "model_raw": [
+        "gpt-4o-2024-08-06"
+      ],
+      "model_ids": [
+        "gpt-4o"
+      ],
+      "model_config": null,
+      "score": 25.3,
+      "score_extra": {
+        "easy": 51.8,
+        "medium": 21.7,
+        "hard": 2.7,
+        "source": "OSU NLP"
+      },
+      "date": "2026-11-01",
+      "verified": true,
+      "open_source": null,
+      "org": "Emergence AI",
+      "row_url": "https://arxiv.org/abs/2504.01382"
+    },
+    {
+      "rank": 5,
+      "system": "SeeAct",
+      "agent": "SeeAct",
+      "model_raw": [
+        "gpt-4o-2024-08-06"
+      ],
+      "model_ids": [
+        "gpt-4o"
+      ],
+      "model_config": null,
+      "score": 24.0,
+      "score_extra": {
+        "easy": 48.2,
+        "medium": 20.3,
+        "hard": 4.1,
+        "source": "OSU NLP"
+      },
+      "date": "2026-11-01",
+      "verified": true,
+      "open_source": null,
+      "org": "OSU",
+      "row_url": "https://arxiv.org/abs/2504.01382"
+    },
+    {
+      "rank": 6,
+      "system": "Claude Computer Use 3.5",
+      "agent": "Claude Computer Use 3.5",
+      "model_raw": [
+        "Claude-3-5-sonnet-20241022"
+      ],
+      "model_ids": [
+        "claude-3.5-sonnet"
+      ],
+      "model_config": null,
+      "score": 23.3,
+      "score_extra": {
+        "easy": 45.8,
+        "medium": 18.2,
+        "hard": 8.1,
+        "source": "OSU NLP"
+      },
+      "date": "2026-11-01",
+      "verified": true,
+      "open_source": null,
+      "org": "Anthropic",
+      "row_url": "https://arxiv.org/abs/2504.01382"
+    },
+    {
+      "rank": 7,
+      "system": "Browser Use",
+      "agent": "Browser Use",
+      "model_raw": [
+        "gpt-4o-2024-08-06"
+      ],
+      "model_ids": [
+        "gpt-4o"
+      ],
+      "model_config": null,
+      "score": 22.7,
+      "score_extra": {
+        "easy": 43.4,
+        "medium": 19.6,
+        "hard": 5.4,
+        "source": "OSU NLP"
+      },
+      "date": "2026-11-01",
+      "verified": true,
+      "open_source": null,
+      "org": "Browser Use",
+      "row_url": "https://arxiv.org/abs/2504.01382"
+    }
+  ]
+}

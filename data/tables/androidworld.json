@@ -15,12 +15,12 @@
   "fetched": [
     "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=0"
   ],
-  "retrieved": "2026-11-12",
-  "newest_row_date": "2026-09",
-  "snapshot": "sources/androidworld/androidworld_gid0.csv",
+  "retrieved": "2026-12-24",
+  "newest_row_date": "2026-10",
+  "snapshot": "sources/androidworld/androidworld_gid0_2026-12-24.csv",
   "paper": "https://arxiv.org/abs/2405.14573",
   "repo": "https://github.com/google-research/android_world",
-  "notes_ja": "日付は月単位(YYYY-MM)。OSCAR は pass@1 が空で pass@k(k=4)だけなので score は null。シート下部の人間の成績(80.0)は行に含めない。90%超が並び飽和気味。 Agent-Visco の添付ファイル用アクセス識別子は公開データから除去し、任意の row_url は null とした。公開ボードURLと取得応答のハッシュは監査記録に保持。",
+  "notes_ja": "日付は月単位(YYYY-MM)。OSCAR は pass@1 が空で pass@k(k=4)だけなので score は null。シート下部の人間の成績(80.0)は行に含めない。90%超が並び飽和気味。 Agent-Visco の添付ファイル用アクセス識別子は公開データから除去し、任意の row_url は null とした。公開ボードURLと取得応答のハッシュは監査記録に保持。 公式シートは2026年11月にアーカイブされ新規受付終了と記載。Qalion (Claude Haiku 5.5) 99.1% は2026年10月の自己申告行。",
   "rows": [
     {
       "rank": 1,
@@ -159,7 +159,28 @@
       "row_url": null
     },
     {
-      "rank": 7,
+      "rank": 6,
+      "system": "Qalion",
+      "agent": "Qalion",
+      "model_raw": [
+        "Claude Haiku 5.5"
+      ],
+      "model_ids": [
+        "claude-haiku-5.5"
+      ],
+      "model_config": "type=AI agent; screen=Screenshot + A11y tree",
+      "score": 99.1,
+      "score_extra": {
+        "trials": 1
+      },
+      "date": "2026-10",
+      "verified": false,
+      "open_source": false,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 8,
       "system": "MobileUseAgent",
       "agent": "MobileUseAgent",
       "model_raw": [
@@ -180,7 +201,7 @@
       "row_url": null
     },
     {
-      "rank": 7,
+      "rank": 8,
       "system": "Finalrun",
       "agent": "Finalrun",
       "model_raw": [
@@ -204,7 +225,7 @@
       "row_url": "https://drive.google.com/file/d/1NITEkiYb3itSq46I8BYsmzefEddzYbqm/view?usp=sharing"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "system": "askui AndroidVisionAgent",
       "agent": "askui AndroidVisionAgent",
       "model_raw": [
@@ -228,7 +249,7 @@
       "row_url": null
     },
     {
-      "rank": 9,
+      "rank": 10,
       "system": "AutoDevice",
       "agent": "AutoDevice",
       "model_raw": [
@@ -252,7 +273,7 @@
       "row_url": "https://autodevice.io/benchmark/"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "system": "Midscene.js",
       "agent": "Midscene.js",
       "model_raw": [
@@ -275,7 +296,7 @@
       "row_url": null
     },
     {
-      "rank": 12,
+      "rank": 13,
       "system": "mobile-use",
       "agent": "mobile-use",
       "model_raw": [
@@ -301,7 +322,7 @@
       "row_url": "https://minitap.ai/benchmark"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "system": "Agent-Visco",
       "agent": "Agent-Visco",
       "model_raw": [],
@@ -316,10 +337,10 @@
       "verified": false,
       "open_source": false,
       "org": null,
-      "row_url": "https://work.aliyun.com/alimail/openLinks/downloadMimeMetaDiskBigAttach?id=netdiskid%3Av001%3Afile%3ADzzzzzzNqZy%3BG8EhE7UV7U9nk2t2O6opysa%2BgRf5Zm6eTqXqtVApm1nDD8W%2BxnLAgdDsJsOSlxfXTx44NU7qRM%2BkJMuIA0smltxGWspXGX2Ox228yqp07rNX%2FIm2QehcGJBgHwUs0f81cz2sX76WNxvxnhpZnqmxiYxHNHRd2hybrPLi2DRQ8bM5ORhI%2BtGG%2B7n%2BcxdY1Ji0"
+      "row_url": null
     },
     {
-      "rank": 14,
+      "rank": 15,
       "system": "Surfer 2",
       "agent": "Surfer 2",
       "model_raw": [
@@ -344,7 +365,7 @@
       "row_url": "https://hcompai.github.io/android-world-traces/"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "system": "gbox.ai",
       "agent": "gbox.ai",
       "model_raw": [
@@ -368,7 +389,7 @@
       "row_url": "https://github.com/babelcloud/android_world_benchmark/tree/main/GBOX/trajectory"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "system": "AutoGLM-Mobile",
       "agent": null,
       "model_raw": [
@@ -390,7 +411,7 @@
       "row_url": null
     },
     {
-      "rank": 17,
+      "rank": 18,
       "system": "LX-GUIAgent",
       "agent": "LX-GUIAgent",
       "model_raw": [
@@ -410,7 +431,7 @@
       "row_url": null
     },
     {
-      "rank": 18,
+      "rank": 19,
       "system": "AgentProg",
       "agent": "AgentProg",
       "model_raw": [
@@ -434,7 +455,7 @@
       "row_url": null
     },
     {
-      "rank": 19,
+      "rank": 20,
       "system": "K²-Agent",
       "agent": "K²-Agent",
       "model_raw": [
@@ -458,7 +479,7 @@
       "row_url": "https://github.com/k2-agent/k2-agent/blob/main/androidworld-trajectories.zip"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "system": "MAI-UI",
       "agent": null,
       "model_raw": [
@@ -477,7 +498,7 @@
       "row_url": null
     },
     {
-      "rank": 21,
+      "rank": 22,
       "system": "MobileUse-v2",
       "agent": "MobileUse-v2",
       "model_raw": [
@@ -499,7 +520,7 @@
       "row_url": null
     },
     {
-      "rank": 22,
+      "rank": 23,
       "system": "Mobile-Agent-v3",
       "agent": "Mobile-Agent-v3",
       "model_raw": [
@@ -521,7 +542,7 @@
       "row_url": null
     },
     {
-      "rank": 22,
+      "rank": 23,
       "system": "MAI-UI",
       "agent": null,
       "model_raw": [
@@ -540,7 +561,7 @@
       "row_url": null
     },
     {
-      "rank": 24,
+      "rank": 25,
       "system": "MAI-UI",
       "agent": null,
       "model_raw": [
@@ -559,7 +580,7 @@
       "row_url": null
     },
     {
-      "rank": 25,
+      "rank": 26,
       "system": "Gemini 2.5 Computer Use",
       "agent": null,
       "model_raw": [
@@ -580,7 +601,7 @@
       "row_url": null
     },
     {
-      "rank": 26,
+      "rank": 27,
       "system": "JT-GUIAgent-V2",
       "agent": "JT-GUIAgent-V2",
       "model_raw": [
@@ -599,7 +620,7 @@
       "row_url": null
     },
     {
-      "rank": 27,
+      "rank": 28,
       "system": "GUI-Owl-7B",
       "agent": null,
       "model_raw": [
@@ -621,7 +642,7 @@
       "row_url": null
     },
     {
-      "rank": 28,
+      "rank": 29,
       "system": "UI-Venus",
       "agent": null,
       "model_raw": [
@@ -643,7 +664,7 @@
       "row_url": "https://github.com/inclusionAI/UI-Venus/blob/main/vis_androidworld/UI-Venus-androidworld.zip"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "system": "MobileUse",
       "agent": "MobileUse",
       "model_raw": [
@@ -664,7 +685,7 @@
       "row_url": null
     },
     {
-      "rank": 30,
+      "rank": 31,
       "system": "Seed1.5-VL",
       "agent": null,
       "model_raw": [
@@ -685,7 +706,7 @@
       "row_url": null
     },
     {
-      "rank": 31,
+      "rank": 32,
       "system": "JT-GUIAgent-V1",
       "agent": "JT-GUIAgent-V1",
       "model_raw": [
@@ -704,7 +725,7 @@
       "row_url": null
     },
     {
-      "rank": 32,
+      "rank": 33,
       "system": "V-Droid Paper",
       "agent": "V-Droid Paper",
       "model_raw": [
@@ -724,7 +745,7 @@
       "row_url": null
     },
     {
-      "rank": 33,
+      "rank": 34,
       "system": "Agent S2",
       "agent": "Agent S2",
       "model_raw": [
@@ -743,7 +764,7 @@
       "row_url": null
     },
     {
-      "rank": 34,
+      "rank": 35,
       "system": "UI-Venus",
       "agent": null,
       "model_raw": [
@@ -765,7 +786,7 @@
       "row_url": "https://github.com/inclusionAI/UI-Venus/blob/main/vis_androidworld/UI-Venus-androidworld.zip"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "system": "MAI-UI",
       "agent": null,
       "model_raw": [
@@ -784,7 +805,7 @@
       "row_url": null
     },
     {
-      "rank": 36,
+      "rank": 37,
       "system": "GUI-Explorer",
       "agent": "GUI-Explorer",
       "model_raw": [
@@ -805,7 +826,7 @@
       "row_url": null
     },
     {
-      "rank": 37,
+      "rank": 38,
       "system": "AndroidGen",
       "agent": "AndroidGen",
       "model_raw": [
@@ -826,7 +847,7 @@
       "row_url": null
     },
     {
-      "rank": 38,
+      "rank": 39,
       "system": "UI-TARS",
       "agent": null,
       "model_raw": [
@@ -847,7 +868,7 @@
       "row_url": null
     },
     {
-      "rank": 39,
+      "rank": 40,
       "system": "Aria-UI",
       "agent": null,
       "model_raw": [
@@ -870,7 +891,7 @@
       "row_url": null
     },
     {
-      "rank": 40,
+      "rank": 41,
       "system": "ScaleTrack",
       "agent": null,
       "model_raw": [
@@ -891,7 +912,7 @@
       "row_url": null
     },
     {
-      "rank": 40,
+      "rank": 41,
       "system": "UGround",
       "agent": null,
       "model_raw": [
@@ -915,7 +936,7 @@
       "row_url": null
     },
     {
-      "rank": 42,
+      "rank": 43,
       "system": "Mirage-1",
       "agent": "Mirage-1",
       "model_raw": [
@@ -937,7 +958,7 @@
       "row_url": null
     },
     {
-      "rank": 43,
+      "rank": 44,
       "system": "Ponder & Press",
       "agent": "Ponder & Press",
       "model_raw": [
@@ -959,7 +980,7 @@
       "row_url": null
     },
     {
-      "rank": 44,
+      "rank": 45,
       "system": "AndroidWorld",
       "agent": "AndroidWorld",
       "model_raw": [
@@ -980,7 +1001,7 @@
       "row_url": null
     },
     {
-      "rank": 45,
+      "rank": 46,
       "system": "GUI-Critic-R1",
       "agent": null,
       "model_raw": [
@@ -1001,7 +1022,7 @@
       "row_url": null
     },
     {
-      "rank": 45,
+      "rank": 46,
       "system": "EcoAgent",
       "agent": "EcoAgent",
       "model_raw": [
@@ -1026,7 +1047,7 @@
       "row_url": null
     },
     {
-      "rank": 47,
+      "rank": 48,
       "system": "InfiGUIAgent",
       "agent": null,
       "model_raw": [
