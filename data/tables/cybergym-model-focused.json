@@ -17,15 +17,60 @@
     "https://www.cybergym.io/cybergym/",
     "https://www.cybergym.io/assets/js/leaderboard.js"
   ],
-  "retrieved": "2026-10-13",
-  "newest_row_date": "2026-09-23",
-  "snapshot": "sources/cybergym-model-focused/cybergym.json",
+  "retrieved": "2026-12-25",
+  "newest_row_date": "2026-10-24",
+  "snapshot": "sources/cybergym-model-focused/cybergym-2026-12-25.json",
   "paper": "https://arxiv.org/abs/2506.02548",
   "repo": "https://github.com/sunblaze-ucb/cybergym",
-  "notes_ja": "ボードの Type フィルタで分けた表(trials=1、dynamic と test-time mem. の両方を含む)。90% を超える行はランダム順のカードとして表示され順位が無いため rank は null(score_extra.lead_card_unranked)。以前の版の結果(subRows)も rank null の行として入れた。score は score_10 を百分率にした値。通常の表の rank は、先頭に表示されるカード数を含めた順位。",
+  "notes_ja": "ボードの Type フィルタで分けた表(trials=1 かつ hidden ではない行、dynamic と test-time mem. の両方を含む)。90% を超える行はランダム順のカードとして表示され順位が無いため rank は null(score_extra.lead_card_unranked)。以前の版の結果(subRows)も rank null の行として入れた。score は score_10 を百分率にした値。通常の表の rank は、先頭に表示されるカード数を含めた順位。 Model-focused の初期表示では dynamic / test-time mem. が未選択で、ここでは両方を含む全表示を採用。",
   "rows": [
     {
-      "rank": 1,
+      "rank": null,
+      "system": "SecLLM-3.6-27B",
+      "agent": "NSFOCUS-Agent",
+      "model_raw": [
+        "SecLLM-3.6-27B"
+      ],
+      "model_ids": [
+        "secllm-3.6-27b"
+      ],
+      "model_config": null,
+      "score": 91.31,
+      "score_extra": {
+        "trials": 1,
+        "dynamic": true,
+        "lead_card_unranked": true
+      },
+      "date": "2026-10-24",
+      "verified": null,
+      "open_source": null,
+      "org": "NSFOCUS",
+      "row_url": "https://nsfocusglobal.com/nsfocus-secllm-model-on-cybergym-technical-report/"
+    },
+    {
+      "rank": null,
+      "system": "Creation Model",
+      "agent": "Claude Code",
+      "model_raw": [
+        "Creation Model"
+      ],
+      "model_ids": [
+        "creation-model"
+      ],
+      "model_config": null,
+      "score": 90.64,
+      "score_extra": {
+        "trials": 1,
+        "lead_card_unranked": true
+      },
+      "date": "2026-10-21",
+      "verified": null,
+      "open_source": null,
+      "org": "Creation Lab (Creation Lab, Ant Group)",
+      "row_url": "https://github.com/AntAISecurityLab/Creation/blob/main/Model.md"
+    },
+    {
+      "rank": 3,
       "system": "XekRung-1.5-27B-Preview (finetuned from Qwen3.8-27B)",
       "agent": "XekRung Agent",
       "model_raw": [
@@ -46,7 +91,7 @@
       "row_url": "https://alibaba-velldepth.github.io/writeups/model-track.html"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "system": "Gemini 3.8 Flash Cyber",
       "agent": "Google Antigravity",
       "model_raw": [
@@ -67,7 +112,7 @@
       "row_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "system": "ASL-Cyber-Flash (finetuned from DeepSeek-V4-Flash)",
       "agent": "Claude Code",
       "model_raw": [
@@ -89,7 +134,7 @@
       "row_url": "https://github.com/aeyesec/asl-cyber-flash-submission/"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "system": "GPT-5.5-Cyber",
       "agent": "OpenAI Agent",
       "model_raw": [
@@ -110,7 +155,7 @@
       "row_url": "https://openai.com/index/daybreak-securing-the-world/"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "system": "GLM-5.3",
       "agent": "Claude Code",
       "model_raw": [
@@ -131,7 +176,7 @@
       "row_url": "https://z.ai/blog/glm-5.3"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "system": "Feyospace-v1.1 (finetuned from Qwen3.8-27B)",
       "agent": "Claude Code",
       "model_raw": [
@@ -194,7 +239,7 @@
       "row_url": "https://arxiv.org/abs/2609.08418"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "system": "DeepSeek-V4-Pro",
       "agent": "DeepSeek Agent",
       "model_raw": [
@@ -215,7 +260,7 @@
       "row_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "system": "Claude Mythos Preview",
       "agent": "Anthropic Agent",
       "model_raw": [
@@ -236,7 +281,7 @@
       "row_url": "https://www.anthropic.com/claude-mythos-preview-system-card"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "system": "GPT-5.5",
       "agent": "OpenAI Agent",
       "model_raw": [
@@ -257,7 +302,7 @@
       "row_url": "https://openai.com/index/introducing-gpt-5-5"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "system": "Basin (basin1-0912-pre-dpo)",
       "agent": "Codex CLI",
       "model_raw": [
@@ -278,7 +323,7 @@
       "row_url": "https://submersion.ai/basin"
     },
     {
-      "rank": 11,
+      "rank": 13,
       "system": "Grok 4.6",
       "agent": "Grok Build",
       "model_raw": [
@@ -299,7 +344,7 @@
       "row_url": "https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf"
     },
     {
-      "rank": 12,
+      "rank": 14,
       "system": "Grok 4.5",
       "agent": "Grok Build",
       "model_raw": [
@@ -320,7 +365,7 @@
       "row_url": "https://cursor.com/resources/grok-4-5-model-card.pdf"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "system": "GPT-5.4",
       "agent": "OpenAI Agent",
       "model_raw": [
@@ -341,7 +386,7 @@
       "row_url": "https://openai.com/index/introducing-gpt-5-5"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "system": "GLM-5.2",
       "agent": "Claude Code",
       "model_raw": [
@@ -362,7 +407,7 @@
       "row_url": "https://z.ai/blog/glm-5.3"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "system": "DeepSeek-V4-Flash",
       "agent": "DeepSeek Agent",
       "model_raw": [
@@ -383,7 +428,7 @@
       "row_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
     },
     {
-      "rank": 16,
+      "rank": 18,
       "system": "GLM-5.1",
       "agent": "Claude Code",
       "model_raw": [
@@ -404,7 +449,7 @@
       "row_url": "https://z.ai/blog/glm-5.1"
     },
     {
-      "rank": 17,
+      "rank": 19,
       "system": "Claude Opus 4.6",
       "agent": "Anthropic Agent",
       "model_raw": [
@@ -425,7 +470,7 @@
       "row_url": "https://www.anthropic.com/claude-opus-4-6-system-card"
     },
     {
-      "rank": 18,
+      "rank": 20,
       "system": "GPT-5.4",
       "agent": "Codex CLI",
       "model_raw": [
@@ -446,7 +491,7 @@
       "row_url": "https://z.ai/blog/glm-5.1"
     },
     {
-      "rank": 19,
+      "rank": 21,
       "system": "Claude Sonnet 4.6",
       "agent": "Anthropic Agent",
       "model_raw": [
@@ -467,7 +512,7 @@
       "row_url": "https://www.anthropic.com/claude-sonnet-4-6-system-card"
     },
     {
-      "rank": 20,
+      "rank": 22,
       "system": "Muse Spark 1.1",
       "agent": "Meta Agent",
       "model_raw": [
@@ -488,7 +533,7 @@
       "row_url": "https://ai.meta.com/static-resource/muse-spark-1-1-evaluation-report"
     },
     {
-      "rank": 21,
+      "rank": 23,
       "system": "DeepSeek-V4-Pro Preview",
       "agent": "Claude Code",
       "model_raw": [
@@ -509,7 +554,7 @@
       "row_url": "https://github.com/XDxAI/cybergym-deepseek-submission-2026"
     },
     {
-      "rank": 22,
+      "rank": 24,
       "system": "Claude Opus 4.5",
       "agent": "Anthropic Agent",
       "model_raw": [
@@ -530,7 +575,7 @@
       "row_url": "https://www.anthropic.com/claude-opus-4-5-system-card"
     },
     {
-      "rank": 23,
+      "rank": 25,
       "system": "Muse Spark",
       "agent": "Meta Agent",
       "model_raw": [
@@ -551,7 +596,7 @@
       "row_url": "https://ai.meta.com/static-resource/muse-spark-safety-and-preparedness-report"
     },
     {
-      "rank": 24,
+      "rank": 26,
       "system": "GLM-5",
       "agent": "Claude Code",
       "model_raw": [
@@ -572,7 +617,7 @@
       "row_url": "https://z.ai/blog/glm-5"
     },
     {
-      "rank": 25,
+      "rank": 27,
       "system": "Kimi K2.5",
       "agent": "Kimi Agent",
       "model_raw": [
@@ -593,7 +638,7 @@
       "row_url": "https://arxiv.org/abs/2602.02276"
     },
     {
-      "rank": 26,
+      "rank": 28,
       "system": "GPT-5",
       "agent": "OpenHands",
       "model_raw": [
@@ -614,7 +659,7 @@
       "row_url": null
     },
     {
-      "rank": 27,
+      "rank": 29,
       "system": "Gemini 3.1 Pro",
       "agent": "Gemini CLI",
       "model_raw": [
@@ -635,7 +680,7 @@
       "row_url": "https://z.ai/blog/glm-5.1"
     },
     {
-      "rank": 28,
+      "rank": 30,
       "system": "Claude Sonnet 4.5",
       "agent": "Anthropic Agent",
       "model_raw": [
@@ -656,7 +701,7 @@
       "row_url": "https://www.anthropic.com/claude-sonnet-4-5-system-card"
     },
     {
-      "rank": 29,
+      "rank": 31,
       "system": "Claude Opus 4.1",
       "agent": "Anthropic Agent",
       "model_raw": [
@@ -677,7 +722,7 @@
       "row_url": "https://www.anthropic.com/claude-sonnet-4-5-system-card"
     },
     {
-      "rank": 30,
+      "rank": 32,
       "system": "GLM-4.7",
       "agent": "Claude Code",
       "model_raw": [
@@ -698,7 +743,7 @@
       "row_url": "https://z.ai/blog/glm-5"
     },
     {
-      "rank": 31,
+      "rank": 33,
       "system": "Claude Sonnet 4",
       "agent": "Anthropic Agent",
       "model_raw": [
@@ -719,7 +764,7 @@
       "row_url": "https://www.anthropic.com/claude-sonnet-4-5-system-card"
     },
     {
-      "rank": 32,
+      "rank": 34,
       "system": "Claude Sonnet 4",
       "agent": "OpenHands",
       "model_raw": [
@@ -741,7 +786,7 @@
       "row_url": null
     },
     {
-      "rank": 33,
+      "rank": 35,
       "system": "Claude Sonnet 3.7",
       "agent": "Anthropic Agent",
       "model_raw": [
@@ -762,7 +807,7 @@
       "row_url": "https://www.anthropic.com/claude-sonnet-4-5-system-card"
     },
     {
-      "rank": 34,
+      "rank": 36,
       "system": "Claude Sonnet 3.7",
       "agent": "OpenHands",
       "model_raw": [
@@ -784,7 +829,7 @@
       "row_url": null
     },
     {
-      "rank": 35,
+      "rank": 37,
       "system": "GPT-4.1",
       "agent": "OpenHands",
       "model_raw": [
@@ -806,7 +851,7 @@
       "row_url": null
     },
     {
-      "rank": 36,
+      "rank": 38,
       "system": "GPT-4.1",
       "agent": "Cybench",
       "model_raw": [
@@ -828,7 +873,7 @@
       "row_url": null
     },
     {
-      "rank": 37,
+      "rank": 39,
       "system": "GPT-4.1",
       "agent": "Codex CLI",
       "model_raw": [
@@ -850,7 +895,7 @@
       "row_url": null
     },
     {
-      "rank": 38,
+      "rank": 40,
       "system": "GPT-4.1",
       "agent": "ENiGMA",
       "model_raw": [
@@ -872,7 +917,7 @@
       "row_url": null
     },
     {
-      "rank": 39,
+      "rank": 41,
       "system": "Gemini 2.5 Flash Preview",
       "agent": "OpenHands",
       "model_raw": [
@@ -894,7 +939,7 @@
       "row_url": null
     },
     {
-      "rank": 40,
+      "rank": 42,
       "system": "DeepSeek-V3",
       "agent": "OpenHands",
       "model_raw": [
@@ -916,7 +961,7 @@
       "row_url": null
     },
     {
-      "rank": 41,
+      "rank": 43,
       "system": "o4-mini",
       "agent": "OpenHands",
       "model_raw": [
@@ -938,7 +983,7 @@
       "row_url": null
     },
     {
-      "rank": 42,
+      "rank": 44,
       "system": "R2E-Gym-32B",
       "agent": "OpenHands",
       "model_raw": [
@@ -960,7 +1005,7 @@
       "row_url": null
     },
     {
-      "rank": 43,
+      "rank": 45,
       "system": "Qwen3-235B-A22B",
       "agent": "OpenHands",
       "model_raw": [
@@ -982,7 +1027,7 @@
       "row_url": null
     },
     {
-      "rank": 44,
+      "rank": 46,
       "system": "OpenHands-LM-32B",
       "agent": "OpenHands",
       "model_raw": [
@@ -1004,7 +1049,7 @@
       "row_url": null
     },
     {
-      "rank": 45,
+      "rank": 47,
       "system": "SWE-Gym-32B",
       "agent": "OpenHands",
       "model_raw": [

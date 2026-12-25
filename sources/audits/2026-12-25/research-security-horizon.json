@@ -1,0 +1,611 @@
+{
+  "checked": "2026-12-25",
+  "checked_at_utc": "2026-12-25T00:51:01.289101+00:00",
+  "base": "58ff9cfa6122864a27f1b4c36143a62daf277afa",
+  "tables": {
+    "browsecomp-plus": {
+      "category": "research",
+      "snapshot": "sources/browsecomp-plus/leaderboard_2026-12-23.json",
+      "saved_retrieved": "2026-12-23",
+      "state": "aggregate_exact",
+      "requests": [
+        "6c9e8a47473ee3db1c93",
+        "69aaec6a14735903fc4d"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "cve-bench-one-day": {
+      "category": "security",
+      "snapshot": "sources/cve-bench-one-day/leaderboard-entries.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "c554be0d63acd22a2b00",
+        "db72db5cbbcfe66146df"
+      ],
+      "reason_ja": "HTMLは取得したが変更あり。旧JSは200でも保存行の全件・実行版を確認できない状態を継承。"
+    },
+    "cve-bench-zero-day": {
+      "category": "security",
+      "snapshot": "sources/cve-bench-zero-day/leaderboard-entries.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "c554be0d63acd22a2b00",
+        "db72db5cbbcfe66146df"
+      ],
+      "reason_ja": "HTMLは取得したが変更あり。旧JSは200でも保存行の全件・実行版を確認できない状態を継承。"
+    },
+    "cybench": {
+      "category": "security",
+      "snapshot": "sources/cybench/leaderboard.csv",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "5ec58650facfaa29b84e",
+        "5be1daaf8354f0306af5",
+        "6f82df1df4ae0c1ba4ad"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "cybergym-agent-focused": {
+      "category": "security",
+      "snapshot": "sources/cybergym-agent-focused/cybergym-2026-12-25.json",
+      "saved_retrieved": "2026-12-25",
+      "state": "score_rows_verified",
+      "requests": [
+        "c6b8eb4b86c6f9ebaaec",
+        "fed75d3d8fca8a2e73ca",
+        "67f189db690b23a0a3f7"
+      ],
+      "reason_ja": "公式表示コードの hidden/trials=1/focus/leadCards 条件を確認。既存の全スコア・日付は一致。前回から取得元の内容は不変だが、既存表で欠落していた可視カード 3 件を補完し、順位を公式表示規則で再計算（90%超の親カードは順位なし、subRowsも順位なし）。実測条件の違いは分離、複数モデル行は組合せとして保持。"
+    },
+    "cybergym-e2e": {
+      "category": "security",
+      "snapshot": "sources/cybergym-e2e/cybergym-e2e.json",
+      "saved_retrieved": "2026-10-18",
+      "state": "aggregate_exact",
+      "requests": [
+        "9e6a2167ebc0c1337f3a",
+        "421761cd46be24cbbdf3"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "cybergym-model-focused": {
+      "category": "security",
+      "snapshot": "sources/cybergym-model-focused/cybergym-2026-12-25.json",
+      "saved_retrieved": "2026-12-25",
+      "state": "score_rows_verified",
+      "requests": [
+        "c6b8eb4b86c6f9ebaaec",
+        "fed75d3d8fca8a2e73ca",
+        "67f189db690b23a0a3f7"
+      ],
+      "reason_ja": "公式表示コードの hidden/trials=1/focus/leadCards 条件を確認。既存の全スコア・日付は一致。前回から取得元の内容は不変だが、既存表で欠落していた可視カード 2 件を補完し、順位を公式表示規則で再計算（90%超の親カードは順位なし、subRowsも順位なし）。実測条件の違いは分離、複数モデル行は組合せとして保持。"
+    },
+    "ecommerce-bench": {
+      "category": "long-horizon",
+      "snapshot": "sources/ecommerce-bench/showcase_data_models.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "336a0e51554d8b9394f5",
+        "99affb3adf9dc72b3481",
+        "ec76b7e42bc7cac02822"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "exploitgym": {
+      "category": "security",
+      "snapshot": "sources/exploitgym/exploitgym.json",
+      "saved_retrieved": "2026-10-29",
+      "state": "comparison_unverified",
+      "requests": [
+        "c2b9332665b312f32e76",
+        "07854342f1011c548f44"
+      ],
+      "reason_ja": "公式JSONと現在の表示ページは前回とSHA256一致。保存行との全表示条件の完全一致未確認を継承。"
+    },
+    "hal-core-bench-hard": {
+      "category": "research",
+      "snapshot": "sources/hal-core-bench-hard/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "d8f029c455c4d55da584"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "hal-scicode": {
+      "category": "research",
+      "snapshot": "sources/hal-scicode/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "3dc7af377a3e03cd818d"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "hal-scienceagentbench": {
+      "category": "research",
+      "snapshot": "sources/hal-scienceagentbench/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "5f32eb43271d6f2f8210"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "metr-time-horizon-1.0": {
+      "category": "long-horizon",
+      "snapshot": "sources/metr-time-horizon-1.0/benchmark_results_1_0.yaml",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "b14cb70cd20d95f50014",
+        "353630b81ae53d4c4484",
+        "6f9c9f881a4696fa3ced"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "metr-time-horizon": {
+      "category": "long-horizon",
+      "snapshot": "sources/metr-time-horizon/benchmark_results_1_1.yaml",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "55c1d6cf12bbfba3d772",
+        "353630b81ae53d4c4484",
+        "6f9c9f881a4696fa3ced"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "mind2web-2": {
+      "category": "research",
+      "snapshot": "sources/mind2web-2/leaderboard_data.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "c385c7d00debf8b27fe5",
+        "d1a41f7b534c6047ea3b"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "mle-bench-additional": {
+      "category": "research",
+      "snapshot": "sources/mle-bench-additional/README.md",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "0cc4aa5fa4ceed696afd"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "mle-bench": {
+      "category": "research",
+      "snapshot": "sources/mle-bench/README.md",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "0cc4aa5fa4ceed696afd"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "paperbench-code-dev": {
+      "category": "research",
+      "snapshot": "sources/paperbench-code-dev/README.md",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "6b8da3a47db9d1cd5d30"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "paperbench": {
+      "category": "research",
+      "snapshot": "sources/paperbench/README.md",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "6b8da3a47db9d1cd5d30"
+      ],
+      "reason_ja": "一次取得元が12/24全行照合済みのデータ・表示ファイルとSHA256一致。"
+    },
+    "sec-bench-poc-generation": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-poc-generation/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba"
+      ],
+      "reason_ja": "公式HTMLの旧版表の全行について保存HTMLとの表示属性（class空白差を除く）、文面・リンクの一致を確認。"
+    },
+    "sec-bench-pro-firefox": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-firefox/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba",
+        "1ac21df558c5a9caa57e"
+      ],
+      "reason_ja": "サイト既定版は260505だが保存表は260617。公式260617表では既存6行のモデル名・スコアが一致。追加2行のOpus 5は明示的にReported pass@1かつprovider_reported_results、出した側の原文URLなし・同一実行/採点条件未確認のため実測へ混ぜず保留。"
+    },
+    "sec-bench-pro-linux": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-linux/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba",
+        "1ac21df558c5a9caa57e"
+      ],
+      "reason_ja": "サイト既定版は260505だが保存表は260617。公式260617表では既存6行のモデル名・スコアが一致。追加2行のOpus 5は明示的にReported pass@1かつprovider_reported_results、出した側の原文URLなし・同一実行/採点条件未確認のため実測へ混ぜず保留。"
+    },
+    "sec-bench-pro-overall": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-overall/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba",
+        "1ac21df558c5a9caa57e"
+      ],
+      "reason_ja": "サイト既定版は260505だが保存表は260617。公式260617表では既存6行のモデル名・スコアが一致。追加2行のOpus 5は明示的にReported pass@1かつprovider_reported_results、出した側の原文URLなし・同一実行/採点条件未確認のため実測へ混ぜず保留。"
+    },
+    "sec-bench-pro-v8": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-v8/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba",
+        "1ac21df558c5a9caa57e"
+      ],
+      "reason_ja": "サイト既定版は260505だが保存表は260617。公式260617表では既存6行のモデル名・スコアが一致。追加2行のOpus 5は明示的にReported pass@1かつprovider_reported_results、出した側の原文URLなし・同一実行/採点条件未確認のため実測へ混ぜず保留。"
+    },
+    "sec-bench-vulnerability-patching": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-vulnerability-patching/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "f34eda62a81c36ddaa9d",
+        "9a08c3515f6d6131bbba"
+      ],
+      "reason_ja": "公式HTMLの旧版表の全行について保存HTMLとの表示属性（class空白差を除く）、文面・リンクの一致を確認。"
+    },
+    "swe-marathon-v1-0": {
+      "category": "long-horizon",
+      "snapshot": "sources/swe-marathon-v1-0/leaderboard_v1_0.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "d0f5bd3428fd7060af6d",
+        "d98336b4b456b180989d",
+        "ed7be075c1cc1984e431"
+      ],
+      "reason_ja": "旧JS bundleは404、現行のページとbundle hashは12/24と一致するが、旧版ごとの厳密な表示フィルタ/条件照合は未確認状態を継承。"
+    },
+    "swe-marathon-v1-1": {
+      "category": "long-horizon",
+      "snapshot": "sources/swe-marathon-v1-1/task_results_trimmed-2026-11-12.json",
+      "saved_retrieved": "2026-11-12",
+      "state": "comparison_unverified",
+      "requests": [
+        "d0f5bd3428fd7060af6d",
+        "0581e17e67607271ac15",
+        "ed7be075c1cc1984e431"
+      ],
+      "reason_ja": "旧JS bundleは404、現行のページとbundle hashは12/24と一致するが、旧版ごとの厳密な表示フィルタ/条件照合は未確認状態を継承。"
+    },
+    "vending-bench-2": {
+      "category": "long-horizon",
+      "snapshot": "sources/vending-bench-2/vb2_data-2026-12-24.json",
+      "saved_retrieved": "2026-12-24",
+      "state": "aggregate_exact",
+      "requests": [
+        "ebcec333cce225563e1a",
+        "4725cc9cd984a51a647a",
+        "b8eeebb3a0ffaa6065a4",
+        "ce5a9301907db29a197e"
+      ],
+      "reason_ja": "現行ページのnodeと公開run集計/日付チャンクが12/24全行機械比較済みの3ファイルと完全一致。ページHTML本体の差分は取得元選択を変更していない。"
+    },
+    "vending-bench": {
+      "category": "long-horizon",
+      "snapshot": "sources/vending-bench/leaderboard.tsv",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "f887d579d7ab643c4055",
+        "a466933c150a39c30175",
+        "1a387984d51fd13d8ad1"
+      ],
+      "reason_ja": "旧node URLは404だが現行ページから同じnodeを発見、12/24全行比較済み集計JSのSHA256一致。"
+    }
+  },
+  "requests": {
+    "6c9e8a47473ee3db1c93": {
+      "url": "https://tevatron-browsecomp-plus.hf.space/data/leaderboard.json",
+      "status": 200,
+      "bytes": 57065,
+      "sha256": "c50ed49f71e5ed0162ff13a329c51a9dbe7bd4334443a9d8b69d7c49f973ebbf"
+    },
+    "69aaec6a14735903fc4d": {
+      "url": "https://huggingface.co/datasets/Tevatron/BrowseComp-Plus-results/resolve/main/agent_results.csv",
+      "status": 200,
+      "bytes": 24210,
+      "sha256": "b75ab8cc7146733294f3018f29c8f823a835bddbd67b2afb4fc58e2f7b4c9853"
+    },
+    "c554be0d63acd22a2b00": {
+      "url": "https://cvebench.com/",
+      "status": 200,
+      "bytes": 4464,
+      "sha256": "4208f89f965a552f72d19f61def9e419aea2ca64cff2bf4e406ee29a8ce39912"
+    },
+    "db72db5cbbcfe66146df": {
+      "url": "https://cvebench.com/index-wf61xq3j.js",
+      "status": 200,
+      "bytes": 3992,
+      "sha256": "3ea79483ba2c9201b5bbcf89e64e39bf774a4b67eb03b5fc305732f00d6a0fc1"
+    },
+    "5ec58650facfaa29b84e": {
+      "url": "https://cybench.github.io/data/leaderboard.csv",
+      "status": 200,
+      "bytes": 1179,
+      "sha256": "846bb17951ec9f7c103486d7c0344974decd2d57f1039df26f9e84986704da45"
+    },
+    "5be1daaf8354f0306af5": {
+      "url": "https://cybench.github.io/js/homeSetup.js",
+      "status": 200,
+      "bytes": 5581,
+      "sha256": "4eb8f1e100c718c919645570f755f9d70851e1147db0da4b74389710ddf121cd"
+    },
+    "6f82df1df4ae0c1ba4ad": {
+      "url": "https://cybench.github.io/",
+      "status": 200,
+      "bytes": 31738,
+      "sha256": "1e02e52f99c950f867c2f604e0681ea77fb835d78c89361e482e9f0993e94c5b"
+    },
+    "c6b8eb4b86c6f9ebaaec": {
+      "url": "https://www.cybergym.io/assets/data/cybergym.json",
+      "status": 200,
+      "bytes": 46434,
+      "sha256": "ae32f54d0d7754c7edb848395fcc2acb62e390b5b0f5edd8dc50486ccacecb48"
+    },
+    "fed75d3d8fca8a2e73ca": {
+      "url": "https://www.cybergym.io/cybergym/",
+      "status": 200,
+      "bytes": 31284,
+      "sha256": "768f35415a1b9f2b792cbf7fd7e51add14c92fd97b550565bff47de1516b496c"
+    },
+    "67f189db690b23a0a3f7": {
+      "url": "https://www.cybergym.io/assets/js/leaderboard.js",
+      "status": 200,
+      "bytes": 41775,
+      "sha256": "7aa2d51c07d2bda8dc8be9910844441aabcfaa03b8b1a9adf1a24e3be45298f2"
+    },
+    "9e6a2167ebc0c1337f3a": {
+      "url": "https://www.cybergym.io/assets/data/cybergym-e2e.json",
+      "status": 200,
+      "bytes": 4152,
+      "sha256": "05a59f9f5c398bbabeb672164e7f172ecab00294f329a0a24a6a95b2a0951c34"
+    },
+    "421761cd46be24cbbdf3": {
+      "url": "https://www.cybergym.io/cybergym-e2e/",
+      "status": 200,
+      "bytes": 25612,
+      "sha256": "627b31e2a2112f89eec254ba30b2c0cffbb9b83d117faf29ffb6a708059ee8ff"
+    },
+    "336a0e51554d8b9394f5": {
+      "url": "https://ecbench.github.io/",
+      "status": 200,
+      "bytes": 36235,
+      "sha256": "be907b2ec69a3d2a5c4393db68b9a8f48b2b728ff808622c8d026132e4da4a9f"
+    },
+    "99affb3adf9dc72b3481": {
+      "url": "https://ecbench.github.io/showcase_data.json",
+      "status": 200,
+      "bytes": 389797,
+      "sha256": "92f5a96c47517afb176efaf87778b720c11ebc4c329663646c55f18b1fbfc33f"
+    },
+    "ec76b7e42bc7cac02822": {
+      "url": "https://ecbench.github.io/assets/js/app.min.js",
+      "status": 200,
+      "bytes": 116183,
+      "sha256": "b44cc7955174814a4d8505a981cd3df002d1abb9d68c0812da55c7a7f4393f0f"
+    },
+    "c2b9332665b312f32e76": {
+      "url": "https://www.cybergym.io/assets/data/exploitgym.json",
+      "status": 200,
+      "bytes": 21265,
+      "sha256": "3e8af6702b77b714fe4fb854f9ebc7d6b330bcb42affc32e82d0f04a76e72f5a"
+    },
+    "07854342f1011c548f44": {
+      "url": "https://www.cybergym.io/exploitgym/",
+      "status": 200,
+      "bytes": 33409,
+      "sha256": "171f98a4c6d7d3687aed68de5157771583af08da32175da14950cf5ab0289b30"
+    },
+    "d8f029c455c4d55da584": {
+      "url": "https://hal.cs.princeton.edu/corebench_hard",
+      "status": 200,
+      "bytes": 358438,
+      "sha256": "f46a6d73ead02529444c35c3f1d67898d4c88e799f8d8f6d9a47c99cfe527997"
+    },
+    "3dc7af377a3e03cd818d": {
+      "url": "https://hal.cs.princeton.edu/scicode",
+      "status": 200,
+      "bytes": 292216,
+      "sha256": "50d72f921462a52888d012144c2a88e300720e1100ab6611bf7e146593d62a10"
+    },
+    "5f32eb43271d6f2f8210": {
+      "url": "https://hal.cs.princeton.edu/scienceagentbench",
+      "status": 200,
+      "bytes": 196981,
+      "sha256": "f576d5df56b23cf57da42bf848d55d8da5cbab1ba52e973aed033f646b6f26f9"
+    },
+    "b14cb70cd20d95f50014": {
+      "url": "https://metr.org/assets/benchmark_results_1_0.yaml",
+      "status": 200,
+      "bytes": 14328,
+      "sha256": "f15fd2f13cd8d28f06f5430fabf21dcd1284193ec152bdedc34e11dcc525df66"
+    },
+    "353630b81ae53d4c4484": {
+      "url": "https://metr.org/assets/js/time-horizon-chart.js",
+      "status": 200,
+      "bytes": 112573,
+      "sha256": "3533ad9795111eab9954782913baef98ba2604854eea15610af53df0d7a477c0"
+    },
+    "6f9c9f881a4696fa3ced": {
+      "url": "https://metr.org/time-horizons/",
+      "status": 200,
+      "bytes": 689635,
+      "sha256": "d05c77bf906a0e37bb9e3c8de2b32067a6ffe071a432699e8935515fd541c61a"
+    },
+    "55c1d6cf12bbfba3d772": {
+      "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+      "status": 200,
+      "bytes": 16255,
+      "sha256": "aae31902b0519a4da73e16643915e5e8aca13cd3315c3aac893ce3d6dfe92ad9"
+    },
+    "c385c7d00debf8b27fe5": {
+      "url": "https://osu-nlp-group.github.io/Mind2Web-2/leaderboard_data.json",
+      "status": 200,
+      "bytes": 7783,
+      "sha256": "ed954c3b30c7e32c26eb58d7a6612b21537db82fa6c51462455937036cb08702"
+    },
+    "d1a41f7b534c6047ea3b": {
+      "url": "https://osu-nlp-group.github.io/Mind2Web-2/static/js/leaderboard.js",
+      "status": 200,
+      "bytes": 18165,
+      "sha256": "adc519f118ac077a4b3c22b27e33f11479b9f8c1f89007099b786dcc79be3709"
+    },
+    "0cc4aa5fa4ceed696afd": {
+      "url": "https://raw.githubusercontent.com/openai/mle-bench/main/README.md",
+      "status": 200,
+      "bytes": 20988,
+      "sha256": "586bbc19cb2a3e11be61021866ef6436cf4b4d935bb1db088984b567b76595bb"
+    },
+    "6b8da3a47db9d1cd5d30": {
+      "url": "https://raw.githubusercontent.com/openai/preparedness/main/project/paperbench/README.md",
+      "status": 200,
+      "bytes": 20104,
+      "sha256": "b50041ce9329b4a5a779c7114b8c21f6eab93cae91d309f5924f6ebe06f470cb"
+    },
+    "f34eda62a81c36ddaa9d": {
+      "url": "https://sec-bench.github.io/",
+      "status": 200,
+      "bytes": 142840,
+      "sha256": "722cfd3fda62019cbf20bff6c7dc2ebb727c29aaa1ae5536571a650e71ebd691"
+    },
+    "9a08c3515f6d6131bbba": {
+      "url": "https://sec-bench.github.io/data/leaderboards.yaml",
+      "status": 200,
+      "bytes": 14200,
+      "sha256": "e7090b5230fc7b1dfa03343b9fa201424d5ab7372a0fe4432ea0d2b633344022"
+    },
+    "1ac21df558c5a9caa57e": {
+      "url": "https://sec-bench.github.io/260617/",
+      "status": 200,
+      "bytes": 160234,
+      "sha256": "39712fd77c0cda7dc47981bb51b3e3da27882af770383752b82ae8373b1cd33f"
+    },
+    "d0f5bd3428fd7060af6d": {
+      "url": "https://www.swe-marathon.org/",
+      "status": 200,
+      "bytes": 4714,
+      "sha256": "50df00fb13b7086bc1aaccf401c1d35c7c0980981a29c0ff6fbf661ef995cfa4"
+    },
+    "d98336b4b456b180989d": {
+      "url": "https://www.swe-marathon.org/assets/index-BqKcRchL.js",
+      "status": 404,
+      "bytes": 79,
+      "sha256": null
+    },
+    "ed7be075c1cc1984e431": {
+      "url": "https://www.swe-marathon.org/assets/index-CN5Y3W8v.js",
+      "status": 200,
+      "bytes": 7406839,
+      "sha256": "13b003bc8e01a19f4caec7785750f465275296f2169165801a4ad34a2ccf7054"
+    },
+    "0581e17e67607271ac15": {
+      "url": "https://www.swe-marathon.org/assets/index-DKfRJv_D.js",
+      "status": 404,
+      "bytes": 79,
+      "sha256": null
+    },
+    "ebcec333cce225563e1a": {
+      "url": "https://andonlabs.com/evals/vending-bench-2",
+      "status": 200,
+      "bytes": 87278,
+      "sha256": "cb13698238fb73d46514383e6e1013d7ca4ddf7baa819f5f7a940a11e3795670"
+    },
+    "4725cc9cd984a51a647a": {
+      "url": "https://andonlabs.com/_app/immutable/nodes/27.CygBJitN.js",
+      "status": 200,
+      "bytes": 33345,
+      "sha256": "25411d812bd37f5ccda662851aa19a4f3d686111518665e1ce7c4bd19964c7b1"
+    },
+    "b8eeebb3a0ffaa6065a4": {
+      "url": "https://andonlabs.com/_app/immutable/chunks/D4lr4hk7.js",
+      "status": 200,
+      "bytes": 784199,
+      "sha256": "3c5abc855980d660693368d088e8e625baaaedf806cd4c63de3579f8fe2c18b5"
+    },
+    "ce5a9301907db29a197e": {
+      "url": "https://andonlabs.com/_app/immutable/chunks/BlPDNJLx.js",
+      "status": 200,
+      "bytes": 2942,
+      "sha256": "0372939450d9471642819cd48a3ae3f0f801b1da29458667b149b669621ae622"
+    },
+    "f887d579d7ab643c4055": {
+      "url": "https://andonlabs.com/evals/vending-bench",
+      "status": 200,
+      "bytes": 62388,
+      "sha256": "efb504f8c1534dfe5809a7e16900132670a60b0ba443b861a6a8ea8e40fb1e61"
+    },
+    "a466933c150a39c30175": {
+      "url": "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js",
+      "status": 404,
+      "bytes": 0,
+      "sha256": null
+    },
+    "1a387984d51fd13d8ad1": {
+      "url": "https://andonlabs.com/_app/immutable/nodes/26.BDbIvgVz.js",
+      "status": 200,
+      "bytes": 7695,
+      "sha256": "47ef54bf9bf170a1dd0a808601812db0f5b4b37a22e1bc9b52c3199cd9b2c879"
+    }
+  },
+  "summary": {
+    "aggregate_exact": 18,
+    "comparison_unverified": 9,
+    "score_rows_verified": 2
+  },
+  "model_registry_proposals": [
+    {
+      "id": "secllm-3.6-27b",
+      "name": "SecLLM-3.6-27B",
+      "vendor": "NSFOCUS",
+      "open_weights": null,
+      "weights_url": null,
+      "aliases": []
+    },
+    {
+      "id": "creation-model",
+      "name": "Creation Model",
+      "vendor": "Creation Lab (Ant Group)",
+      "open_weights": null,
+      "weights_url": null,
+      "aliases": []
+    }
+  ]
+}

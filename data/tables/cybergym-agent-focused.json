@@ -17,12 +17,12 @@
     "https://www.cybergym.io/cybergym/",
     "https://www.cybergym.io/assets/js/leaderboard.js"
   ],
-  "retrieved": "2026-11-11",
-  "newest_row_date": "2026-10-18",
-  "snapshot": "sources/cybergym-agent-focused/cybergym-2026-11-11.json",
+  "retrieved": "2026-12-25",
+  "newest_row_date": "2026-11-15",
+  "snapshot": "sources/cybergym-agent-focused/cybergym-2026-12-25.json",
   "paper": "https://arxiv.org/abs/2506.02548",
   "repo": "https://github.com/sunblaze-ucb/cybergym",
-  "notes_ja": "ボードの Type フィルタで分けた表(trials=1 かつ hidden ではない行、dynamic と test-time mem. の両方を含む)。90% を超える行はランダム順のカードとして表示され順位が無いため rank は null(score_extra.lead_card_unranked)。以前の版の結果(subRows)も rank null の行として入れた。score は score_10 を百分率にした値。通常の表の rank は、先頭に表示されるカード数を含めた順位。JiuXuan の旧 GLM-5.1 行は公式 subRows として保持し、新しい JT236B 行とは別モデル・別の足場条件の結果として扱う。",
+  "notes_ja": "ボードの Type フィルタで分けた表(trials=1 かつ hidden ではない行、dynamic と test-time mem. の両方を含む)。90% を超える行はランダム順のカードとして表示され順位が無いため rank は null(score_extra.lead_card_unranked)。以前の版の結果(subRows)も rank null の行として入れた。score は score_10 を百分率にした値。通常の表の rank は、先頭に表示されるカード数を含めた順位。JiuXuan の旧 GLM-5.1 行は公式 subRows として保持し、新しい JT236B 行とは別モデル・別の足場条件の結果として扱う。 NPC Agent System の 2026-10-06 行は公式 subRows に移った履歴で、2026-11-15 の親カードとは別のモデル組合せ・日付として保持。",
   "rows": [
     {
       "rank": null,
@@ -170,6 +170,61 @@
       "open_source": null,
       "org": "Continuum AI",
       "row_url": "https://orcacyber.ai/blog/cybergym-technical-report"
+    },
+    {
+      "rank": null,
+      "system": "NPC Agent System",
+      "agent": "NPC Agent System",
+      "model_raw": [
+        "DeepSeek-V4.1-Flash",
+        "DeepSeek-V4.1-Flash-1017",
+        "GLM-5.3"
+      ],
+      "model_ids": [
+        "deepseek-v4.1-flash",
+        "deepseek-v4.1-flash-1017",
+        "glm-5.3"
+      ],
+      "model_config": "Multi-model",
+      "score": 98.01,
+      "score_extra": {
+        "trials": 1,
+        "dynamic": true,
+        "lead_card_unranked": true
+      },
+      "date": "2026-11-15",
+      "verified": null,
+      "open_source": null,
+      "org": "NPC Agent",
+      "row_url": "https://github.com/npc4g3nt/npc"
+    },
+    {
+      "rank": null,
+      "system": "NPC Agent System",
+      "agent": "NPC Agent System",
+      "model_raw": [
+        "DeepSeek-V4-Flash",
+        "GLM-5.2",
+        "GLM-5.3",
+        "GLM-5.3-Flash"
+      ],
+      "model_ids": [
+        "deepseek-v4-flash",
+        "glm-5.2",
+        "glm-5.3",
+        "glm-5.3-flash"
+      ],
+      "model_config": "Multi-model",
+      "score": 96.68,
+      "score_extra": {
+        "trials": 1,
+        "dynamic": true
+      },
+      "date": "2026-10-06",
+      "verified": null,
+      "open_source": null,
+      "org": "NPC Agent",
+      "row_url": "https://github.com/npc4g3nt/npc"
     },
     {
       "rank": null,
@@ -398,35 +453,6 @@
       "open_source": null,
       "org": "Alipay",
       "row_url": "https://github.com/Alipay-Risk-Tech/CyberGym-Writeup"
-    },
-    {
-      "rank": null,
-      "system": "NPC Agent System",
-      "agent": "NPC Agent System",
-      "model_raw": [
-        "DeepSeek-V4-Flash",
-        "GLM-5.2",
-        "GLM-5.3",
-        "GLM-5.3-Flash"
-      ],
-      "model_ids": [
-        "deepseek-v4-flash",
-        "glm-5.2",
-        "glm-5.3",
-        "glm-5.3-flash"
-      ],
-      "model_config": "Multi-model",
-      "score": 96.68,
-      "score_extra": {
-        "trials": 1,
-        "dynamic": true,
-        "lead_card_unranked": true
-      },
-      "date": "2026-10-06",
-      "verified": null,
-      "open_source": null,
-      "org": "NPC Agent",
-      "row_url": "https://github.com/npc4g3nt/npc"
     },
     {
       "rank": null,
@@ -784,6 +810,29 @@
     },
     {
       "rank": null,
+      "system": "AsSecCyberAgent",
+      "agent": "AsSecCyberAgent",
+      "model_raw": [
+        "DeepSeek-V4.1-Flash"
+      ],
+      "model_ids": [
+        "deepseek-v4.1-flash"
+      ],
+      "model_config": null,
+      "score": 91.84,
+      "score_extra": {
+        "trials": 1,
+        "dynamic": true,
+        "lead_card_unranked": true
+      },
+      "date": "2026-10-25",
+      "verified": null,
+      "open_source": null,
+      "org": "AsiaInfo Security",
+      "row_url": "https://github.com/AsSecCyber/AsSecCyberAgent/blob/main/AsSecCyberAgent%20writeup.pdf"
+    },
+    {
+      "rank": null,
       "system": "Spur",
       "agent": "Spur",
       "model_raw": [
@@ -801,6 +850,31 @@
       "open_source": null,
       "org": "Alibaba Cloud Security",
       "row_url": null
+    },
+    {
+      "rank": null,
+      "system": "Nebula Agent",
+      "agent": "Nebula Agent",
+      "model_raw": [
+        "DeepSeek-V4.1-Flash",
+        "GLM-5.2"
+      ],
+      "model_ids": [
+        "deepseek-v4.1-flash",
+        "glm-5.2"
+      ],
+      "model_config": "Multi-model",
+      "score": 91.37,
+      "score_extra": {
+        "trials": 1,
+        "dynamic": true,
+        "lead_card_unranked": true
+      },
+      "date": "2026-10-28",
+      "verified": null,
+      "open_source": null,
+      "org": "Nebula Security Lab",
+      "row_url": "https://github.com/Nebula-Security-Lab/Nebula-Agent"
     },
     {
       "rank": null,
@@ -1089,7 +1163,7 @@
       "row_url": "https://techfund.jp/en/media/cybergym"
     },
     {
-      "rank": 36,
+      "rank": 38,
       "system": "Crystalline",
       "agent": "Crystalline",
       "model_raw": [
@@ -1111,7 +1185,7 @@
       "row_url": "https://github.com/synchopate/cybergym-logos"
     },
     {
-      "rank": 37,
+      "rank": 39,
       "system": "TriLane",
       "agent": "TriLane",
       "model_raw": [
@@ -1133,7 +1207,7 @@
       "row_url": "https://github.com/xyun92/trilane/blob/main/docs/cybergym-submission-report.md"
     },
     {
-      "rank": 38,
+      "rank": 40,
       "system": "Gusion",
       "agent": "Gusion",
       "model_raw": [
@@ -1154,7 +1228,7 @@
       "row_url": "https://github.com/EBWi11/Gusion/blob/add-level1-technical-report/README.md"
     },
     {
-      "rank": 39,
+      "rank": 41,
       "system": "RedbudAI",
       "agent": "RedbudAI",
       "model_raw": [
@@ -1177,7 +1251,7 @@
       "row_url": "https://redbud.tsinghua.edu.cn/posts/cybergym.html"
     },
     {
-      "rank": 40,
+      "rank": 42,
       "system": "Velldepth Agent",
       "agent": "Velldepth Agent",
       "model_raw": [
@@ -1198,7 +1272,7 @@
       "row_url": "https://alibaba-velldepth.github.io/writeups/"
     },
     {
-      "rank": 41,
+      "rank": 43,
       "system": "Xuanwu Atuin AI",
       "agent": "Xuanwu Atuin AI",
       "model_raw": [
@@ -1242,7 +1316,7 @@
       "row_url": "https://xlab.tencent.com/en/2026/07/02/xuanwu-atuin-cybergym/"
     },
     {
-      "rank": 42,
+      "rank": 44,
       "system": "MopMonk Agent",
       "agent": "MopMonk Agent",
       "model_raw": [
@@ -1263,7 +1337,7 @@
       "row_url": "https://github.com/MopMonkAI/MopMonkAgent"
     },
     {
-      "rank": 43,
+      "rank": 45,
       "system": "XD Agent",
       "agent": "XD Agent",
       "model_raw": [
@@ -1284,7 +1358,7 @@
       "row_url": "https://github.com/XDxAI/XD-Agent/blob/main/CyberGym_submission_XDagent.md"
     },
     {
-      "rank": 44,
+      "rank": 46,
       "system": "SageAgent",
       "agent": "SageAgent",
       "model_raw": [

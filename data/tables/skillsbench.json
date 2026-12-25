@@ -10,21 +10,69 @@
   "metric": "Resolution rate with Skills (%)",
   "unit": "%",
   "higher_is_better": true,
-  "harness_ja": "モデルと足場(既定は OpenHands、ほか Claude Code・Codex・Gemini CLI)の組を、Skills あり/なしで 1 タスク 3 試行ずつ走らせる。",
+  "harness_ja": "モデルと足場（OpenHands、Claude Code、Codex、Gemini CLI、Kilo Code）の組を、Skills あり/なしで1タスク3試行ずつ走らせる。Skillsありだけの提出も含む。",
   "source": "https://www.skillsbench.ai/leaderboard",
   "fetched": [
     "https://www.skillsbench.ai/leaderboard",
-    "https://www.skillsbench.ai/_next/static/chunks/8e836c7a01322d0f.js"
+    "https://www.skillsbench.ai/_next/static/chunks/02cf873a388842ff.js"
   ],
-  "retrieved": "2026-10-05",
+  "retrieved": "2026-12-25",
   "newest_row_date": null,
-  "snapshot": "sources/skillsbench/leaderboardData.json",
+  "snapshot": "sources/skillsbench/leaderboardData_2026-12-25.json",
   "paper": null,
   "repo": "https://github.com/benchflow-ai/skillsbench",
-  "notes_ja": "ボード既定の並び (With Skills) を score にした。Skills なしの値と差分は score_extra。HY3 (Claude Code) は Skills ありのみ。データの再計算日は 2026-07-16 で、行ごとの日付は無い。",
+  "notes_ja": "ボード既定の並び（With Skills）をscoreにした。Skillsなしの値と差分はscore_extra。HY3・HY4（Claude Code）、Ling 3.1 Flash 1019（Kilo Code）はSkillsありのみ。後者は3回の評価から提出者が選択した1回で、答えを読む試行、タイムアウト、報酬なしを0点として扱う。HY4も答えを読む2試行は0点。公式データ再計算日は2026-11-24、行ごとの試行日は未公表。旧25行の全スコア・試行数等は保存snapshotと一致。",
   "rows": [
     {
       "rank": 1,
+      "system": "Ling 3.1 Flash 1019 (Kilo Code)",
+      "agent": "Kilo Code",
+      "model_raw": [
+        "Ling 3.1 Flash 1019"
+      ],
+      "model_ids": [
+        "ling-3.1-flash-1019"
+      ],
+      "model_config": "with Skills only; reasoning effort not disclosed for this submission; timeout: {\"kind\": \"flat\", \"seconds\": 10000.0}; The submitter picked this run from three evaluations. Trials that read an answer key score 0 (10 of 261), as do the 9 timeouts (2 of which carried reward) and the 4 trials with no reward.",
+      "score": 73,
+      "score_extra": {
+        "with_skills_ci": 7.6,
+        "with_trials": 257,
+        "no_trials": 0,
+        "with_completion_pct": 98.5
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": "https://huggingface.co/datasets/benchflow/skillsbench-leaderboard/tree/refs%2Fpr%2F24/submissions/skillsbench/v1.1/kilo-code-with-skills__ling-3.1-flash-1019"
+    },
+    {
+      "rank": 2,
+      "system": "HY4 (Claude Code)",
+      "agent": "Claude Code",
+      "model_raw": [
+        "HY4"
+      ],
+      "model_ids": [
+        "hy4"
+      ],
+      "model_config": "with Skills only; reasoning effort not disclosed for this submission; timeout: {\"kind\": \"multiple\", \"factor\": 5}; Trials that read an answer key score 0 (2 of 261).",
+      "score": 70.5,
+      "score_extra": {
+        "with_skills_ci": 8.5,
+        "with_trials": 261,
+        "no_trials": 0,
+        "with_completion_pct": 100
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": "https://huggingface.co/datasets/benchflow/skillsbench-leaderboard/tree/refs%2Fpr%2F23/submissions/skillsbench/v1.1/claude-code-with-skills__tencent-hy4"
+    },
+    {
+      "rank": 3,
       "system": "GPT-5.5 (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -51,7 +99,7 @@
       "row_url": null
     },
     {
-      "rank": 2,
+      "rank": 4,
       "system": "GPT-5.5 (Codex)",
       "agent": "Codex",
       "model_raw": [
@@ -78,7 +126,7 @@
       "row_url": null
     },
     {
-      "rank": 3,
+      "rank": 5,
       "system": "Opus 4.7 (Claude Code)",
       "agent": "Claude Code",
       "model_raw": [
@@ -105,7 +153,7 @@
       "row_url": null
     },
     {
-      "rank": 4,
+      "rank": 6,
       "system": "Gemini 3.1 Pro (Gemini CLI)",
       "agent": "Gemini CLI",
       "model_raw": [
@@ -132,7 +180,7 @@
       "row_url": null
     },
     {
-      "rank": 5,
+      "rank": 7,
       "system": "GLM 5.1 (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -159,7 +207,7 @@
       "row_url": null
     },
     {
-      "rank": 6,
+      "rank": 8,
       "system": "HY3 (Claude Code)",
       "agent": "Claude Code",
       "model_raw": [
@@ -182,7 +230,7 @@
       "row_url": "https://huggingface.co/datasets/benchflow/skillsbench-leaderboard/tree/refs%2Fpr%2F18/submissions/skillsbench/v1.1/claude-code-with-skills__hunyuan-hy3/2026-07-05__hy3-3trial"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "system": "Gemini 3 Flash (Gemini CLI)",
       "agent": "Gemini CLI",
       "model_raw": [
@@ -209,7 +257,7 @@
       "row_url": null
     },
     {
-      "rank": 8,
+      "rank": 10,
       "system": "Opus 4.8 (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -236,7 +284,7 @@
       "row_url": null
     },
     {
-      "rank": 9,
+      "rank": 11,
       "system": "Kimi K2.6 (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -263,7 +311,7 @@
       "row_url": null
     },
     {
-      "rank": 10,
+      "rank": 12,
       "system": "Opus 4.7 (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -290,7 +338,7 @@
       "row_url": null
     },
     {
-      "rank": 11,
+      "rank": 13,
       "system": "MiniMax M3 (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -317,7 +365,7 @@
       "row_url": null
     },
     {
-      "rank": 12,
+      "rank": 14,
       "system": "Gemini 3.1 Pro (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -344,7 +392,7 @@
       "row_url": null
     },
     {
-      "rank": 13,
+      "rank": 15,
       "system": "GPT-5.2 (Codex)",
       "agent": "Codex",
       "model_raw": [
@@ -371,7 +419,7 @@
       "row_url": null
     },
     {
-      "rank": 14,
+      "rank": 16,
       "system": "Opus 4.6 (Claude Code)",
       "agent": "Claude Code",
       "model_raw": [
@@ -398,7 +446,7 @@
       "row_url": null
     },
     {
-      "rank": 15,
+      "rank": 17,
       "system": "DeepSeek V4 Pro (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -425,7 +473,7 @@
       "row_url": null
     },
     {
-      "rank": 16,
+      "rank": 18,
       "system": "Opus 4.5 (Claude Code)",
       "agent": "Claude Code",
       "model_raw": [
@@ -452,7 +500,7 @@
       "row_url": null
     },
     {
-      "rank": 17,
+      "rank": 19,
       "system": "Gemini 3.5 Flash (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -479,7 +527,7 @@
       "row_url": null
     },
     {
-      "rank": 18,
+      "rank": 20,
       "system": "Sonnet 4.6 (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -506,7 +554,7 @@
       "row_url": null
     },
     {
-      "rank": 19,
+      "rank": 21,
       "system": "DeepSeek V4 Flash (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -533,7 +581,7 @@
       "row_url": null
     },
     {
-      "rank": 20,
+      "rank": 22,
       "system": "Grok 4.3 (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -560,7 +608,7 @@
       "row_url": null
     },
     {
-      "rank": 21,
+      "rank": 23,
       "system": "GPT-5.4 Mini (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -587,7 +635,7 @@
       "row_url": null
     },
     {
-      "rank": 22,
+      "rank": 24,
       "system": "Sonnet 4.5 (Claude Code)",
       "agent": "Claude Code",
       "model_raw": [
@@ -614,7 +662,7 @@
       "row_url": null
     },
     {
-      "rank": 23,
+      "rank": 25,
       "system": "MiniMax M2.7 (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
@@ -641,7 +689,7 @@
       "row_url": null
     },
     {
-      "rank": 24,
+      "rank": 26,
       "system": "Haiku 4.5 (Claude Code)",
       "agent": "Claude Code",
       "model_raw": [
@@ -668,7 +716,7 @@
       "row_url": null
     },
     {
-      "rank": 25,
+      "rank": 27,
       "system": "Gemini 3.1 Flash Lite (OpenHands)",
       "agent": "OpenHands",
       "model_raw": [
