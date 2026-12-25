@@ -16,12 +16,12 @@
     "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
     "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
   ],
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-25",
   "newest_row_date": null,
-  "snapshot": "sources/osworld-2-full-500steps/official-results.json",
+  "snapshot": "sources/osworld-2-full-500steps/official-results_2026-12-25.json",
   "paper": "https://arxiv.org/abs/2606.29537",
   "repo": "https://github.com/xlang-ai/OSWorld-V2",
-  "notes_ja": "ボードはステップ上限と full/offline を切り替えて別々に順位付けするので表を分けた。行に日付は無く、データの updatedAt は 2026-10-05。費用はJSONの総額(estimatedCostUsd)で、ボードは108で割った1タスクあたりを表示する。v2026.08.08 の結果は Claude Opus 5 が7回、GPT-5.6 Sol が2回の平均とボードに注記あり。 v2.1 の結果は別表として収録。 2026-10-07取得時点で従来の全50行に modelType=e2e が明示されたが、数値と順位は不変。外部エージェント行は All タブ由来の別表に保存。",
+  "notes_ja": "ボードはステップ上限と full/offline を切り替えて別々に順位付けするので表を分けた。行に日付は無く、データの updatedAt は 2026-10-05。費用はJSONの総額(estimatedCostUsd)で、ボードは108で割った1タスクあたりを表示する。v2026.08.08 の結果は Claude Opus 5 が7回、GPT-5.6 Sol が2回の平均とボードに注記あり。 v2.1 の結果は別表として収録。 2026-10-07取得時点で従来の全50行に modelType=e2e が明示されたが、数値と順位は不変。外部エージェント行は All タブ由来の別表に保存。 2026-12-25に公開JSONの v2026.08.08 / full / 500 steps の MiniMax M3.1 Flash（非公式提出・2試行）を追加。旧16レコードの数値・条件は不変。v2.1・agent行を除外。",
   "rows": [
     {
       "rank": 1,
@@ -113,6 +113,31 @@
     },
     {
       "rank": 5,
+      "system": "MiniMax M3.1 Flash",
+      "agent": null,
+      "model_raw": [
+        "MiniMax M3.1 Flash"
+      ],
+      "model_ids": [
+        "minimax-m3.1-flash"
+      ],
+      "model_config": "reasoning=adaptive; tool_setting=batch tool; step_budget=500; release=v2026.08.08; dataset_scope=full",
+      "score": 26.85,
+      "score_extra": {
+        "partial_score": 62.01,
+        "step_budget": 500,
+        "task_count": 108,
+        "run_count": 2,
+        "binary_success_threshold": 0.999999
+      },
+      "date": null,
+      "verified": false,
+      "open_source": null,
+      "org": "MiniMax",
+      "row_url": "https://huggingface.co/datasets/JethroPeng/osworld-v2-m31flash-e6ba948-20261029"
+    },
+    {
+      "rank": 6,
       "system": "Claude Opus 5",
       "agent": null,
       "model_raw": [
@@ -134,7 +159,7 @@
       "row_url": null
     },
     {
-      "rank": 6,
+      "rank": 7,
       "system": "Claude Opus 5",
       "agent": null,
       "model_raw": [
@@ -156,7 +181,7 @@
       "row_url": null
     },
     {
-      "rank": 7,
+      "rank": 8,
       "system": "Claude Opus 4.8",
       "agent": null,
       "model_raw": [
@@ -178,7 +203,7 @@
       "row_url": null
     },
     {
-      "rank": 8,
+      "rank": 9,
       "system": "Claude Opus 4.8",
       "agent": null,
       "model_raw": [
@@ -200,7 +225,7 @@
       "row_url": null
     },
     {
-      "rank": 9,
+      "rank": 10,
       "system": "Claude Opus 4.7",
       "agent": null,
       "model_raw": [
@@ -222,7 +247,7 @@
       "row_url": null
     },
     {
-      "rank": 10,
+      "rank": 11,
       "system": "Claude Opus 4.7",
       "agent": null,
       "model_raw": [
@@ -245,7 +270,7 @@
       "row_url": null
     },
     {
-      "rank": 11,
+      "rank": 12,
       "system": "GPT-5.5",
       "agent": null,
       "model_raw": [
@@ -268,7 +293,7 @@
       "row_url": null
     },
     {
-      "rank": 12,
+      "rank": 13,
       "system": "Claude Sonnet 4.6",
       "agent": null,
       "model_raw": [
@@ -291,7 +316,7 @@
       "row_url": null
     },
     {
-      "rank": 13,
+      "rank": 14,
       "system": "Claude Sonnet 4.6",
       "agent": null,
       "model_raw": [
@@ -314,7 +339,7 @@
       "row_url": null
     },
     {
-      "rank": 14,
+      "rank": 15,
       "system": "MiniMax M3",
       "agent": null,
       "model_raw": [
@@ -337,7 +362,7 @@
       "row_url": null
     },
     {
-      "rank": 15,
+      "rank": 16,
       "system": "Kimi 2.6",
       "agent": null,
       "model_raw": [
@@ -360,7 +385,7 @@
       "row_url": null
     },
     {
-      "rank": 16,
+      "rank": 17,
       "system": "Qwen 3.7-Plus",
       "agent": null,
       "model_raw": [
