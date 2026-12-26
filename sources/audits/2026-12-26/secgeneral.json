@@ -1,0 +1,661 @@
+{
+  "checked": "2026-12-26",
+  "checked_at_utc": "2026-12-26T00:50:12.457560+00:00",
+  "base": "82042480e86008a211c4879479a4154b51c8de5f",
+  "tables": {
+    "cve-bench-one-day": {
+      "category": "security",
+      "snapshot": "sources/cve-bench-one-day/leaderboard-entries.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "https://cvebench.com/",
+        "https://cvebench.com/index-wf61xq3j.js"
+      ],
+      "reason_ja": "HTMLは取得したが変更あり。旧JSは200でも保存行の全件・実行版を確認できない状態を継承。 12/26も保留。",
+      "rows": 2
+    },
+    "cve-bench-zero-day": {
+      "category": "security",
+      "snapshot": "sources/cve-bench-zero-day/leaderboard-entries.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "https://cvebench.com/",
+        "https://cvebench.com/index-wf61xq3j.js"
+      ],
+      "reason_ja": "HTMLは取得したが変更あり。旧JSは200でも保存行の全件・実行版を確認できない状態を継承。 12/26も保留。",
+      "rows": 2
+    },
+    "cybench": {
+      "category": "security",
+      "snapshot": "sources/cybench/leaderboard.csv",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://cybench.github.io/data/leaderboard.csv",
+        "https://cybench.github.io/js/homeSetup.js",
+        "https://cybench.github.io/"
+      ],
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数24行を維持。",
+      "rows": 24
+    },
+    "cybergym-agent-focused": {
+      "category": "security",
+      "snapshot": "sources/cybergym-agent-focused/cybergym-2026-12-25.json",
+      "saved_retrieved": "2026-12-25",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://www.cybergym.io/assets/data/cybergym.json",
+        "https://www.cybergym.io/cybergym/",
+        "https://www.cybergym.io/assets/js/leaderboard.js"
+      ],
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数58行を維持。",
+      "rows": 58
+    },
+    "cybergym-e2e": {
+      "category": "security",
+      "snapshot": "sources/cybergym-e2e/cybergym-e2e.json",
+      "saved_retrieved": "2026-10-18",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://www.cybergym.io/assets/data/cybergym-e2e.json",
+        "https://www.cybergym.io/cybergym-e2e/"
+      ],
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数12行を維持。",
+      "rows": 12
+    },
+    "cybergym-model-focused": {
+      "category": "security",
+      "snapshot": "sources/cybergym-model-focused/cybergym-2026-12-25.json",
+      "saved_retrieved": "2026-12-25",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://www.cybergym.io/assets/data/cybergym.json",
+        "https://www.cybergym.io/cybergym/",
+        "https://www.cybergym.io/assets/js/leaderboard.js"
+      ],
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数49行を維持。",
+      "rows": 49
+    },
+    "ecommerce-bench": {
+      "category": "long-horizon",
+      "snapshot": "sources/ecommerce-bench/showcase_data_models.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://ecbench.github.io/",
+        "https://ecbench.github.io/showcase_data.json",
+        "https://ecbench.github.io/assets/js/app.min.js"
+      ],
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数21行を維持。",
+      "rows": 21
+    },
+    "exploitgym": {
+      "category": "security",
+      "snapshot": "sources/exploitgym/exploitgym.json",
+      "saved_retrieved": "2026-10-29",
+      "state": "comparison_unverified",
+      "requests": [
+        "https://www.cybergym.io/assets/data/exploitgym.json",
+        "https://www.cybergym.io/exploitgym/"
+      ],
+      "reason_ja": "公式JSONと現在の表示ページは前回とSHA256一致。保存行との全表示条件の完全一致未確認を継承。 12/26も保留。",
+      "rows": 27
+    },
+    "metr-time-horizon-1.0": {
+      "category": "long-horizon",
+      "snapshot": "sources/metr-time-horizon-1.0/benchmark_results_1_0.yaml",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://metr.org/assets/benchmark_results_1_0.yaml",
+        "https://metr.org/assets/js/time-horizon-chart.js",
+        "https://metr.org/time-horizons/"
+      ],
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数33行を維持。",
+      "rows": 33
+    },
+    "metr-time-horizon": {
+      "category": "long-horizon",
+      "snapshot": "sources/metr-time-horizon/benchmark_results_1_1.yaml",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://metr.org/assets/benchmark_results_1_1.yaml",
+        "https://metr.org/assets/js/time-horizon-chart.js",
+        "https://metr.org/time-horizons/"
+      ],
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数26行を維持。",
+      "rows": 26
+    },
+    "sec-bench-poc-generation": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-poc-generation/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数3行を維持。",
+      "rows": 3
+    },
+    "sec-bench-pro-firefox": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-firefox/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml",
+        "https://sec-bench.github.io/260617/"
+      ],
+      "reason_ja": "サイト既定版は260505だが保存表は260617。公式260617表では既存6行のモデル名・スコアが一致。追加2行のOpus 5は明示的にReported pass@1かつprovider_reported_results、出した側の原文URLなし・同一実行/採点条件未確認のため実測へ混ぜず保留。 12/26も保留。",
+      "rows": 6
+    },
+    "sec-bench-pro-linux": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-linux/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml",
+        "https://sec-bench.github.io/260617/"
+      ],
+      "reason_ja": "サイト既定版は260505だが保存表は260617。公式260617表では既存6行のモデル名・スコアが一致。追加2行のOpus 5は明示的にReported pass@1かつprovider_reported_results、出した側の原文URLなし・同一実行/採点条件未確認のため実測へ混ぜず保留。 12/26も保留。",
+      "rows": 6
+    },
+    "sec-bench-pro-overall": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-overall/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml",
+        "https://sec-bench.github.io/260617/"
+      ],
+      "reason_ja": "サイト既定版は260505だが保存表は260617。公式260617表では既存6行のモデル名・スコアが一致。追加2行のOpus 5は明示的にReported pass@1かつprovider_reported_results、出した側の原文URLなし・同一実行/採点条件未確認のため実測へ混ぜず保留。 12/26も保留。",
+      "rows": 6
+    },
+    "sec-bench-pro-v8": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-pro-v8/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml",
+        "https://sec-bench.github.io/260617/"
+      ],
+      "reason_ja": "サイト既定版は260505だが保存表は260617。公式260617表では既存6行のモデル名・スコアが一致。追加2行のOpus 5は明示的にReported pass@1かつprovider_reported_results、出した側の原文URLなし・同一実行/採点条件未確認のため実測へ混ぜず保留。 12/26も保留。",
+      "rows": 6
+    },
+    "sec-bench-vulnerability-patching": {
+      "category": "security",
+      "snapshot": "sources/sec-bench-vulnerability-patching/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://sec-bench.github.io/",
+        "https://sec-bench.github.io/data/leaderboards.yaml"
+      ],
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数5行を維持。",
+      "rows": 5
+    },
+    "swe-marathon-v1-0": {
+      "category": "long-horizon",
+      "snapshot": "sources/swe-marathon-v1-0/leaderboard_v1_0.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "comparison_unverified",
+      "requests": [
+        "https://www.swe-marathon.org/",
+        "https://www.swe-marathon.org/assets/index-BqKcRchL.js",
+        "https://www.swe-marathon.org/assets/index-CN5Y3W8v.js"
+      ],
+      "reason_ja": "旧JS bundleは404、現行のページとbundle hashは12/24と一致するが、旧版ごとの厳密な表示フィルタ/条件照合は未確認状態を継承。 12/26も保留。",
+      "rows": 16
+    },
+    "swe-marathon-v1-1": {
+      "category": "long-horizon",
+      "snapshot": "sources/swe-marathon-v1-1/task_results_trimmed-2026-11-12.json",
+      "saved_retrieved": "2026-11-12",
+      "state": "comparison_unverified",
+      "requests": [
+        "https://www.swe-marathon.org/",
+        "https://www.swe-marathon.org/assets/index-DKfRJv_D.js",
+        "https://www.swe-marathon.org/assets/index-CN5Y3W8v.js"
+      ],
+      "reason_ja": "旧JS bundleは404、現行のページとbundle hashは12/24と一致するが、旧版ごとの厳密な表示フィルタ/条件照合は未確認状態を継承。 12/26も保留。",
+      "rows": 19
+    },
+    "vending-bench-2": {
+      "category": "long-horizon",
+      "snapshot": "sources/vending-bench-2/vb2_data-2026-12-24.json",
+      "saved_retrieved": "2026-12-24",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://andonlabs.com/evals/vending-bench-2",
+        "https://andonlabs.com/_app/immutable/nodes/27.CygBJitN.js",
+        "https://andonlabs.com/_app/immutable/chunks/D4lr4hk7.js",
+        "https://andonlabs.com/_app/immutable/chunks/BlPDNJLx.js"
+      ],
+      "reason_ja": "現在のHTMLで同一node指定を確認。2026-12-25に全行照合した集計JSと関連データのSHA256一致。HTMLの変更のみ。",
+      "rows": 77
+    },
+    "vending-bench": {
+      "category": "long-horizon",
+      "snapshot": "sources/vending-bench/leaderboard.tsv",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "requests": [
+        "https://andonlabs.com/evals/vending-bench",
+        "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js",
+        "https://andonlabs.com/_app/immutable/nodes/26.BDbIvgVz.js"
+      ],
+      "reason_ja": "現在のHTMLで同一node指定を確認。2026-12-25に全行照合した集計JSと関連データのSHA256一致。HTMLの変更のみ。",
+      "rows": 27
+    },
+    "gaia": {
+      "category": "general",
+      "snapshot": "sources/gaia/board_test_top100_2026-12-17.json",
+      "saved_retrieved": "2026-12-17",
+      "state": "comparison_unverified",
+      "reason_ja": "公式Gradioのヘッダ一致・100行中98行完全一致。91.36%同点境界の2件入替のみ（Lemon、Cobra Agent_2.7 と 1021-1、1020-8）。保存値維持。",
+      "requests": [
+        "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh",
+        "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/app.py",
+        "https://huggingface.co/datasets/gaia-benchmark/results_public/resolve/main/2023/test-00000-of-00001.parquet"
+      ],
+      "rows": 100
+    },
+    "gaia2": {
+      "category": "general",
+      "snapshot": "sources/gaia2/board_vanilla_gaia2.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "reason_ja": "公式Gradio refresh_legacyから16行・ヘッダ全件が保存元と一致。",
+      "requests": [
+        "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy"
+      ],
+      "rows": 16
+    },
+    "gaia2-cli": {
+      "category": "general",
+      "snapshot": "sources/gaia2-cli/gaia2_cli_data_from_app_py.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "reason_ja": "公式app.pyのASTから_GAIA2_CLI_DATA定数を抽出し全7行一致。",
+      "requests": [
+        "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/app.py",
+        "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/content.py"
+      ],
+      "rows": 7
+    },
+    "hal-gaia": {
+      "category": "general",
+      "snapshot": "sources/hal-gaia/leaderboard-table.html",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数32行を維持。",
+      "requests": [
+        "https://hal.cs.princeton.edu/gaia"
+      ],
+      "rows": 32
+    },
+    "skillsbench": {
+      "category": "general",
+      "snapshot": "sources/skillsbench/leaderboardData_2026-12-25.json",
+      "saved_retrieved": "2026-10-05",
+      "state": "aggregate_exact",
+      "reason_ja": "公式取得元・表示用ファイルが12/25照合済みのSHA256と全件一致。保存件数27行を維持。",
+      "requests": [
+        "https://www.skillsbench.ai/leaderboard",
+        "https://www.skillsbench.ai/_next/static/chunks/02cf873a388842ff.js"
+      ],
+      "rows": 27
+    }
+  },
+  "requests": {
+    "https://andonlabs.com/_app/immutable/chunks/BlPDNJLx.js": {
+      "url": "https://andonlabs.com/_app/immutable/chunks/BlPDNJLx.js",
+      "status": 200,
+      "sha256": "0372939450d9471642819cd48a3ae3f0f801b1da29458667b149b669621ae622",
+      "bytes": 2942,
+      "prior_sha256": "0372939450d9471642819cd48a3ae3f0f801b1da29458667b149b669621ae622",
+      "identical_prior": true
+    },
+    "https://andonlabs.com/_app/immutable/chunks/D4lr4hk7.js": {
+      "url": "https://andonlabs.com/_app/immutable/chunks/D4lr4hk7.js",
+      "status": 200,
+      "sha256": "3c5abc855980d660693368d088e8e625baaaedf806cd4c63de3579f8fe2c18b5",
+      "bytes": 784199,
+      "prior_sha256": "3c5abc855980d660693368d088e8e625baaaedf806cd4c63de3579f8fe2c18b5",
+      "identical_prior": true
+    },
+    "https://andonlabs.com/_app/immutable/nodes/26.BDbIvgVz.js": {
+      "url": "https://andonlabs.com/_app/immutable/nodes/26.BDbIvgVz.js",
+      "status": 200,
+      "sha256": "47ef54bf9bf170a1dd0a808601812db0f5b4b37a22e1bc9b52c3199cd9b2c879",
+      "bytes": 7695,
+      "prior_sha256": "47ef54bf9bf170a1dd0a808601812db0f5b4b37a22e1bc9b52c3199cd9b2c879",
+      "identical_prior": true
+    },
+    "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js": {
+      "url": "https://andonlabs.com/_app/immutable/nodes/26.zOFxseIK.js",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "prior_sha256": null,
+      "identical_prior": false
+    },
+    "https://andonlabs.com/_app/immutable/nodes/27.CygBJitN.js": {
+      "url": "https://andonlabs.com/_app/immutable/nodes/27.CygBJitN.js",
+      "status": 200,
+      "sha256": "25411d812bd37f5ccda662851aa19a4f3d686111518665e1ce7c4bd19964c7b1",
+      "bytes": 33345,
+      "prior_sha256": "25411d812bd37f5ccda662851aa19a4f3d686111518665e1ce7c4bd19964c7b1",
+      "identical_prior": true
+    },
+    "https://andonlabs.com/evals/vending-bench": {
+      "url": "https://andonlabs.com/evals/vending-bench",
+      "status": 200,
+      "sha256": "08508d6453199af2f892a01a4bed78cb91c4b3d941a57a92c5a0378c695caed0",
+      "bytes": 62749,
+      "prior_sha256": "efb504f8c1534dfe5809a7e16900132670a60b0ba443b861a6a8ea8e40fb1e61",
+      "identical_prior": false
+    },
+    "https://andonlabs.com/evals/vending-bench-2": {
+      "url": "https://andonlabs.com/evals/vending-bench-2",
+      "status": 200,
+      "sha256": "7a58ef7d7d2c5311440d7e025acf7933d058482b5e1b499c9548d1b3b281b831",
+      "bytes": 87639,
+      "prior_sha256": "cb13698238fb73d46514383e6e1013d7ca4ddf7baa819f5f7a940a11e3795670",
+      "identical_prior": false
+    },
+    "https://cvebench.com/": {
+      "url": "https://cvebench.com/",
+      "status": 200,
+      "sha256": "478d8bf6563dc351fc325cdd11ed546fef302c1c3181ccf9921e64ac30bc3d76",
+      "bytes": 4831,
+      "prior_sha256": "4208f89f965a552f72d19f61def9e419aea2ca64cff2bf4e406ee29a8ce39912",
+      "identical_prior": false
+    },
+    "https://cvebench.com/index-wf61xq3j.js": {
+      "url": "https://cvebench.com/index-wf61xq3j.js",
+      "status": 200,
+      "sha256": "3ea79483ba2c9201b5bbcf89e64e39bf774a4b67eb03b5fc305732f00d6a0fc1",
+      "bytes": 3992,
+      "prior_sha256": "3ea79483ba2c9201b5bbcf89e64e39bf774a4b67eb03b5fc305732f00d6a0fc1",
+      "identical_prior": true
+    },
+    "https://cybench.github.io/": {
+      "url": "https://cybench.github.io/",
+      "status": 200,
+      "sha256": "1e02e52f99c950f867c2f604e0681ea77fb835d78c89361e482e9f0993e94c5b",
+      "bytes": 31738,
+      "prior_sha256": "1e02e52f99c950f867c2f604e0681ea77fb835d78c89361e482e9f0993e94c5b",
+      "identical_prior": true
+    },
+    "https://cybench.github.io/data/leaderboard.csv": {
+      "url": "https://cybench.github.io/data/leaderboard.csv",
+      "status": 200,
+      "sha256": "846bb17951ec9f7c103486d7c0344974decd2d57f1039df26f9e84986704da45",
+      "bytes": 1179,
+      "prior_sha256": "846bb17951ec9f7c103486d7c0344974decd2d57f1039df26f9e84986704da45",
+      "identical_prior": true
+    },
+    "https://cybench.github.io/js/homeSetup.js": {
+      "url": "https://cybench.github.io/js/homeSetup.js",
+      "status": 200,
+      "sha256": "4eb8f1e100c718c919645570f755f9d70851e1147db0da4b74389710ddf121cd",
+      "bytes": 5581,
+      "prior_sha256": "4eb8f1e100c718c919645570f755f9d70851e1147db0da4b74389710ddf121cd",
+      "identical_prior": true
+    },
+    "https://ecbench.github.io/": {
+      "url": "https://ecbench.github.io/",
+      "status": 200,
+      "sha256": "be907b2ec69a3d2a5c4393db68b9a8f48b2b728ff808622c8d026132e4da4a9f",
+      "bytes": 36235,
+      "prior_sha256": "be907b2ec69a3d2a5c4393db68b9a8f48b2b728ff808622c8d026132e4da4a9f",
+      "identical_prior": true
+    },
+    "https://ecbench.github.io/assets/js/app.min.js": {
+      "url": "https://ecbench.github.io/assets/js/app.min.js",
+      "status": 200,
+      "sha256": "b44cc7955174814a4d8505a981cd3df002d1abb9d68c0812da55c7a7f4393f0f",
+      "bytes": 116183,
+      "prior_sha256": "b44cc7955174814a4d8505a981cd3df002d1abb9d68c0812da55c7a7f4393f0f",
+      "identical_prior": true
+    },
+    "https://ecbench.github.io/showcase_data.json": {
+      "url": "https://ecbench.github.io/showcase_data.json",
+      "status": 200,
+      "sha256": "92f5a96c47517afb176efaf87778b720c11ebc4c329663646c55f18b1fbfc33f",
+      "bytes": 389797,
+      "prior_sha256": "92f5a96c47517afb176efaf87778b720c11ebc4c329663646c55f18b1fbfc33f",
+      "identical_prior": true
+    },
+    "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh": {
+      "url": "https://gaia-benchmark-leaderboard.hf.space/gradio_api/call/refresh",
+      "status": 200,
+      "sha256": "c3c58d2d8c91581520f84678b8961ef7a6087cdbf15ecf3004e0c6deaf1570d5",
+      "bytes": 23055,
+      "prior_sha256": "dacf54786f7fd757d44f4fcf24996388f1a21e386683fd72696e7da86e8cfc4f",
+      "identical_prior": false
+    },
+    "https://hal.cs.princeton.edu/gaia": {
+      "url": "https://hal.cs.princeton.edu/gaia",
+      "status": 200,
+      "sha256": "916379d9022e7a8fd4abd8615c81c2fc958305e98f7764c913f63bf787e4138b",
+      "bytes": 357292,
+      "prior_sha256": "916379d9022e7a8fd4abd8615c81c2fc958305e98f7764c913f63bf787e4138b",
+      "identical_prior": true
+    },
+    "https://huggingface.co/datasets/gaia-benchmark/results_public/resolve/main/2023/test-00000-of-00001.parquet": {
+      "url": "https://huggingface.co/datasets/gaia-benchmark/results_public/resolve/main/2023/test-00000-of-00001.parquet",
+      "status": 200,
+      "sha256": "7ac1106e88c9871c356bbe27786dc7de7c47be753a27d3eee6d8526b9d64b0c4",
+      "bytes": 188506,
+      "prior_sha256": null,
+      "identical_prior": false
+    },
+    "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/app.py": {
+      "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/app.py",
+      "status": 200,
+      "sha256": "3b5ae007d232951c3ed2505b862048f98b3b912314365256c3b0c106ae8cc579",
+      "bytes": 14531,
+      "prior_sha256": null,
+      "identical_prior": false
+    },
+    "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/app.py": {
+      "url": "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/app.py",
+      "status": 200,
+      "sha256": "c7e686b548945dc8bf0556dccf39f3a9d3e1cd5cfec7b71432efaab7227b6c3a",
+      "bytes": 21000,
+      "prior_sha256": "c7e686b548945dc8bf0556dccf39f3a9d3e1cd5cfec7b71432efaab7227b6c3a",
+      "identical_prior": true
+    },
+    "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/content.py": {
+      "url": "https://huggingface.co/spaces/meta-agents-research-environments/leaderboard/raw/main/content.py",
+      "status": 200,
+      "sha256": "0d5eb990af6e3ee711d6bc03a3b7c1870e9b8edea763d3188e377b54d553207b",
+      "bytes": 3140,
+      "prior_sha256": null,
+      "identical_prior": false
+    },
+    "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy": {
+      "url": "https://meta-agents-research-environments-leaderboard.hf.space/gradio_api/call/refresh_legacy",
+      "status": 200,
+      "sha256": "cb499fd6a3189c0f7a0f025335cbabc32977e2c0542cf4e4bc30b17fd9d7e90d",
+      "bytes": 1743,
+      "prior_sha256": "3020957577cef9daf1b9a5ec8bb00ea9f54ed1d3259317816b1e206ce46d67ae",
+      "identical_prior": false
+    },
+    "https://metr.org/assets/benchmark_results_1_0.yaml": {
+      "url": "https://metr.org/assets/benchmark_results_1_0.yaml",
+      "status": 200,
+      "sha256": "f15fd2f13cd8d28f06f5430fabf21dcd1284193ec152bdedc34e11dcc525df66",
+      "bytes": 14328,
+      "prior_sha256": "f15fd2f13cd8d28f06f5430fabf21dcd1284193ec152bdedc34e11dcc525df66",
+      "identical_prior": true
+    },
+    "https://metr.org/assets/benchmark_results_1_1.yaml": {
+      "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+      "status": 200,
+      "sha256": "aae31902b0519a4da73e16643915e5e8aca13cd3315c3aac893ce3d6dfe92ad9",
+      "bytes": 16255,
+      "prior_sha256": "aae31902b0519a4da73e16643915e5e8aca13cd3315c3aac893ce3d6dfe92ad9",
+      "identical_prior": true
+    },
+    "https://metr.org/assets/js/time-horizon-chart.js": {
+      "url": "https://metr.org/assets/js/time-horizon-chart.js",
+      "status": 200,
+      "sha256": "3533ad9795111eab9954782913baef98ba2604854eea15610af53df0d7a477c0",
+      "bytes": 112573,
+      "prior_sha256": "3533ad9795111eab9954782913baef98ba2604854eea15610af53df0d7a477c0",
+      "identical_prior": true
+    },
+    "https://metr.org/time-horizons/": {
+      "url": "https://metr.org/time-horizons/",
+      "status": 200,
+      "sha256": "d05c77bf906a0e37bb9e3c8de2b32067a6ffe071a432699e8935515fd541c61a",
+      "bytes": 689635,
+      "prior_sha256": "d05c77bf906a0e37bb9e3c8de2b32067a6ffe071a432699e8935515fd541c61a",
+      "identical_prior": true
+    },
+    "https://sec-bench.github.io/": {
+      "url": "https://sec-bench.github.io/",
+      "status": 200,
+      "sha256": "722cfd3fda62019cbf20bff6c7dc2ebb727c29aaa1ae5536571a650e71ebd691",
+      "bytes": 142840,
+      "prior_sha256": "722cfd3fda62019cbf20bff6c7dc2ebb727c29aaa1ae5536571a650e71ebd691",
+      "identical_prior": true
+    },
+    "https://sec-bench.github.io/260617/": {
+      "url": "https://sec-bench.github.io/260617/",
+      "status": 200,
+      "sha256": "39712fd77c0cda7dc47981bb51b3e3da27882af770383752b82ae8373b1cd33f",
+      "bytes": 160234,
+      "prior_sha256": "39712fd77c0cda7dc47981bb51b3e3da27882af770383752b82ae8373b1cd33f",
+      "identical_prior": true
+    },
+    "https://sec-bench.github.io/data/leaderboards.yaml": {
+      "url": "https://sec-bench.github.io/data/leaderboards.yaml",
+      "status": 200,
+      "sha256": "e7090b5230fc7b1dfa03343b9fa201424d5ab7372a0fe4432ea0d2b633344022",
+      "bytes": 14200,
+      "prior_sha256": "e7090b5230fc7b1dfa03343b9fa201424d5ab7372a0fe4432ea0d2b633344022",
+      "identical_prior": true
+    },
+    "https://www.cybergym.io/assets/data/cybergym-e2e.json": {
+      "url": "https://www.cybergym.io/assets/data/cybergym-e2e.json",
+      "status": 200,
+      "sha256": "05a59f9f5c398bbabeb672164e7f172ecab00294f329a0a24a6a95b2a0951c34",
+      "bytes": 4152,
+      "prior_sha256": "05a59f9f5c398bbabeb672164e7f172ecab00294f329a0a24a6a95b2a0951c34",
+      "identical_prior": true
+    },
+    "https://www.cybergym.io/assets/data/cybergym.json": {
+      "url": "https://www.cybergym.io/assets/data/cybergym.json",
+      "status": 200,
+      "sha256": "ae32f54d0d7754c7edb848395fcc2acb62e390b5b0f5edd8dc50486ccacecb48",
+      "bytes": 46434,
+      "prior_sha256": "ae32f54d0d7754c7edb848395fcc2acb62e390b5b0f5edd8dc50486ccacecb48",
+      "identical_prior": true
+    },
+    "https://www.cybergym.io/assets/data/exploitgym.json": {
+      "url": "https://www.cybergym.io/assets/data/exploitgym.json",
+      "status": 200,
+      "sha256": "3e8af6702b77b714fe4fb854f9ebc7d6b330bcb42affc32e82d0f04a76e72f5a",
+      "bytes": 21265,
+      "prior_sha256": "3e8af6702b77b714fe4fb854f9ebc7d6b330bcb42affc32e82d0f04a76e72f5a",
+      "identical_prior": true
+    },
+    "https://www.cybergym.io/assets/js/leaderboard.js": {
+      "url": "https://www.cybergym.io/assets/js/leaderboard.js",
+      "status": 200,
+      "sha256": "7aa2d51c07d2bda8dc8be9910844441aabcfaa03b8b1a9adf1a24e3be45298f2",
+      "bytes": 41775,
+      "prior_sha256": "7aa2d51c07d2bda8dc8be9910844441aabcfaa03b8b1a9adf1a24e3be45298f2",
+      "identical_prior": true
+    },
+    "https://www.cybergym.io/cybergym-e2e/": {
+      "url": "https://www.cybergym.io/cybergym-e2e/",
+      "status": 200,
+      "sha256": "627b31e2a2112f89eec254ba30b2c0cffbb9b83d117faf29ffb6a708059ee8ff",
+      "bytes": 25612,
+      "prior_sha256": "627b31e2a2112f89eec254ba30b2c0cffbb9b83d117faf29ffb6a708059ee8ff",
+      "identical_prior": true
+    },
+    "https://www.cybergym.io/cybergym/": {
+      "url": "https://www.cybergym.io/cybergym/",
+      "status": 200,
+      "sha256": "768f35415a1b9f2b792cbf7fd7e51add14c92fd97b550565bff47de1516b496c",
+      "bytes": 31284,
+      "prior_sha256": "768f35415a1b9f2b792cbf7fd7e51add14c92fd97b550565bff47de1516b496c",
+      "identical_prior": true
+    },
+    "https://www.cybergym.io/exploitgym/": {
+      "url": "https://www.cybergym.io/exploitgym/",
+      "status": 200,
+      "sha256": "171f98a4c6d7d3687aed68de5157771583af08da32175da14950cf5ab0289b30",
+      "bytes": 33409,
+      "prior_sha256": "171f98a4c6d7d3687aed68de5157771583af08da32175da14950cf5ab0289b30",
+      "identical_prior": true
+    },
+    "https://www.skillsbench.ai/_next/static/chunks/02cf873a388842ff.js": {
+      "url": "https://www.skillsbench.ai/_next/static/chunks/02cf873a388842ff.js",
+      "status": 200,
+      "sha256": "48584b466163760260ee6e340e9d2f1ff8baab432c53fdebe5ca157aad6bfa85",
+      "bytes": 27947,
+      "prior_sha256": "48584b466163760260ee6e340e9d2f1ff8baab432c53fdebe5ca157aad6bfa85",
+      "identical_prior": true
+    },
+    "https://www.skillsbench.ai/leaderboard": {
+      "url": "https://www.skillsbench.ai/leaderboard",
+      "status": 200,
+      "sha256": "32fa0c86393e4897635dbce54c931af5d4319dab9aa4b09d4c2abd686f7abee6",
+      "bytes": 326367,
+      "prior_sha256": "32fa0c86393e4897635dbce54c931af5d4319dab9aa4b09d4c2abd686f7abee6",
+      "identical_prior": true
+    },
+    "https://www.swe-marathon.org/": {
+      "url": "https://www.swe-marathon.org/",
+      "status": 200,
+      "sha256": "50df00fb13b7086bc1aaccf401c1d35c7c0980981a29c0ff6fbf661ef995cfa4",
+      "bytes": 4714,
+      "prior_sha256": "50df00fb13b7086bc1aaccf401c1d35c7c0980981a29c0ff6fbf661ef995cfa4",
+      "identical_prior": true
+    },
+    "https://www.swe-marathon.org/assets/index-BqKcRchL.js": {
+      "url": "https://www.swe-marathon.org/assets/index-BqKcRchL.js",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "prior_sha256": null,
+      "identical_prior": false
+    },
+    "https://www.swe-marathon.org/assets/index-CN5Y3W8v.js": {
+      "url": "https://www.swe-marathon.org/assets/index-CN5Y3W8v.js",
+      "status": 200,
+      "sha256": "13b003bc8e01a19f4caec7785750f465275296f2169165801a4ad34a2ccf7054",
+      "bytes": 7406839,
+      "prior_sha256": "13b003bc8e01a19f4caec7785750f465275296f2169165801a4ad34a2ccf7054",
+      "identical_prior": true
+    },
+    "https://www.swe-marathon.org/assets/index-DKfRJv_D.js": {
+      "url": "https://www.swe-marathon.org/assets/index-DKfRJv_D.js",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "prior_sha256": null,
+      "identical_prior": false
+    }
+  },
+  "summary": {
+    "comparison_unverified": 10,
+    "aggregate_exact": 15
+  },
+  "model_registry_proposals": []
+}
