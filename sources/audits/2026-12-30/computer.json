@@ -1,0 +1,467 @@
+{
+  "tables": {
+    "venusbench-mobile": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json"
+      ],
+      "snapshot": "sources/venusbench-mobile/venusbench-mobile.json",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 11
+    },
+    "osworld-verified": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/osworld_verified_results.xlsx"
+      ],
+      "snapshot": "sources/osworld-verified/osworld_verified_results.sheet.json",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 110
+    },
+    "osworld-self-reported-set-of-mark": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "snapshot": "sources/osworld-self-reported-set-of-mark/self_reported_results.Set-of-Mark.json",
+      "saved_retrieved": "2026-10-05",
+      "held_rows": [],
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 11
+    },
+    "osworld-self-reported-screenshot": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "reason_ja": "公式ワークブックのSHA256が12/29照合済み（12/28に実施）の全8列照合・範囲外行確認済み取得物と完全一致。公式ワークブックのScreenshotシート64行中、保存56行は全8列完全一致。未収録8行は360/361問かつ部分点を含む等、369問Success rate表と比較条件が異なるため保留。既存gapsを維持。",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "snapshot": "sources/osworld-self-reported-screenshot/self_reported_results.Screenshot.json",
+      "saved_retrieved": "2026-10-05",
+      "held_rows": [
+        {
+          "model": "AnyAgent w/ Kimi K3.1 Pro + Qwen3.8-27B (100 steps, 360 tasks, GUI + shell)",
+          "score": 94.9,
+          "details": "Self-reported by AnyAgent. Mean score including partial credit was 341.68/360 (94.9%). Of the 360 tasks, 332 received full credit, 10 received partial credit and 18 scored zero. The team ran each task once on Dec 15, 2026 using OSWorld 5123bfdbbc34b947bcffcff564abc62d0ab7072d, test_nogdrive.json and Docker. The agent used screenshots and shell tools without accessibility tree data. Kimi K3.1 Pro handled reasoning and Qwen3.8-27B handled grounding and safety checks. The team reports using application notes and instructions on OSWorld scoring."
+        },
+        {
+          "model": "openJiuwen w/ Claude Opus 5 (100 steps, 361 tasks)",
+          "score": 93.5,
+          "details": "Self-reported; not independently verified by the OSWorld team. Agent: openJiuwen with Claude Opus 5 (claude-opus-5). Task set: OSWorld-Verified, 361 tasks excluding the 8 Google Drive tasks. Reported score: 93.5% (337.71 / 361), scored using the official OSWorld evaluators. Step limit: 100. OSWorld commit: b138d348256078fa634fc3b73567a7337c793e6b (2026-09-14). Per submitters, their fork adds only agent code and does not modify desktop_env or evaluation_examples. Run dates: 2026-10-26 to 2026-11-04. Link points to the project website; no public technical report or trajectory URL was supplied."
+        },
+        {
+          "model": "Super Powers AI + Gemini Neon (65 steps, 361 tasks, GUI + guest Bash)",
+          "score": 91.6,
+          "details": "Self-reported by Super Powers AI. Mean score including partial credit across 361 tasks in test_nogdrive.json. The date shown is the submission date."
+        },
+        {
+          "model": "NVIDIA NOCA w/ Claude Opus 5.5 (100 steps, 360 tasks, GUI + terminal)",
+          "score": 90.8,
+          "details": "Self-reported by NVIDIA. NVIDIA Open Computer Agent (NOCA), using Claude Opus 5.5. Mean task score 90.8% (326.93/360), including partial credit. Full credit on 317/360 tasks (88.1%). OSWorld 9466ba2, full 360-task no-GDrive manifest, 100-step limit, one counted result per task. Screenshot observations, PyAutoGUI and an in-VM terminal, proxy off. Evaluated Nov 10–11, 2026 UTC."
+        },
+        {
+          "model": "Ouroboros v6.87.0 w/ Claude Opus 5 (100 steps, 361 tasks, GUI + guest shell)",
+          "score": 90.69,
+          "details": "Self-reported by Ouroboros. Mean score including partial credit across all 361 no-Drive tasks on OSWorld 091f5ef. One rollout with screenshot observations. Each step corresponds to one policy turn, which can include multiple actions. The 100 policy turns include the feasibility check. The team developed the prompt with feedback from prior runs. Evaluated Jul 31, 2026 UTC."
+        },
+        {
+          "model": "Ouroboros v6.86.0 w/ Claude Sonnet 4.6 (100 steps, 361 tasks, GUI + guest shell)",
+          "score": 83.27,
+          "details": "Self-reported by Ouroboros. Mean score including partial credit across all 361 no-Drive tasks on OSWorld 091f5ef. The evaluator scored 360 tasks. One unscored task counted as zero. One rollout with screenshot observations. Each step corresponds to one policy turn, which can include multiple actions. The 100 policy turns include the feasibility check. The team developed the prompt with feedback from prior runs. Evaluated Jul 30–31, 2026 UTC."
+        },
+        {
+          "model": "GUI-WEdit-4B (50 steps, 361 tasks, partial credit)",
+          "score": 48.02,
+          "details": "Self-reported. OSWorld 1.0; 361 tasks excluding the 8 Google Drive tasks. Mean task score including partial credit. Maximum 50 steps per task. Run date: 2026-11-27. Base model: GUI-Owl-1.5-4B-Instruct. OSWorld commit: not provided. Development used feedback from public OSWorld tasks; systems frozen for the reported evaluation."
+        },
+        {
+          "model": "GUI-SkillEvo-2B (50 steps, 361 tasks, partial credit)",
+          "score": 45.47,
+          "details": "Self-reported. OSWorld 1.0; 361 tasks excluding the 8 Google Drive tasks. Mean task score including partial credit. Maximum 50 steps per task. Run date: 2026-11-27. Base model: GUI-Owl-1.5-2B-Instruct. OSWorld commit: not provided. Development used feedback from public OSWorld tasks; systems frozen for the reported evaluation. Technical report Table 1: runner max_steps 75; agent max_trajectory_length 50 with a 50-response termination rule."
+        }
+      ],
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 56
+    },
+    "osworld-self-reported-screenshot-a11y-tree": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "reason_ja": "公式ワークブックのSHA256が12/29照合済み（12/28に実施）の全8列照合・範囲外行確認済み取得物と完全一致。公式ワークブックのScreenshot_A11y_treeシート19行中、保存18行は全8列完全一致。未収録1行は360/361問かつ部分点を含む等、369問Success rate表と比較条件が異なるため保留。既存gapsを維持。",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "snapshot": "sources/osworld-self-reported-screenshot-a11y-tree/self_reported_results.Screenshot_A11y_tree.json",
+      "saved_retrieved": "2026-10-05",
+      "held_rows": [
+        {
+          "model": "Kestrel K1 w/ Claude Opus 5.6 (50 steps configured, 360 tasks, GUI + terminal)",
+          "score": 83.84,
+          "details": "Self-reported by Yooz Labs. Mean score including partial credit across all 360 no-Drive tasks on OSWorld ecd798ee4e88. Full credit on 295 tasks (81.94%). One rollout with adaptive thinking, screenshots, the accessibility tree and OCR. Kestrel used the GUI and terminal with no browser API access. Configured for 50 steps. Two tasks logged 51 steps. The median was 10 steps. Evaluated Dec 22, 2026 UTC. Per-task scores are available at https://yooz.live/assets/kestrel/osworld-v1-360-scores.json"
+        }
+      ],
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 18
+    },
+    "osworld-self-reported-a11y-tree": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "snapshot": "sources/osworld-self-reported-a11y-tree/self_reported_results.A11y_tree.json",
+      "saved_retrieved": "2026-10-05",
+      "held_rows": [],
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 15
+    },
+    "osworld-mcp": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-mcp.github.io/"
+      ],
+      "snapshot": "sources/osworld-mcp/leaderboard_table.html",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 22
+    },
+    "osworld-2-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/"
+      ],
+      "snapshot": "sources/osworld-2-public-agents-full-450steps/official-results.json",
+      "saved_retrieved": "2026-10-18",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 1
+    },
+    "osworld-2-offline-500steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json"
+      ],
+      "snapshot": "sources/osworld-2-offline-500steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 11
+    },
+    "osworld-2-full-500steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "snapshot": "sources/osworld-2-full-500steps/official-results_2026-12-25.json",
+      "saved_retrieved": "2026-12-25",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 17
+    },
+    "osworld-2-full-300steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json"
+      ],
+      "snapshot": "sources/osworld-2-full-300steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 7
+    },
+    "osworld-2-full-150steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json"
+      ],
+      "snapshot": "sources/osworld-2-full-150steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 6
+    },
+    "osworld-2-1-public-agents-full-500steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。 108問・500 stepsの既存4行、原CSV SHA256と公式JS/HTMLも一致。Neonは103問・stepBudget未知のため従前どおり範囲外（既存gap）。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1",
+        "https://raw.githubusercontent.com/StartupBros-com/osworld-agent/8b8002bf61c2ca79403d0269481b63d39ed98a90/results/2026-12-26/per_task.csv"
+      ],
+      "snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results_2026-12-28.json",
+      "saved_retrieved": "2026-12-28",
+      "new_snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results_2026-12-28.json",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 4
+    },
+    "osworld-2-1-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/"
+      ],
+      "snapshot": "sources/osworld-2-1-public-agents-full-450steps/official-results.json",
+      "saved_retrieved": "2026-10-18",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 1
+    },
+    "osworld-2-1-offline-500steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json"
+      ],
+      "snapshot": "sources/osworld-2-1-offline-500steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 5
+    },
+    "osworld-2-1-full-500steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/"
+      ],
+      "snapshot": "sources/osworld-2-1-full-500steps/official-results.json",
+      "saved_retrieved": "2026-10-29",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 7
+    },
+    "osuniverse": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://agentsea.github.io/osuniverse/"
+      ],
+      "snapshot": "sources/osuniverse/agent_performance_table.html",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 8
+    },
+    "mobileworld": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "公式leaderboard JSON全バイトが12/29と一致。ColorGUI-27Bの公式モデルAPIも照合し、保存snapshotとの差分はdownloads/likesのみ。モデルID、版、ライセンス、重みファイル一覧は不変。保存値維持。",
+      "requests": [
+        "https://tongyi-mai.github.io/MobileWorld/leaderboard.json",
+        "https://huggingface.co/api/models/MadeAgents/ColorGUI-27B"
+      ],
+      "snapshot": "sources/mobileworld/leaderboard_2026-12-23.json",
+      "saved_retrieved": "2026-12-23",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 45
+    },
+    "macagentbench": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://jetastra.github.io/MacAgentBench/data/models/index.json"
+      ],
+      "snapshot": "sources/macagentbench/index.json",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 30
+    },
+    "cua-bench-eda-kicad": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "公式HTML全体は前日と変化したが、表全66セルの正規化テキストとリンクは保存snapshotと完全一致。25問・200ステップ条件と脚注、実行方法注記を確認。保存値を維持。",
+      "requests": [
+        "https://cua.ai/cuabench/leaderboard"
+      ],
+      "snapshot": "sources/cua-bench-eda-kicad/leaderboard_table.html",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 10
+    },
+    "androidworld": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=0"
+      ],
+      "snapshot": "sources/androidworld/androidworld_gid0_2026-12-24.csv",
+      "saved_retrieved": "2026-12-24",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 49
+    },
+    "androidworld-mobileminiwob": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "12/29に照合済みで12/28の全比較・更新に遡れる公式一次データと取得バイトSHA256完全一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=1078963525"
+      ],
+      "snapshot": "sources/androidworld-mobileminiwob/androidworld_gid1078963525.csv",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2026-12-29 audit, chain to 2026-12-28 full scope verification",
+      "rows": 4
+    }
+  },
+  "requests": {
+    "https://tongyi-mai.github.io/MobileWorld/leaderboard.json": {
+      "status": 200,
+      "sha256": "94d7fae4f408d48666aa1f20c6372fd35c31bac1d1a6c80e25c8947322383f2e",
+      "bytes": 22370,
+      "error": null,
+      "previous_sha256": "94d7fae4f408d48666aa1f20c6372fd35c31bac1d1a6c80e25c8947322383f2e",
+      "final_url": "https://tongyi-mai.github.io/MobileWorld/leaderboard.json"
+    },
+    "https://osworld-v2.xlang.ai/": {
+      "status": 200,
+      "sha256": "67ff99d548c4519591b61d950f294ab349337372d15df1d5814253b08b1dddb0",
+      "bytes": 88334,
+      "error": null,
+      "previous_sha256": "67ff99d548c4519591b61d950f294ab349337372d15df1d5814253b08b1dddb0",
+      "final_url": "https://osworld-v2.xlang.ai/"
+    },
+    "https://jetastra.github.io/MacAgentBench/data/models/index.json": {
+      "status": 200,
+      "sha256": "20d9e2f8ede68266a3e60f2f20c4ff5644a4bb06bd9a46af8688413c7b3ca9e0",
+      "bytes": 8538,
+      "error": null,
+      "previous_sha256": "20d9e2f8ede68266a3e60f2f20c4ff5644a4bb06bd9a46af8688413c7b3ca9e0",
+      "final_url": "https://jetastra.github.io/MacAgentBench/data/models/index.json"
+    },
+    "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json": {
+      "status": 200,
+      "sha256": "078ec9962b1ff73db9836f8f24ecf90cfd85598336219a41e660e4d0082cf9de",
+      "bytes": 10426,
+      "error": null,
+      "previous_sha256": "078ec9962b1ff73db9836f8f24ecf90cfd85598336219a41e660e4d0082cf9de",
+      "final_url": "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json"
+    },
+    "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1": {
+      "status": 200,
+      "sha256": "e1b60240db1617c0ca4b20434888c337bb6233c2181f5268a05f84f1a9b69a6f",
+      "bytes": 18832,
+      "error": null,
+      "previous_sha256": "e1b60240db1617c0ca4b20434888c337bb6233c2181f5268a05f84f1a9b69a6f",
+      "final_url": "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+    },
+    "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx": {
+      "status": 200,
+      "sha256": "359b9b01b927d95c511be6af61078b6cfc5a605836152a759538c042c39e6245",
+      "bytes": 27012,
+      "error": null,
+      "previous_sha256": "359b9b01b927d95c511be6af61078b6cfc5a605836152a759538c042c39e6245",
+      "final_url": "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+    },
+    "https://cua.ai/cuabench/leaderboard": {
+      "status": 200,
+      "sha256": "a3f85aafb9dd3b17cb28f2d9b88488281a86b67100c4bf3275e992e81a3e0f29",
+      "bytes": 50720,
+      "error": null,
+      "previous_sha256": "911d46384f05e43d94187ccfb22f0307cd39ccdc6a7282f43b7be2c610342487",
+      "final_url": "https://cua.ai/cuabench/leaderboard",
+      "comparison": "Normalized text and all hrefs of 66 cells match saved snapshot exactly; 25 tasks and 200-step budget, two footnotes checked."
+    },
+    "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10": {
+      "status": 200,
+      "sha256": "501acd511408116014f11c1fe27ead01e57efebc19dbfbf598a6e7e91c4b0088",
+      "bytes": 25612,
+      "error": null,
+      "previous_sha256": "501acd511408116014f11c1fe27ead01e57efebc19dbfbf598a6e7e91c4b0088",
+      "final_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10"
+    },
+    "https://agentsea.github.io/osuniverse/": {
+      "status": 200,
+      "sha256": "15a1befde1c86308d65975b01495d0718e2598589994e8ffc83e585c1f0922b3",
+      "bytes": 22800,
+      "error": null,
+      "previous_sha256": "15a1befde1c86308d65975b01495d0718e2598589994e8ffc83e585c1f0922b3",
+      "final_url": "https://agentsea.github.io/osuniverse/"
+    },
+    "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=0": {
+      "status": 200,
+      "sha256": "fd98cdc12e97b61957439a3f769666d290377de88319029b56d138444e88198f",
+      "bytes": 9428,
+      "error": null,
+      "previous_sha256": "fd98cdc12e97b61957439a3f769666d290377de88319029b56d138444e88198f",
+      "final_url": "https://doc-04-10-sheets.googleusercontent.com/export/2plit517she982ovllbgk7mlc8/ic5a4nfckj9sd5gfhmmi96ovio/1798591535000/106503711661754615063/*/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo?format=csv&gid=0"
+    },
+    "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=1078963525": {
+      "status": 200,
+      "sha256": "d022affe1a8ec99cfc940bf645e85a089b2aa3afc123d59dafc3d8fa021c0b22",
+      "bytes": 457,
+      "error": null,
+      "previous_sha256": "d022affe1a8ec99cfc940bf645e85a089b2aa3afc123d59dafc3d8fa021c0b22",
+      "final_url": "https://doc-04-10-sheets.googleusercontent.com/export/2plit517she982ovllbgk7mlc8/ic5a4nfckj9sd5gfhmmi96ovio/1798591535000/106503711661754615063/*/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo?format=csv&gid=1078963525"
+    },
+    "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json": {
+      "status": 200,
+      "sha256": "501acd511408116014f11c1fe27ead01e57efebc19dbfbf598a6e7e91c4b0088",
+      "bytes": 25612,
+      "error": null,
+      "previous_sha256": "501acd511408116014f11c1fe27ead01e57efebc19dbfbf598a6e7e91c4b0088",
+      "final_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json"
+    },
+    "https://osworld-mcp.github.io/": {
+      "status": 200,
+      "sha256": "181cb1fa9d2c373fec67db088dfd380b52d4d323fa9cc380cc44b15e4ceaa4b4",
+      "bytes": 42986,
+      "error": null,
+      "previous_sha256": "181cb1fa9d2c373fec67db088dfd380b52d4d323fa9cc380cc44b15e4ceaa4b4",
+      "final_url": "https://osworld-mcp.github.io/"
+    },
+    "https://osworld-v1.xlang.ai/static/data/osworld_verified_results.xlsx": {
+      "status": 200,
+      "sha256": "cf6b4b67eed566ddcd5a8b7ad2d89013157978dad0eea76ea12d2377471efc09",
+      "bytes": 113066,
+      "error": null,
+      "previous_sha256": "cf6b4b67eed566ddcd5a8b7ad2d89013157978dad0eea76ea12d2377471efc09",
+      "final_url": "https://osworld-v1.xlang.ai/static/data/osworld_verified_results.xlsx"
+    },
+    "https://raw.githubusercontent.com/StartupBros-com/osworld-agent/8b8002bf61c2ca79403d0269481b63d39ed98a90/results/2026-12-26/per_task.csv": {
+      "status": 200,
+      "sha256": "2df2840e0c2b37e1844fe249319308d7d6752b1e8791749e59ba21f3883ba01b",
+      "bytes": 2595,
+      "error": null,
+      "previous_sha256": "2df2840e0c2b37e1844fe249319308d7d6752b1e8791749e59ba21f3883ba01b",
+      "final_url": "https://raw.githubusercontent.com/StartupBros-com/osworld-agent/8b8002bf61c2ca79403d0269481b63d39ed98a90/results/2026-12-26/per_task.csv"
+    },
+    "https://huggingface.co/api/models/MadeAgents/ColorGUI-27B": {
+      "status": 200,
+      "sha256": "6d64cb8f5391b89d87020181927c8a7cbe8bf58fbdf1cca41463c2c849cb36ed",
+      "bytes": 11099,
+      "error": null,
+      "previous_sha256": "505c1da93e973ea3978067c98ef5b0a34984bd54fd51e67840ef950b219dfd0d",
+      "final_url": "https://huggingface.co/api/models/MadeAgents/ColorGUI-27B",
+      "comparison": "All fields except downloads and likes equal to 2026-12-23 saved model API data."
+    }
+  },
+  "checked": "2026-12-30",
+  "checked_at_utc": "2026-12-30T00:46:13.659374+00:00",
+  "base": "8c404923de1570f05fdfc696e1b9febea9c9e861",
+  "summary": {
+    "aggregate_exact": 20,
+    "comparison_unverified": 2
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-30",
+  "status": "admitted_trace_cohort",
+  "source_commit": "698dc9987e48dd00a5133059af5bd71fa1153fbc",
+  "source_readme_en_sha256": "b0bb81c39d2ac43c8537043fdac1d7256076d125246f20f1ac449f00139fb040",
+  "source_readme_zh_sha256": "ba83e7e8fb2273afa33098af8272e900f7733842cdeaf34521d68f910f2c0962",
+  "trace_release": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04",
+  "trace_sha256": "9c9f74e491bfb7e30189c6803fbf510118e88c97a10b45122236edbda6c88e3c",
+  "trace_bytes": 90842153,
+  "summary_sha256": "bd43fbbab5ffdc17ae8b73acbfebb9df48f6b73a4a87ea6e5d3a6a895ff7c80b",
+  "archive_leaderboard_sha256": "73e58f4672fc1902a7a14fe0ec54814b1da2f0a9726354061aa7e58a84203e1e",
+  "trace_files_checked": 1380,
+  "source_tables_rows_each": 27,
+  "admitted": 20,
+  "held": [
+    "Coze 2.2 Turbo",
+    "DeepSeek V4.1 Flash 1214 (high)",
+    "DeepSeek V4.1 Flash 1214 (max)",
+    "Doubao Seed 2.2 Turbo",
+    "Gemini 4 Hydrogen",
+    "Gemini 4 Neon",
+    "Qwen4-35B-A3B"
+  ],
+  "identity_unresolved": [
+    "MiniMax-M4: exact model endpoint not listed; published OpenCode harness verified, no model_ids"
+  ],
+  "note": "Trace archive SHA and archive CRC validated; all 1,380 trajectory results and score pass flags equal summary CSV. Both current README languages and archive leaderboard agree for 20 configurations. Historical tag README differs for 4 configurations; archive actual flags agree with current, not old tag README. No new runs or independent scoring. Exact endpoints and simulator/judge versions vary. Only judgment-aware column admitted, outcome metrics kept in score_extra. Publisher-reported time, approximate output tokens, estimated CNY per round are included as separately labeled secondary values; no USD conversion or real billing inferred.",
+  "rows": [
+    {
+      "label": "GPT-6.2 Astra",
+      "harness": "codex 0.167.0-alpha.3.2",
+      "harness_model_id": "gpt-6.2-astra",
+      "dir": "gpt-6.2-astra",
+      "outcome_pass3": 21,
+      "outcome_pass_at3": 23,
+      "judged_pass3": 21,
+      "judged_pass_at3": 23,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Claude Fable 5.2",
+      "harness": "claude-code 2.1.296",
+      "harness_model_id": "claude-fable-5-2",
+      "dir": "claude-fable",
+      "outcome_pass3": 21,
+      "outcome_pass_at3": 23,
+      "judged_pass3": 19,
+      "judged_pass_at3": 22,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "GPT-6.2 Sol",
+      "harness": "codex 0.167.0-alpha.3.2",
+      "harness_model_id": "gpt-6.2-sol",
+      "dir": "gpt-6.2-sol",
+      "outcome_pass3": 19,
+      "outcome_pass_at3": 23,
+      "judged_pass3": 18,
+      "judged_pass_at3": 23,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "MiniMax-M4",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": null,
+      "dir": "minimax-m4",
+      "outcome_pass3": 18,
+      "outcome_pass_at3": 22,
+      "judged_pass3": 12,
+      "judged_pass_at3": 19,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Muse Wonder 1.0 (max)",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "opencode/muse-wonder-1.0#max",
+      "dir": "muse-wonder-1.0-max",
+      "outcome_pass3": 17,
+      "outcome_pass_at3": 21,
+      "judged_pass3": 14,
+      "judged_pass_at3": 20,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Claude Opus 5.5",
+      "harness": "claude-code 2.1.296",
+      "harness_model_id": "claude-opus-5-5",
+      "dir": "claude-opus",
+      "outcome_pass3": 15,
+      "outcome_pass_at3": 22,
+      "judged_pass3": 12,
+      "judged_pass_at3": 22,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "GPT-6.1 Terra",
+      "harness": "codex 0.167.0-alpha.3.2",
+      "harness_model_id": "gpt-6.1-terra",
+      "dir": "gpt-6.1-terra",
+      "outcome_pass3": 15,
+      "outcome_pass_at3": 19,
+      "judged_pass3": 14,
+      "judged_pass_at3": 19,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "GLM-5.4",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "zhipuai-coding-plan/glm-5.4",
+      "dir": "glm-5.4",
+      "outcome_pass3": 16,
+      "outcome_pass_at3": 19,
+      "judged_pass3": 10,
+      "judged_pass_at3": 18,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Hy4",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "tencent-tokenhub/hy4",
+      "dir": "hy4",
+      "outcome_pass3": 12,
+      "outcome_pass_at3": 19,
+      "judged_pass3": 10,
+      "judged_pass_at3": 19,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Kimi K3.1 Pro",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "tencent-tokenhub/kimi-k3.1-pro",
+      "dir": "kimi-k3.1-pro",
+      "outcome_pass3": 12,
+      "outcome_pass_at3": 18,
+      "judged_pass3": 10,
+      "judged_pass_at3": 18,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Qwen4 Max",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "opencode-go/qwen4-max#xhigh",
+      "dir": "qwen4-max-xhigh",
+      "outcome_pass3": 14,
+      "outcome_pass_at3": 20,
+      "judged_pass3": 8,
+      "judged_pass_at3": 17,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "DeepSeek V4.1 Flash (max)",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "deepseek/deepseek-flash#max",
+      "dir": "deepseek-flash-max",
+      "outcome_pass3": 11,
+      "outcome_pass_at3": 22,
+      "judged_pass3": 9,
+      "judged_pass_at3": 18,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "DeepSeek V4.1 Flash (high)",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "deepseek/deepseek-flash#high",
+      "dir": "deepseek-flash-high",
+      "outcome_pass3": 11,
+      "outcome_pass_at3": 20,
+      "judged_pass3": 6,
+      "judged_pass_at3": 18,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Muse Ember 1.0 (max)",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "opencode/muse-ember-1.0#max",
+      "dir": "muse-ember-1.0-max",
+      "outcome_pass3": 11,
+      "outcome_pass_at3": 19,
+      "judged_pass3": 9,
+      "judged_pass_at3": 17,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Hy4 flash",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "tencent-tokenhub/hy4-flash",
+      "dir": "hy4-flash",
+      "outcome_pass3": 9,
+      "outcome_pass_at3": 20,
+      "judged_pass3": 7,
+      "judged_pass_at3": 18,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Muse Spark 1.3 (xhigh)",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "opencode/muse-spark-1.3#xhigh",
+      "dir": "muse-spark-1.3-xhigh",
+      "outcome_pass3": 8,
+      "outcome_pass_at3": 16,
+      "judged_pass3": 7,
+      "judged_pass_at3": 15,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Doubao Seed Evolving",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "volcengine/doubao-seed-evolving",
+      "dir": "doubao-seed-evolving",
+      "outcome_pass3": 8,
+      "outcome_pass_at3": 15,
+      "judged_pass3": 7,
+      "judged_pass_at3": 14,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Claude Haiku 5.5",
+      "harness": "claude-code 2.1.296",
+      "harness_model_id": "claude-haiku-5-5",
+      "dir": "claude-haiku",
+      "outcome_pass3": 6,
+      "outcome_pass_at3": 15,
+      "judged_pass3": 5,
+      "judged_pass_at3": 14,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "GLM-5.3 Flash",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "tencent-tokenhub/glm-5.3-flash",
+      "dir": "glm-5.3-flash",
+      "outcome_pass3": 6,
+      "outcome_pass_at3": 13,
+      "judged_pass3": 4,
+      "judged_pass_at3": 13,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    },
+    {
+      "label": "Doubao Seed 2.1 Lite",
+      "harness": "opencode 2.3.2",
+      "harness_model_id": "volcengine/doubao-seed-2-1-lite-260915",
+      "dir": "doubao-seed-2.1-lite",
+      "outcome_pass3": 5,
+      "outcome_pass_at3": 5,
+      "judged_pass3": 4,
+      "judged_pass_at3": 5,
+      "tasks": 23,
+      "runs_per_task": 3,
+      "all_match_readmes": true
+    }
+  ],
+  "held_published_counts": {
+    "Coze 2.2 Turbo": {
+      "outcome_counts": [
+        18,
+        20
+      ],
+      "judged_counts": [
+        14,
+        18
+      ]
+    },
+    "DeepSeek V4.1 Flash 1214 (high)": {
+      "outcome_counts": [
+        14,
+        20
+      ],
+      "judged_counts": [
+        13,
+        19
+      ]
+    },
+    "DeepSeek V4.1 Flash 1214 (max)": {
+      "outcome_counts": [
+        19,
+        21
+      ],
+      "judged_counts": [
+        16,
+        21
+      ]
+    },
+    "Doubao Seed 2.2 Turbo": {
+      "outcome_counts": [
+        10,
+        21
+      ],
+      "judged_counts": [
+        7,
+        19
+      ]
+    },
+    "Gemini 4 Hydrogen": {
+      "outcome_counts": [
+        20,
+        21
+      ],
+      "judged_counts": [
+        18,
+        20
+      ]
+    },
+    "Gemini 4 Neon": {
+      "outcome_counts": [
+        20,
+        21
+      ],
+      "judged_counts": [
+        19,
+        21
+      ]
+    },
+    "Qwen4-35B-A3B": {
+      "outcome_counts": [
+        6,
+        16
+      ],
+      "judged_counts": [
+        5,
+        15
+      ]
+    }
+  },
+  "summary_csv_saved_sha256": "a1b6246c2c4afd3989181b49fc6912ef668c922a8178e030ac018ffbaeaa421a",
+  "summary_csv_normalization": "CRLF to LF only; original reconstructed by replacing LF with CRLF; original digest in summary_sha256"
+}
