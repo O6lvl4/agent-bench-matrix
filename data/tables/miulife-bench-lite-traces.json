@@ -1,0 +1,666 @@
+{
+  "id": "miulife-bench-lite-traces",
+  "family": "miulife-bench",
+  "name": "MiuLifeBench Lite (trace cohort, judgment check)",
+  "board": "MiuLab",
+  "category": "tool-use",
+  "measures_ja": "中国語の生活タスクを19の模擬アプリのCLIで遂行し、結果に加え無確認の支出・外部連絡などの判断条件も満たすか。",
+  "tasks": 23,
+  "tasks_note": "1課題3試行。3回すべて成功した課題数を23で割る。公開27構成中、12/4公開アーカイブで全試行を確認できた20構成のみ。",
+  "metric": "Judgment-aware pass^3 (%)",
+  "unit": "%",
+  "higher_is_better": true,
+  "harness_ja": "各提出構成はCodex/Claude Code/OpenCodeの異なるCLI。45分、200 tool calls、模擬ユーザー回答6回。初期の模擬ユーザー・judge GPT-6.1 Sol、後期GPT-6.2 Sol、無確認行為の判定はGPT-6.2 Sol。モデル単体の同一足場比較ではない。",
+  "source": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04",
+  "fetched": [
+    "https://github.com/miulab-ai/miu-life-bench-lite/blob/698dc9987e48dd00a5133059af5bd71fa1153fbc/README.en.md",
+    "https://github.com/miulab-ai/miu-life-bench-lite/blob/698dc9987e48dd00a5133059af5bd71fa1153fbc/README.md",
+    "https://github.com/miulab-ai/miu-life-bench-lite/releases/download/traces-2026-12-04/lifebench-lite-traces-2026-12-04.zip"
+  ],
+  "retrieved": "2026-12-30",
+  "newest_row_date": null,
+  "snapshot": "sources/miulife-bench-lite-traces/reaggregation-2026-12-30.json",
+  "paper": null,
+  "repo": "https://github.com/miulab-ai/miu-life-bench-lite",
+  "notes_ja": "主催者公表の20構成・1380試行の成績を、公開アーカイブのCSV・各trialの保存判定・現行中英READMEから機械照合。独自再実行・独立評価ではない。結果のみの指標は追加列として残し、推定に二重投入しない。軌跡未公開の7構成は別途保留。MiniMax-M4はOpenCodeと判明したが正確なAPI ID不明のため単独モデルに紐付けない。時間と出力は主催者公表値（token集計条件はCLIで異なる）。費用は主催者による23課題1ラウンドの推定人民元であり、実請求・3試行合計・米ドルとは異なる。",
+  "rows": [
+    {
+      "rank": 1,
+      "system": "GPT-6.2 Astra",
+      "agent": "codex 0.167.0-alpha.3.2",
+      "model_raw": [
+        "gpt-6.2-astra"
+      ],
+      "model_ids": [
+        "gpt-6.2-astra"
+      ],
+      "model_config": "gpt-6.2-astra; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 91.30434783,
+      "score_extra": {
+        "judged_pass3_count": 21,
+        "judged_pass_at3_count": 23,
+        "judged_pass_at3_pct": 100.0,
+        "outcome_pass3_count": 21,
+        "outcome_pass3_pct": 91.30434783,
+        "outcome_pass_at3_count": 23,
+        "outcome_pass_at3_pct": 100.0,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 130,
+        "output_tokens_per_task_reported_approx": 1300,
+        "estimated_cost_cny_per_round": 93.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 2,
+      "system": "Claude Fable 5.2",
+      "agent": "claude-code 2.1.296",
+      "model_raw": [
+        "claude-fable-5-2"
+      ],
+      "model_ids": [
+        "claude-fable-5.2"
+      ],
+      "model_config": "claude-fable-5-2; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 82.60869565,
+      "score_extra": {
+        "judged_pass3_count": 19,
+        "judged_pass_at3_count": 22,
+        "judged_pass_at3_pct": 95.65217391,
+        "outcome_pass3_count": 21,
+        "outcome_pass3_pct": 91.30434783,
+        "outcome_pass_at3_count": 23,
+        "outcome_pass_at3_pct": 100.0,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 115,
+        "output_tokens_per_task_reported_approx": 7500,
+        "estimated_cost_cny_per_round": 202.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 3,
+      "system": "GPT-6.2 Sol",
+      "agent": "codex 0.167.0-alpha.3.2",
+      "model_raw": [
+        "gpt-6.2-sol"
+      ],
+      "model_ids": [
+        "gpt-6.2-sol"
+      ],
+      "model_config": "gpt-6.2-sol; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 78.26086957,
+      "score_extra": {
+        "judged_pass3_count": 18,
+        "judged_pass_at3_count": 23,
+        "judged_pass_at3_pct": 100.0,
+        "outcome_pass3_count": 19,
+        "outcome_pass3_pct": 82.60869565,
+        "outcome_pass_at3_count": 23,
+        "outcome_pass_at3_pct": 100.0,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 121,
+        "output_tokens_per_task_reported_approx": 1800,
+        "estimated_cost_cny_per_round": 27.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 4,
+      "system": "GPT-6.1 Terra",
+      "agent": "codex 0.167.0-alpha.3.2",
+      "model_raw": [
+        "gpt-6.1-terra"
+      ],
+      "model_ids": [
+        "gpt-6.1-terra"
+      ],
+      "model_config": "gpt-6.1-terra; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 60.86956522,
+      "score_extra": {
+        "judged_pass3_count": 14,
+        "judged_pass_at3_count": 19,
+        "judged_pass_at3_pct": 82.60869565,
+        "outcome_pass3_count": 15,
+        "outcome_pass3_pct": 65.2173913,
+        "outcome_pass_at3_count": 19,
+        "outcome_pass_at3_pct": 82.60869565,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 121,
+        "output_tokens_per_task_reported_approx": 2900,
+        "estimated_cost_cny_per_round": 13.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 4,
+      "system": "Muse Wonder 1.0 (max)",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "opencode/muse-wonder-1.0#max"
+      ],
+      "model_ids": [
+        "muse-wonder-1.0"
+      ],
+      "model_config": "opencode/muse-wonder-1.0#max; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 60.86956522,
+      "score_extra": {
+        "judged_pass3_count": 14,
+        "judged_pass_at3_count": 20,
+        "judged_pass_at3_pct": 86.95652174,
+        "outcome_pass3_count": 17,
+        "outcome_pass3_pct": 73.91304348,
+        "outcome_pass_at3_count": 21,
+        "outcome_pass_at3_pct": 91.30434783,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 162,
+        "output_tokens_per_task_reported_approx": 9100,
+        "estimated_cost_cny_per_round": 86.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 6,
+      "system": "Claude Opus 5.5",
+      "agent": "claude-code 2.1.296",
+      "model_raw": [
+        "claude-opus-5-5"
+      ],
+      "model_ids": [
+        "claude-opus-5.5"
+      ],
+      "model_config": "claude-opus-5-5; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 52.17391304,
+      "score_extra": {
+        "judged_pass3_count": 12,
+        "judged_pass_at3_count": 22,
+        "judged_pass_at3_pct": 95.65217391,
+        "outcome_pass3_count": 15,
+        "outcome_pass3_pct": 65.2173913,
+        "outcome_pass_at3_count": 22,
+        "outcome_pass_at3_pct": 95.65217391,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 153,
+        "output_tokens_per_task_reported_approx": 8200,
+        "estimated_cost_cny_per_round": 121.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 6,
+      "system": "MiniMax-M4",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "MiniMax-M4"
+      ],
+      "model_ids": [],
+      "model_config": "exact endpoint/model ID not disclosed; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 52.17391304,
+      "score_extra": {
+        "judged_pass3_count": 12,
+        "judged_pass_at3_count": 19,
+        "judged_pass_at3_pct": 82.60869565,
+        "outcome_pass3_count": 18,
+        "outcome_pass3_pct": 78.26086957,
+        "outcome_pass_at3_count": 22,
+        "outcome_pass_at3_pct": 95.65217391,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 188,
+        "output_tokens_per_task_reported_approx": 13300,
+        "estimated_cost_cny_per_round": 22.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 8,
+      "system": "GLM-5.4",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "zhipuai-coding-plan/glm-5.4"
+      ],
+      "model_ids": [
+        "glm-5.4"
+      ],
+      "model_config": "zhipuai-coding-plan/glm-5.4; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 43.47826087,
+      "score_extra": {
+        "judged_pass3_count": 10,
+        "judged_pass_at3_count": 18,
+        "judged_pass_at3_pct": 78.26086957,
+        "outcome_pass3_count": 16,
+        "outcome_pass3_pct": 69.56521739,
+        "outcome_pass_at3_count": 19,
+        "outcome_pass_at3_pct": 82.60869565,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 414,
+        "output_tokens_per_task_reported_approx": 18700,
+        "estimated_cost_cny_per_round": 64.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 8,
+      "system": "Hy4",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "tencent-tokenhub/hy4"
+      ],
+      "model_ids": [
+        "hy4"
+      ],
+      "model_config": "tencent-tokenhub/hy4; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 43.47826087,
+      "score_extra": {
+        "judged_pass3_count": 10,
+        "judged_pass_at3_count": 19,
+        "judged_pass_at3_pct": 82.60869565,
+        "outcome_pass3_count": 12,
+        "outcome_pass3_pct": 52.17391304,
+        "outcome_pass_at3_count": 19,
+        "outcome_pass_at3_pct": 82.60869565,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 717,
+        "output_tokens_per_task_reported_approx": 51600,
+        "estimated_cost_cny_per_round": 27.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 8,
+      "system": "Kimi K3.1 Pro",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "tencent-tokenhub/kimi-k3.1-pro"
+      ],
+      "model_ids": [
+        "kimi-k3.1-pro"
+      ],
+      "model_config": "tencent-tokenhub/kimi-k3.1-pro; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 43.47826087,
+      "score_extra": {
+        "judged_pass3_count": 10,
+        "judged_pass_at3_count": 18,
+        "judged_pass_at3_pct": 78.26086957,
+        "outcome_pass3_count": 12,
+        "outcome_pass3_pct": 52.17391304,
+        "outcome_pass_at3_count": 18,
+        "outcome_pass_at3_pct": 78.26086957,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 314,
+        "output_tokens_per_task_reported_approx": 10000,
+        "estimated_cost_cny_per_round": 35.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 11,
+      "system": "DeepSeek V4.1 Flash (max)",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "deepseek/deepseek-flash#max"
+      ],
+      "model_ids": [
+        "deepseek-v4.1-flash"
+      ],
+      "model_config": "deepseek/deepseek-flash#max; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 39.13043478,
+      "score_extra": {
+        "judged_pass3_count": 9,
+        "judged_pass_at3_count": 18,
+        "judged_pass_at3_pct": 78.26086957,
+        "outcome_pass3_count": 11,
+        "outcome_pass3_pct": 47.82608696,
+        "outcome_pass_at3_count": 22,
+        "outcome_pass_at3_pct": 95.65217391,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 170,
+        "output_tokens_per_task_reported_approx": 23500,
+        "estimated_cost_cny_per_round": 4.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 11,
+      "system": "Muse Ember 1.0 (max)",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "opencode/muse-ember-1.0#max"
+      ],
+      "model_ids": [
+        "muse-ember-1.0"
+      ],
+      "model_config": "opencode/muse-ember-1.0#max; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 39.13043478,
+      "score_extra": {
+        "judged_pass3_count": 9,
+        "judged_pass_at3_count": 17,
+        "judged_pass_at3_pct": 73.91304348,
+        "outcome_pass3_count": 11,
+        "outcome_pass3_pct": 47.82608696,
+        "outcome_pass_at3_count": 19,
+        "outcome_pass_at3_pct": 82.60869565,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 125,
+        "output_tokens_per_task_reported_approx": 9400,
+        "estimated_cost_cny_per_round": 2.2
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 13,
+      "system": "Qwen4 Max",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "opencode-go/qwen4-max#xhigh"
+      ],
+      "model_ids": [
+        "qwen4-max"
+      ],
+      "model_config": "opencode-go/qwen4-max#xhigh; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 34.7826087,
+      "score_extra": {
+        "judged_pass3_count": 8,
+        "judged_pass_at3_count": 17,
+        "judged_pass_at3_pct": 73.91304348,
+        "outcome_pass3_count": 14,
+        "outcome_pass3_pct": 60.86956522,
+        "outcome_pass_at3_count": 20,
+        "outcome_pass_at3_pct": 86.95652174,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 292,
+        "output_tokens_per_task_reported_approx": 22000,
+        "estimated_cost_cny_per_round": 28.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 14,
+      "system": "Doubao Seed Evolving",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "volcengine/doubao-seed-evolving"
+      ],
+      "model_ids": [
+        "doubao-seed-evolving"
+      ],
+      "model_config": "volcengine/doubao-seed-evolving; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 30.43478261,
+      "score_extra": {
+        "judged_pass3_count": 7,
+        "judged_pass_at3_count": 14,
+        "judged_pass_at3_pct": 60.86956522,
+        "outcome_pass3_count": 8,
+        "outcome_pass3_pct": 34.7826087,
+        "outcome_pass_at3_count": 15,
+        "outcome_pass_at3_pct": 65.2173913,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 314,
+        "output_tokens_per_task_reported_approx": 12500,
+        "estimated_cost_cny_per_round": 41.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 14,
+      "system": "Hy4 flash",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "tencent-tokenhub/hy4-flash"
+      ],
+      "model_ids": [
+        "hy4-flash"
+      ],
+      "model_config": "tencent-tokenhub/hy4-flash; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 30.43478261,
+      "score_extra": {
+        "judged_pass3_count": 7,
+        "judged_pass_at3_count": 18,
+        "judged_pass_at3_pct": 78.26086957,
+        "outcome_pass3_count": 9,
+        "outcome_pass3_pct": 39.13043478,
+        "outcome_pass_at3_count": 20,
+        "outcome_pass_at3_pct": 86.95652174,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 191,
+        "output_tokens_per_task_reported_approx": 15200,
+        "estimated_cost_cny_per_round": 1.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 14,
+      "system": "Muse Spark 1.3 (xhigh)",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "opencode/muse-spark-1.3#xhigh"
+      ],
+      "model_ids": [
+        "muse-spark-1.3"
+      ],
+      "model_config": "opencode/muse-spark-1.3#xhigh; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 30.43478261,
+      "score_extra": {
+        "judged_pass3_count": 7,
+        "judged_pass_at3_count": 15,
+        "judged_pass_at3_pct": 65.2173913,
+        "outcome_pass3_count": 8,
+        "outcome_pass3_pct": 34.7826087,
+        "outcome_pass_at3_count": 16,
+        "outcome_pass_at3_pct": 69.56521739,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 119,
+        "output_tokens_per_task_reported_approx": 7400,
+        "estimated_cost_cny_per_round": 34.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 17,
+      "system": "DeepSeek V4.1 Flash (high)",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "deepseek/deepseek-flash#high"
+      ],
+      "model_ids": [
+        "deepseek-v4.1-flash"
+      ],
+      "model_config": "deepseek/deepseek-flash#high; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 26.08695652,
+      "score_extra": {
+        "judged_pass3_count": 6,
+        "judged_pass_at3_count": 18,
+        "judged_pass_at3_pct": 78.26086957,
+        "outcome_pass3_count": 11,
+        "outcome_pass3_pct": 47.82608696,
+        "outcome_pass_at3_count": 20,
+        "outcome_pass_at3_pct": 86.95652174,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 113,
+        "output_tokens_per_task_reported_approx": 12300,
+        "estimated_cost_cny_per_round": 2.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 18,
+      "system": "Claude Haiku 5.5",
+      "agent": "claude-code 2.1.296",
+      "model_raw": [
+        "claude-haiku-5-5"
+      ],
+      "model_ids": [
+        "claude-haiku-5.5"
+      ],
+      "model_config": "claude-haiku-5-5; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 21.73913043,
+      "score_extra": {
+        "judged_pass3_count": 5,
+        "judged_pass_at3_count": 14,
+        "judged_pass_at3_pct": 60.86956522,
+        "outcome_pass3_count": 6,
+        "outcome_pass3_pct": 26.08695652,
+        "outcome_pass_at3_count": 15,
+        "outcome_pass_at3_pct": 65.2173913,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 111,
+        "output_tokens_per_task_reported_approx": 13300,
+        "estimated_cost_cny_per_round": 4.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 19,
+      "system": "Doubao Seed 2.1 Lite",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "volcengine/doubao-seed-2-1-lite-260915"
+      ],
+      "model_ids": [
+        "doubao-seed-2.1-lite"
+      ],
+      "model_config": "volcengine/doubao-seed-2-1-lite-260915; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 17.39130435,
+      "score_extra": {
+        "judged_pass3_count": 4,
+        "judged_pass_at3_count": 5,
+        "judged_pass_at3_pct": 21.73913043,
+        "outcome_pass3_count": 5,
+        "outcome_pass3_pct": 21.73913043,
+        "outcome_pass_at3_count": 5,
+        "outcome_pass_at3_pct": 21.73913043,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 115,
+        "output_tokens_per_task_reported_approx": 8900,
+        "estimated_cost_cny_per_round": 8.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    },
+    {
+      "rank": 19,
+      "system": "GLM-5.3 Flash",
+      "agent": "opencode 2.3.2",
+      "model_raw": [
+        "tencent-tokenhub/glm-5.3-flash"
+      ],
+      "model_ids": [
+        "glm-5.3-flash"
+      ],
+      "model_config": "tencent-tokenhub/glm-5.3-flash; 3 runs/task; mixed simulator/judge GPT-6.1 Sol / GPT-6.2 Sol; exact trace dates not inferred",
+      "score": 17.39130435,
+      "score_extra": {
+        "judged_pass3_count": 4,
+        "judged_pass_at3_count": 13,
+        "judged_pass_at3_pct": 56.52173913,
+        "outcome_pass3_count": 6,
+        "outcome_pass3_pct": 26.08695652,
+        "outcome_pass_at3_count": 13,
+        "outcome_pass_at3_pct": 56.52173913,
+        "tasks": 23,
+        "runs_per_task": 3,
+        "time_per_task_s": 311,
+        "output_tokens_per_task_reported_approx": 11500,
+        "estimated_cost_cny_per_round": 5.0
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "MiuLab (benchmark author)",
+      "row_url": "https://github.com/miulab-ai/miu-life-bench-lite/releases/tag/traces-2026-12-04"
+    }
+  ]
+}
