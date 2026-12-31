@@ -1,0 +1,940 @@
+{
+  "id": "memgui-bench",
+  "family": "memgui-bench",
+  "name": "MemGUI-Bench (first-attempt success)",
+  "board": "memgui-bench.github.io",
+  "category": "computer-use",
+  "measures_ja": "動的なモバイルGUI環境で26アプリ・68シナリオにまたがる記憶依存の128タスクを初回で達成できるか。",
+  "tasks": 128,
+  "tasks_note": "公式ボードの全128タスク。難易度48/42/38、1/2/3/4アプリ28/56/34/10。",
+  "metric": "p@1 (first-attempt success)",
+  "unit": "%",
+  "higher_is_better": true,
+  "harness_ja": "公式MemGUI-Evalの公開集計（軌跡説明・意味判断・必要に応じた画面検証）。ワークフロー型とモデル型・UI tree・長期記憶の条件が異なる。独立再実行や同一の足場でのモデル比較ではない。",
+  "source": "https://memgui-bench.github.io/",
+  "fetched": [
+    "https://memgui-bench.github.io/",
+    "https://memgui-bench.github.io/js/config.js",
+    "https://memgui-bench.github.io/js/leaderboard.js",
+    "https://memgui-bench.github.io/data/index.json",
+    "https://memgui-bench.github.io/data/agents/agent-s2.json",
+    "https://memgui-bench.github.io/data/agents/appagent.json",
+    "https://memgui-bench.github.io/data/agents/cogagent.json",
+    "https://memgui-bench.github.io/data/agents/gui-owl-7b.json",
+    "https://memgui-bench.github.io/data/agents/m3a.json",
+    "https://memgui-bench.github.io/data/agents/mobile-agent-e.json",
+    "https://memgui-bench.github.io/data/agents/mobile-agent-v2.json",
+    "https://memgui-bench.github.io/data/agents/seeact.json",
+    "https://memgui-bench.github.io/data/agents/t3a.json",
+    "https://memgui-bench.github.io/data/agents/ui-tars-1.5-7b.json",
+    "https://memgui-bench.github.io/data/agents/ui-venus-7b.json",
+    "https://memgui-bench.github.io/data/agents/qwen3-vl-8b-instruct.json",
+    "https://memgui-bench.github.io/data/agents/memgui-8b-sft.json",
+    "https://memgui-bench.github.io/data/agents/qwen3-vl-32b-instruct.json",
+    "https://memgui-bench.github.io/data/agents/qwen3-vl-235b-a22b-instruct.json",
+    "https://memgui-bench.github.io/data/agents/qwen3-vl-235b-a22b-thinking.json",
+    "https://memgui-bench.github.io/data/agents/memgui-agent-235b.json",
+    "https://memgui-bench.github.io/data/agents/gui-owl-1.5-8b-instruct.json",
+    "https://memgui-bench.github.io/data/agents/gui-owl-1.5-32b-instruct.json",
+    "https://memgui-bench.github.io/data/agents/kimi-k2-6.json",
+    "https://memgui-bench.github.io/data/agents/seed-2.0-pro.json",
+    "https://memgui-bench.github.io/data/agents/gemini-3.1-pro-preview.json",
+    "https://memgui-bench.github.io/data/agents/gemini-3.6-flash.json",
+    "https://memgui-bench.github.io/data/agents/gpt-5.5.json",
+    "https://memgui-bench.github.io/data/agents/qwen3.8-max.json",
+    "https://memgui-bench.github.io/data/agents/gpt-5.6-luna.json",
+    "https://memgui-bench.github.io/data/agents/qwen-ui-agent.json",
+    "https://memgui-bench.github.io/data/agents/ui-venus-2-9b.json",
+    "https://memgui-bench.github.io/data/agents/ui-venus-2-27b.json"
+  ],
+  "retrieved": "2026-12-31",
+  "newest_row_date": "2026-09-03",
+  "snapshot": "sources/memgui-bench/official-data-2026-12-31.json",
+  "paper": "https://arxiv.org/abs/2602.06075",
+  "repo": "https://github.com/lgy0404/MemGUI-Bench",
+  "notes_ja": "公式ページに列挙された全29件のJSONを取得し、p@1は各行の難易度・アプリ数の2区分で丸めを考慮した成功件数に再計算、一致を確認。p@3は補助指標（Qwen-UI-Agentは0.0と記載されp@1 77.3%に矛盾するため欠測扱い、関連FRR・長期効率も保存snapshotのみに維持）。日付はModel & Date列の表記で評価日とは断定しない。費用は公式がドル表示するステップ当たりの数値で、総費用や実支払いではない。未確認のCogAgent版はモデルIDを保留。",
+  "rows": [
+    {
+      "rank": 1,
+      "system": "Qwen-UI-Agent",
+      "agent": null,
+      "model_raw": [
+        "Qwen-UI-Agent"
+      ],
+      "model_ids": [
+        "qwen-ui-agent"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False; p@3 omitted (source says 0.0, below p@1; semantics unresolved)",
+      "score": 77.3,
+      "score_extra": {
+        "first_attempt_pass_count": 99,
+        "irr": 79.5,
+        "mtpr": 0.75,
+        "short_term_step_ratio": 1.48,
+        "short_term_time_per_step_seconds": 36.2,
+        "short_term_cost_per_step_usd": 0.0184
+      },
+      "date": "2026-07-30",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/qwen-ui-agent.json"
+    },
+    {
+      "rank": 2,
+      "system": "Gemini-3.6-Flash",
+      "agent": null,
+      "model_raw": [
+        "Gemini-3.6-Flash"
+      ],
+      "model_ids": [
+        "gemini-3.6-flash"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 73.4,
+      "score_extra": {
+        "first_attempt_pass_count": 94,
+        "irr": 76.0,
+        "mtpr": 0.7,
+        "pass_at_3_pct": 84.4,
+        "frr": 36.8,
+        "short_term_step_ratio": 1.41,
+        "short_term_time_per_step_seconds": 8.6,
+        "short_term_cost_per_step_usd": 0.0091,
+        "long_term_step_ratio": 1.47,
+        "long_term_time_per_step_seconds": 8.7,
+        "long_term_cost_per_step_usd": 0.0091
+      },
+      "date": "2026-07-21",
+      "verified": null,
+      "open_source": null,
+      "org": "Google",
+      "row_url": "https://memgui-bench.github.io/data/agents/gemini-3.6-flash.json"
+    },
+    {
+      "rank": 3,
+      "system": "Qwen3.8-Max",
+      "agent": null,
+      "model_raw": [
+        "Qwen3.8-Max"
+      ],
+      "model_ids": [
+        "qwen3.8-max"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 71.9,
+      "score_extra": {
+        "first_attempt_pass_count": 92,
+        "irr": 73.3,
+        "mtpr": 0.75,
+        "pass_at_3_pct": 84.4,
+        "frr": 40.3,
+        "short_term_step_ratio": 1.4,
+        "short_term_time_per_step_seconds": 14.0,
+        "short_term_cost_per_step_usd": 0.0176,
+        "long_term_step_ratio": 1.47,
+        "long_term_time_per_step_seconds": 14.6,
+        "long_term_cost_per_step_usd": 0.0182
+      },
+      "date": "2026-08-03",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/qwen3.8-max.json"
+    },
+    {
+      "rank": 4,
+      "system": "UI-Venus-2-27B",
+      "agent": null,
+      "model_raw": [
+        "UI-Venus-2-27B"
+      ],
+      "model_ids": [
+        "ui-venus-2-27b"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 70.3,
+      "score_extra": {
+        "first_attempt_pass_count": 90,
+        "irr": 74.3,
+        "mtpr": 0.67,
+        "pass_at_3_pct": 81.2,
+        "frr": 32.9,
+        "short_term_step_ratio": 1.29,
+        "short_term_time_per_step_seconds": 19.1,
+        "short_term_cost_per_step_usd": 0.798,
+        "long_term_step_ratio": 1.33,
+        "long_term_time_per_step_seconds": 29.9,
+        "long_term_cost_per_step_usd": 0.8373
+      },
+      "date": "2026-09-03",
+      "verified": null,
+      "open_source": null,
+      "org": "InclusionAI",
+      "row_url": "https://memgui-bench.github.io/data/agents/ui-venus-2-27b.json"
+    },
+    {
+      "rank": 5,
+      "system": "UI-Venus-2-9B",
+      "agent": null,
+      "model_raw": [
+        "UI-Venus-2-9B"
+      ],
+      "model_ids": [
+        "ui-venus-2-9b"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 61.7,
+      "score_extra": {
+        "first_attempt_pass_count": 79,
+        "irr": 65.4,
+        "mtpr": 0.63,
+        "pass_at_3_pct": 79.7,
+        "frr": 37.8,
+        "short_term_step_ratio": 1.26,
+        "short_term_time_per_step_seconds": 10.9,
+        "short_term_cost_per_step_usd": 0.6638,
+        "long_term_step_ratio": 1.32,
+        "long_term_time_per_step_seconds": 15.8,
+        "long_term_cost_per_step_usd": 0.9662
+      },
+      "date": "2026-09-03",
+      "verified": null,
+      "open_source": null,
+      "org": "InclusionAI",
+      "row_url": "https://memgui-bench.github.io/data/agents/ui-venus-2-9b.json"
+    },
+    {
+      "rank": 6,
+      "system": "GPT-5.5",
+      "agent": null,
+      "model_raw": [
+        "GPT-5.5"
+      ],
+      "model_ids": [
+        "gpt-5.5"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 57.0,
+      "score_extra": {
+        "first_attempt_pass_count": 73,
+        "irr": 60.2,
+        "mtpr": 0.57,
+        "pass_at_3_pct": 82.8,
+        "frr": 53.6,
+        "short_term_step_ratio": 1.57,
+        "short_term_time_per_step_seconds": 14.2,
+        "short_term_cost_per_step_usd": 0.0122,
+        "long_term_step_ratio": 1.64,
+        "long_term_time_per_step_seconds": 14.4,
+        "long_term_cost_per_step_usd": 0.0125
+      },
+      "date": "2026-04-23",
+      "verified": null,
+      "open_source": null,
+      "org": "OpenAI",
+      "row_url": "https://memgui-bench.github.io/data/agents/gpt-5.5.json"
+    },
+    {
+      "rank": 7,
+      "system": "Gemini-3.1-Pro-Preview",
+      "agent": null,
+      "model_raw": [
+        "Gemini-3.1-Pro-Preview"
+      ],
+      "model_ids": [
+        "gemini-3.1-pro"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 43.8,
+      "score_extra": {
+        "first_attempt_pass_count": 56,
+        "irr": 51.0,
+        "mtpr": 0.37,
+        "pass_at_3_pct": 66.4,
+        "frr": 34.7,
+        "short_term_step_ratio": 1.61,
+        "short_term_time_per_step_seconds": 39.5,
+        "short_term_cost_per_step_usd": 0.0092,
+        "long_term_step_ratio": 1.68,
+        "long_term_time_per_step_seconds": 39.3,
+        "long_term_cost_per_step_usd": 0.0092
+      },
+      "date": "2026-02-19",
+      "verified": null,
+      "open_source": null,
+      "org": "Google",
+      "row_url": "https://memgui-bench.github.io/data/agents/gemini-3.1-pro-preview.json"
+    },
+    {
+      "rank": 8,
+      "system": "GPT-5.6-Luna",
+      "agent": null,
+      "model_raw": [
+        "GPT-5.6-Luna"
+      ],
+      "model_ids": [
+        "gpt-5.6-luna"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 42.2,
+      "score_extra": {
+        "first_attempt_pass_count": 54,
+        "irr": 47.1,
+        "mtpr": 0.57,
+        "pass_at_3_pct": 67.2,
+        "frr": 35.1,
+        "short_term_step_ratio": 1.74,
+        "short_term_time_per_step_seconds": 11.5,
+        "short_term_cost_per_step_usd": 0.0115,
+        "long_term_step_ratio": 1.77,
+        "long_term_time_per_step_seconds": 11.6,
+        "long_term_cost_per_step_usd": 0.0114
+      },
+      "date": "2026-07-09",
+      "verified": null,
+      "open_source": null,
+      "org": "OpenAI",
+      "row_url": "https://memgui-bench.github.io/data/agents/gpt-5.6-luna.json"
+    },
+    {
+      "rank": 9,
+      "system": "Kimi-K2.6",
+      "agent": null,
+      "model_raw": [
+        "Kimi-K2.6"
+      ],
+      "model_ids": [
+        "kimi-k2.6"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 39.1,
+      "score_extra": {
+        "first_attempt_pass_count": 50,
+        "irr": 45.5,
+        "mtpr": 0.59,
+        "pass_at_3_pct": 68.8,
+        "frr": 42.9,
+        "short_term_step_ratio": 1.62,
+        "short_term_time_per_step_seconds": 41.3,
+        "short_term_cost_per_step_usd": 0.0176,
+        "long_term_step_ratio": 1.84,
+        "long_term_time_per_step_seconds": 39.4,
+        "long_term_cost_per_step_usd": 0.0178
+      },
+      "date": "2026-04-21",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/kimi-k2-6.json"
+    },
+    {
+      "rank": 10,
+      "system": "MemGUI-Agent-235B",
+      "agent": null,
+      "model_raw": [
+        "MemGUI-Agent-235B"
+      ],
+      "model_ids": [
+        "memgui-agent-235b"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False; backbone=Qwen3-VL-235B-A22B-Thinking",
+      "score": 37.5,
+      "score_extra": {
+        "first_attempt_pass_count": 48,
+        "irr": 46.8,
+        "mtpr": 0.49,
+        "pass_at_3_pct": 62.5,
+        "frr": 33.8,
+        "short_term_step_ratio": 1.23,
+        "short_term_time_per_step_seconds": 18.4,
+        "short_term_cost_per_step_usd": 0.447,
+        "long_term_step_ratio": 1.34,
+        "long_term_time_per_step_seconds": 18.2,
+        "long_term_cost_per_step_usd": 0.425
+      },
+      "date": "2026-06-19",
+      "verified": null,
+      "open_source": null,
+      "org": "Kuaishou",
+      "row_url": "https://memgui-bench.github.io/data/agents/memgui-agent-235b.json"
+    },
+    {
+      "rank": 11,
+      "system": "M3A w/ Gemini-2.5-Pro",
+      "agent": "M3A",
+      "model_raw": [
+        "Gemini-2.5-Pro"
+      ],
+      "model_ids": [
+        "gemini-2.5-pro"
+      ],
+      "model_config": "type=Agentic Workflow; UI tree=True; long-term memory=False; backbone=Gemini-2.5-Pro",
+      "score": 32.8,
+      "score_extra": {
+        "first_attempt_pass_count": 42,
+        "irr": 39.3,
+        "mtpr": 0.41,
+        "pass_at_3_pct": 47.7,
+        "frr": 16.3,
+        "short_term_step_ratio": 0.81,
+        "short_term_time_per_step_seconds": 14.7,
+        "short_term_cost_per_step_usd": 0.0165,
+        "long_term_step_ratio": 0.8,
+        "long_term_time_per_step_seconds": 14.5,
+        "long_term_cost_per_step_usd": 0.0162
+      },
+      "date": "2024-05-01",
+      "verified": null,
+      "open_source": null,
+      "org": "Google DeepMind",
+      "row_url": "https://memgui-bench.github.io/data/agents/m3a.json"
+    },
+    {
+      "rank": 12,
+      "system": "Seed-2.0-Pro",
+      "agent": null,
+      "model_raw": [
+        "Seed-2.0-Pro"
+      ],
+      "model_ids": [
+        "seed2.0-pro"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 31.2,
+      "score_extra": {
+        "first_attempt_pass_count": 40,
+        "irr": 34.5,
+        "mtpr": 0.3,
+        "pass_at_3_pct": 53.1,
+        "frr": 28.4,
+        "short_term_step_ratio": 1.74,
+        "short_term_time_per_step_seconds": 15.2,
+        "short_term_cost_per_step_usd": 0.0101,
+        "long_term_step_ratio": 1.84,
+        "long_term_time_per_step_seconds": 15.6,
+        "long_term_cost_per_step_usd": 0.0103
+      },
+      "date": "2026-02-14",
+      "verified": null,
+      "open_source": null,
+      "org": "ByteDance Seed",
+      "row_url": "https://memgui-bench.github.io/data/agents/seed-2.0-pro.json"
+    },
+    {
+      "rank": 13,
+      "system": "Agent-S2 w/ Gemini-2.5-Pro",
+      "agent": "Agent-S2",
+      "model_raw": [
+        "Gemini-2.5-Pro"
+      ],
+      "model_ids": [
+        "gemini-2.5-pro"
+      ],
+      "model_config": "type=Agentic Workflow; UI tree=False; long-term memory=True; backbone=Gemini-2.5-Pro",
+      "score": 27.3,
+      "score_extra": {
+        "first_attempt_pass_count": 35,
+        "irr": 39.5,
+        "mtpr": 0.45,
+        "pass_at_3_pct": 49.2,
+        "frr": 21.5,
+        "short_term_step_ratio": 0.86,
+        "short_term_time_per_step_seconds": 28.1,
+        "short_term_cost_per_step_usd": 0.051,
+        "long_term_step_ratio": 0.86,
+        "long_term_time_per_step_seconds": 27.5,
+        "long_term_cost_per_step_usd": 0.0522
+      },
+      "date": "2025-04-01",
+      "verified": null,
+      "open_source": null,
+      "org": "UCSB",
+      "row_url": "https://memgui-bench.github.io/data/agents/agent-s2.json"
+    },
+    {
+      "rank": 14,
+      "system": "Qwen3-VL-235B-A22B-Thinking",
+      "agent": null,
+      "model_raw": [
+        "Qwen3-VL-235B-A22B-Thinking"
+      ],
+      "model_ids": [
+        "qwen3-vl-235b-a22b-thinking"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 24.2,
+      "score_extra": {
+        "first_attempt_pass_count": 31,
+        "irr": 30.0,
+        "mtpr": 0.59,
+        "pass_at_3_pct": 46.9,
+        "frr": 24.2,
+        "short_term_step_ratio": 0.79,
+        "short_term_time_per_step_seconds": 7.3,
+        "short_term_cost_per_step_usd": 0.2472,
+        "long_term_step_ratio": 1.1,
+        "long_term_time_per_step_seconds": 7.2,
+        "long_term_cost_per_step_usd": 0.2497
+      },
+      "date": "2026-02-25",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/qwen3-vl-235b-a22b-thinking.json"
+    },
+    {
+      "rank": 15,
+      "system": "MemGUI-8B-SFT",
+      "agent": null,
+      "model_raw": [
+        "MemGUI-8B-SFT"
+      ],
+      "model_ids": [
+        "memgui-8b-sft"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False; backbone=Qwen3-VL-8B-Instruct",
+      "score": 23.4,
+      "score_extra": {
+        "first_attempt_pass_count": 30,
+        "irr": 30.2,
+        "mtpr": 0.37,
+        "pass_at_3_pct": 35.9,
+        "frr": 14.3,
+        "short_term_step_ratio": 1.35,
+        "short_term_time_per_step_seconds": 16.5,
+        "short_term_cost_per_step_usd": 0.4619,
+        "long_term_step_ratio": 1.51,
+        "long_term_time_per_step_seconds": 17.1,
+        "long_term_cost_per_step_usd": 0.4486
+      },
+      "date": "2026-06-19",
+      "verified": null,
+      "open_source": null,
+      "org": "Kuaishou",
+      "row_url": "https://memgui-bench.github.io/data/agents/memgui-8b-sft.json"
+    },
+    {
+      "rank": 16,
+      "system": "Qwen3-VL-235B-A22B-Instruct",
+      "agent": null,
+      "model_raw": [
+        "Qwen3-VL-235B-A22B-Instruct"
+      ],
+      "model_ids": [
+        "qwen3-vl-235b-a22b-instruct"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 23.4,
+      "score_extra": {
+        "first_attempt_pass_count": 30,
+        "irr": 29.2,
+        "mtpr": 0.45,
+        "pass_at_3_pct": 36.7,
+        "frr": 12.2,
+        "short_term_step_ratio": 0.94,
+        "short_term_time_per_step_seconds": 8.9,
+        "short_term_cost_per_step_usd": 0.233,
+        "long_term_step_ratio": 1.13,
+        "long_term_time_per_step_seconds": 8.7,
+        "long_term_cost_per_step_usd": 0.2479
+      },
+      "date": "2026-02-25",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/qwen3-vl-235b-a22b-instruct.json"
+    },
+    {
+      "rank": 17,
+      "system": "T3A w/ Gemini-2.5-Pro",
+      "agent": "T3A",
+      "model_raw": [
+        "Gemini-2.5-Pro"
+      ],
+      "model_ids": [
+        "gemini-2.5-pro"
+      ],
+      "model_config": "type=Agentic Workflow; UI tree=True; long-term memory=False; backbone=Gemini-2.5-Pro",
+      "score": 22.7,
+      "score_extra": {
+        "first_attempt_pass_count": 29,
+        "irr": 29.6,
+        "mtpr": 0.3,
+        "pass_at_3_pct": 42.2,
+        "frr": 20.7,
+        "short_term_step_ratio": 0.83,
+        "short_term_time_per_step_seconds": 13.9,
+        "short_term_cost_per_step_usd": 0.0176,
+        "long_term_step_ratio": 0.83,
+        "long_term_time_per_step_seconds": 14.7,
+        "long_term_cost_per_step_usd": 0.0175
+      },
+      "date": "2024-05-01",
+      "verified": null,
+      "open_source": null,
+      "org": "Google DeepMind",
+      "row_url": "https://memgui-bench.github.io/data/agents/t3a.json"
+    },
+    {
+      "rank": 18,
+      "system": "Qwen3-VL-32B-Instruct",
+      "agent": null,
+      "model_raw": [
+        "Qwen3-VL-32B-Instruct"
+      ],
+      "model_ids": [
+        "qwen3-vl-32b-instruct"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 20.3,
+      "score_extra": {
+        "first_attempt_pass_count": 26,
+        "irr": 25.0,
+        "mtpr": 0.31,
+        "pass_at_3_pct": 32.0,
+        "frr": 12.3,
+        "short_term_step_ratio": 1.17,
+        "short_term_time_per_step_seconds": 10.5,
+        "short_term_cost_per_step_usd": 0.2423,
+        "long_term_step_ratio": 1.32,
+        "long_term_time_per_step_seconds": 10.5,
+        "long_term_cost_per_step_usd": 0.2485
+      },
+      "date": "2026-02-25",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/qwen3-vl-32b-instruct.json"
+    },
+    {
+      "rank": 19,
+      "system": "GUI-Owl-1.5-8B-Instruct",
+      "agent": null,
+      "model_raw": [
+        "GUI-Owl-1.5-8B-Instruct"
+      ],
+      "model_ids": [
+        "gui-owl-1.5-8b-instruct"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 11.7,
+      "score_extra": {
+        "first_attempt_pass_count": 15,
+        "irr": 15.5,
+        "mtpr": 0.1,
+        "pass_at_3_pct": 15.6,
+        "frr": 4.0,
+        "short_term_step_ratio": 1.16,
+        "short_term_time_per_step_seconds": 13.5,
+        "short_term_cost_per_step_usd": 0.7273,
+        "long_term_step_ratio": 1.23,
+        "long_term_time_per_step_seconds": 13.2,
+        "long_term_cost_per_step_usd": 0.8694
+      },
+      "date": "2026-02-15",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/gui-owl-1.5-8b-instruct.json"
+    },
+    {
+      "rank": 20,
+      "system": "GUI-Owl-1.5-32B-Instruct",
+      "agent": null,
+      "model_raw": [
+        "GUI-Owl-1.5-32B-Instruct"
+      ],
+      "model_ids": [
+        "gui-owl-1.5-32b-instruct"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 10.9,
+      "score_extra": {
+        "first_attempt_pass_count": 14,
+        "irr": 18.4,
+        "mtpr": 0.08,
+        "pass_at_3_pct": 20.3,
+        "frr": 10.1,
+        "short_term_step_ratio": 1.23,
+        "short_term_time_per_step_seconds": 15.7,
+        "short_term_cost_per_step_usd": 0.9746,
+        "long_term_step_ratio": 1.38,
+        "long_term_time_per_step_seconds": 15.5,
+        "long_term_cost_per_step_usd": 0.9335
+      },
+      "date": "2026-02-15",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/gui-owl-1.5-32b-instruct.json"
+    },
+    {
+      "rank": 21,
+      "system": "Qwen3-VL-8B-Instruct",
+      "agent": null,
+      "model_raw": [
+        "Qwen3-VL-8B-Instruct"
+      ],
+      "model_ids": [
+        "qwen3-vl-8b-instruct"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 9.4,
+      "score_extra": {
+        "first_attempt_pass_count": 12,
+        "irr": 15.1,
+        "mtpr": 0.08,
+        "pass_at_3_pct": 20.3,
+        "frr": 9.5,
+        "short_term_step_ratio": 1.2,
+        "short_term_time_per_step_seconds": 7.9,
+        "short_term_cost_per_step_usd": 0.2535,
+        "long_term_step_ratio": 1.27,
+        "long_term_time_per_step_seconds": 7.9,
+        "long_term_cost_per_step_usd": 0.3005
+      },
+      "date": "2025-11-27",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/qwen3-vl-8b-instruct.json"
+    },
+    {
+      "rank": 22,
+      "system": "GUI-Owl-7B",
+      "agent": null,
+      "model_raw": [
+        "GUI-Owl-7B"
+      ],
+      "model_ids": [
+        "gui-owl-7b"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 6.2,
+      "score_extra": {
+        "first_attempt_pass_count": 8,
+        "irr": 5.7,
+        "mtpr": 0.07,
+        "pass_at_3_pct": 10.2,
+        "frr": 3.3,
+        "short_term_step_ratio": 0.92,
+        "short_term_time_per_step_seconds": 9.6,
+        "long_term_step_ratio": 0.93,
+        "long_term_time_per_step_seconds": 9.6
+      },
+      "date": "2025-08-01",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/gui-owl-7b.json"
+    },
+    {
+      "rank": 23,
+      "system": "Mobile-Agent-E w/ Gemini-2.5-Pro",
+      "agent": "Mobile-Agent-E",
+      "model_raw": [
+        "Gemini-2.5-Pro"
+      ],
+      "model_ids": [
+        "gemini-2.5-pro"
+      ],
+      "model_config": "type=Agentic Workflow; UI tree=False; long-term memory=True; backbone=Gemini-2.5-Pro",
+      "score": 5.5,
+      "score_extra": {
+        "first_attempt_pass_count": 7,
+        "irr": 2.4,
+        "mtpr": 0.02,
+        "pass_at_3_pct": 10.2,
+        "frr": 4.1,
+        "short_term_step_ratio": 0.85,
+        "short_term_time_per_step_seconds": 39.3,
+        "short_term_cost_per_step_usd": 0.0696,
+        "long_term_step_ratio": 0.98,
+        "long_term_time_per_step_seconds": 38.7,
+        "long_term_cost_per_step_usd": 0.0705
+      },
+      "date": "2025-01-20",
+      "verified": null,
+      "open_source": null,
+      "org": "UIUC & Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/mobile-agent-e.json"
+    },
+    {
+      "rank": 24,
+      "system": "UI-Venus-7B",
+      "agent": null,
+      "model_raw": [
+        "UI-Venus-7B"
+      ],
+      "model_ids": [
+        "ui-venus-7b"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 5.5,
+      "score_extra": {
+        "first_attempt_pass_count": 7,
+        "irr": 2.6,
+        "mtpr": 0.05,
+        "pass_at_3_pct": 7.8,
+        "frr": 1.7,
+        "short_term_step_ratio": 1.03,
+        "short_term_time_per_step_seconds": 12.2,
+        "long_term_step_ratio": 1.03,
+        "long_term_time_per_step_seconds": 11.6
+      },
+      "date": "2025-08-01",
+      "verified": null,
+      "open_source": null,
+      "org": "InclusionAI",
+      "row_url": "https://memgui-bench.github.io/data/agents/ui-venus-7b.json"
+    },
+    {
+      "rank": 25,
+      "system": "AppAgent w/ Gemini-2.5-Pro",
+      "agent": "AppAgent",
+      "model_raw": [
+        "Gemini-2.5-Pro"
+      ],
+      "model_ids": [
+        "gemini-2.5-pro"
+      ],
+      "model_config": "type=Agentic Workflow; UI tree=True; long-term memory=False; backbone=Gemini-2.5-Pro",
+      "score": 3.1,
+      "score_extra": {
+        "first_attempt_pass_count": 4,
+        "irr": 1.5,
+        "mtpr": 0.04,
+        "pass_at_3_pct": 9.4,
+        "frr": 4.4,
+        "short_term_step_ratio": 1.46,
+        "short_term_time_per_step_seconds": 27.3,
+        "short_term_cost_per_step_usd": 0.0078,
+        "long_term_step_ratio": 1.22,
+        "long_term_time_per_step_seconds": 33.9,
+        "long_term_cost_per_step_usd": 0.0083
+      },
+      "date": "2023-12-21",
+      "verified": null,
+      "open_source": null,
+      "org": "Tencent",
+      "row_url": "https://memgui-bench.github.io/data/agents/appagent.json"
+    },
+    {
+      "rank": 26,
+      "system": "Mobile-Agent-V2 w/ Gemini-2.5-Pro",
+      "agent": "Mobile-Agent-V2",
+      "model_raw": [
+        "Gemini-2.5-Pro"
+      ],
+      "model_ids": [
+        "gemini-2.5-pro"
+      ],
+      "model_config": "type=Agentic Workflow; UI tree=False; long-term memory=False; backbone=Gemini-2.5-Pro",
+      "score": 3.1,
+      "score_extra": {
+        "first_attempt_pass_count": 4,
+        "irr": 0.0,
+        "mtpr": 0.0,
+        "pass_at_3_pct": 3.9,
+        "frr": 0.8,
+        "short_term_step_ratio": 0.92,
+        "short_term_time_per_step_seconds": 29.4,
+        "short_term_cost_per_step_usd": 0.066,
+        "long_term_step_ratio": 0.94,
+        "long_term_time_per_step_seconds": 28.8,
+        "long_term_cost_per_step_usd": 0.0684
+      },
+      "date": "2024-06-03",
+      "verified": null,
+      "open_source": null,
+      "org": "Alibaba",
+      "row_url": "https://memgui-bench.github.io/data/agents/mobile-agent-v2.json"
+    },
+    {
+      "rank": 27,
+      "system": "UI-TARS-1.5-7B",
+      "agent": null,
+      "model_raw": [
+        "UI-TARS-1.5-7B"
+      ],
+      "model_ids": [
+        "ui-tars-1.5-7b"
+      ],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 3.1,
+      "score_extra": {
+        "first_attempt_pass_count": 4,
+        "irr": 3.8,
+        "mtpr": 0.04,
+        "pass_at_3_pct": 6.2,
+        "frr": 2.4,
+        "short_term_step_ratio": 0.99,
+        "short_term_time_per_step_seconds": 9.9,
+        "long_term_step_ratio": 1.04,
+        "long_term_time_per_step_seconds": 10.3
+      },
+      "date": "2025-01-23",
+      "verified": null,
+      "open_source": null,
+      "org": "ByteDance Seed",
+      "row_url": "https://memgui-bench.github.io/data/agents/ui-tars-1.5-7b.json"
+    },
+    {
+      "rank": 28,
+      "system": "SeeAct w/ Gemini-2.5-Pro",
+      "agent": "SeeAct",
+      "model_raw": [
+        "Gemini-2.5-Pro"
+      ],
+      "model_ids": [
+        "gemini-2.5-pro"
+      ],
+      "model_config": "type=Agentic Workflow; UI tree=True; long-term memory=False; backbone=Gemini-2.5-Pro",
+      "score": 2.3,
+      "score_extra": {
+        "first_attempt_pass_count": 3,
+        "irr": 0.2,
+        "mtpr": 0.0,
+        "pass_at_3_pct": 5.5,
+        "frr": 2.4,
+        "short_term_step_ratio": 1.01,
+        "short_term_time_per_step_seconds": 15.9,
+        "short_term_cost_per_step_usd": 0.0133,
+        "long_term_step_ratio": 0.99,
+        "long_term_time_per_step_seconds": 16.3,
+        "long_term_cost_per_step_usd": 0.0134
+      },
+      "date": "2024-01-24",
+      "verified": null,
+      "open_source": null,
+      "org": "OSU NLP",
+      "row_url": "https://memgui-bench.github.io/data/agents/seeact.json"
+    },
+    {
+      "rank": 29,
+      "system": "CogAgent",
+      "agent": null,
+      "model_raw": [
+        "CogAgent"
+      ],
+      "model_ids": [],
+      "model_config": "type=Agent-as-a-Model; UI tree=False; long-term memory=False",
+      "score": 0.0,
+      "score_extra": {
+        "first_attempt_pass_count": 0,
+        "irr": 0.0,
+        "mtpr": 0.0,
+        "pass_at_3_pct": 0.0,
+        "frr": 0.0,
+        "short_term_time_per_step_seconds": 33.2,
+        "long_term_time_per_step_seconds": 32.8
+      },
+      "date": "2023-12-14",
+      "verified": null,
+      "open_source": null,
+      "org": "Tsinghua & Zhipu",
+      "row_url": "https://memgui-bench.github.io/data/agents/cogagent.json"
+    }
+  ]
+}

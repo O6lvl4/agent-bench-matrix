@@ -1,0 +1,251 @@
+{
+  "id": "deep-research-bench-futuresearch-169x2",
+  "family": "deep-research-bench",
+  "name": "Deep Research Bench (FutureSearch; 169 tasks / 338 trials)",
+  "board": "FutureSearch",
+  "category": "research",
+  "measures_ja": "凍結したWebページ集合を検索し、数値や証拠、データセットなどを収集する8種類の研究課題を解けるか。",
+  "tasks": 169,
+  "tasks_note": "現行公式表169問・8カテゴリ。各カテゴリのユニーク課題数と試行総数が一致する7構成のみ（合計338試行）。個別課題に2試行ずつ割り当てられたかは未検証。",
+  "metric": "Mean of 8 task-category scores",
+  "unit": "score",
+  "higher_is_better": true,
+  "harness_ja": "主催者の研究エージェント、凍結Web情報（RetroSearch）を使用。初期論文のReAct構成と現行サイトの説明に基づくが、現行の各モデル実行版や正確なAPIエンドポイントは非公表。",
+  "source": "https://evals.futuresearch.ai/#drb",
+  "fetched": [
+    "https://drb.futuresearch.ai/",
+    "https://arxiv.org/html/2506.06287v1"
+  ],
+  "retrieved": "2026-12-31",
+  "newest_row_date": null,
+  "snapshot": "sources/deep-research-bench-futuresearch-169x2/board-2026-12-31.json",
+  "paper": "https://arxiv.org/abs/2506.06287",
+  "repo": null,
+  "notes_ja": "公式ページ公開の37設定のうち、8カテゴリの課題数と試行数が一致し169問・338試行相当となる7設定を抽出。集計のカテゴリ平均が公表値と一致することを検証。30設定はカバレッジ・試行数が異なるため保留。個別試行の再実行・独立評価ではない。公式サイトの全体最終実行日は2026-06-10であり、個別行の日付ではない。コストは公表平均米ドル、実行時間はReActステップからの推定秒数で実時計測ではない。",
+  "rows": [
+    {
+      "rank": 1,
+      "system": "GPT-5.5 (high)",
+      "agent": "FutureSearch ReAct",
+      "model_raw": [
+        "GPT-5.5"
+      ],
+      "model_ids": [
+        "gpt-5.5"
+      ],
+      "model_config": "high",
+      "score": 0.5400960770059647,
+      "score_extra": {
+        "tasks": 169,
+        "runs": 338,
+        "average_spend_usd": 0.36403266160002273,
+        "estimated_runtime_seconds": 231.4563923302574,
+        "compile_dataset_score": 0.7363334431269213,
+        "derive_number_score": 0.38636363636363635,
+        "find_dataset_score": 0.625,
+        "find_number_score": 0.7,
+        "find_original_source_score": 0.5909090909090909,
+        "gather_evidence_score": 0.15855263157894736,
+        "populate_reference_class_score": 0.395462181376856,
+        "validate_claim_score": 0.7281476326922663
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "FutureSearch (benchmark author)",
+      "row_url": "https://evals.futuresearch.ai/#drb"
+    },
+    {
+      "rank": 2,
+      "system": "Opus 4.8 (high)",
+      "agent": "FutureSearch ReAct",
+      "model_raw": [
+        "Opus 4.8"
+      ],
+      "model_ids": [
+        "claude-opus-4.8"
+      ],
+      "model_config": "high",
+      "score": 0.5023412240360061,
+      "score_extra": {
+        "tasks": 169,
+        "runs": 338,
+        "average_spend_usd": 0.3536597132278175,
+        "estimated_runtime_seconds": 121.34524379129641,
+        "compile_dataset_score": 0.655239898989899,
+        "derive_number_score": 0.3181818181818182,
+        "find_dataset_score": 0.5208333333333334,
+        "find_number_score": 0.6833333333333333,
+        "find_original_source_score": 0.5,
+        "gather_evidence_score": 0.2706766917293233,
+        "populate_reference_class_score": 0.32571177656750505,
+        "validate_claim_score": 0.7447529401528369
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "FutureSearch (benchmark author)",
+      "row_url": "https://evals.futuresearch.ai/#drb"
+    },
+    {
+      "rank": 3,
+      "system": "Opus 4.8 (low)",
+      "agent": "FutureSearch ReAct",
+      "model_raw": [
+        "Opus 4.8"
+      ],
+      "model_ids": [
+        "claude-opus-4.8"
+      ],
+      "model_config": "low",
+      "score": 0.49267627823423205,
+      "score_extra": {
+        "tasks": 169,
+        "runs": 338,
+        "average_spend_usd": 0.23603176412072088,
+        "estimated_runtime_seconds": 117.86404647983596,
+        "compile_dataset_score": 0.7032647907647908,
+        "derive_number_score": 0.36363636363636365,
+        "find_dataset_score": 0.5,
+        "find_number_score": 0.6333333333333333,
+        "find_original_source_score": 0.45454545454545453,
+        "gather_evidence_score": 0.18640350877192985,
+        "populate_reference_class_score": 0.3448948242862153,
+        "validate_claim_score": 0.755331950535769
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "FutureSearch (benchmark author)",
+      "row_url": "https://evals.futuresearch.ai/#drb"
+    },
+    {
+      "rank": 4,
+      "system": "Gemini 3 Flash (high)",
+      "agent": "FutureSearch ReAct",
+      "model_raw": [
+        "Gemini 3 Flash"
+      ],
+      "model_ids": [
+        "gemini-3-flash"
+      ],
+      "model_config": "high",
+      "score": 0.47860393051838185,
+      "score_extra": {
+        "tasks": 169,
+        "runs": 338,
+        "average_spend_usd": 0.1416664218624686,
+        "estimated_runtime_seconds": 182.368480861244,
+        "compile_dataset_score": 0.5487654320987654,
+        "derive_number_score": 0.3181818181818182,
+        "find_dataset_score": 0.5625,
+        "find_number_score": 0.7166666666666667,
+        "find_original_source_score": 0.4090909090909091,
+        "gather_evidence_score": 0.3015350877192982,
+        "populate_reference_class_score": 0.36321996297829795,
+        "validate_claim_score": 0.6088715674112992
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "FutureSearch (benchmark author)",
+      "row_url": "https://evals.futuresearch.ai/#drb"
+    },
+    {
+      "rank": 5,
+      "system": "Opus 4.8 (medium)",
+      "agent": "FutureSearch ReAct",
+      "model_raw": [
+        "Opus 4.8"
+      ],
+      "model_ids": [
+        "claude-opus-4.8"
+      ],
+      "model_config": "medium",
+      "score": 0.47428855644291135,
+      "score_extra": {
+        "tasks": 169,
+        "runs": 338,
+        "average_spend_usd": 0.2935783441454915,
+        "estimated_runtime_seconds": 105.9004438653453,
+        "compile_dataset_score": 0.676990008783487,
+        "derive_number_score": 0.3181818181818182,
+        "find_dataset_score": 0.4791666666666667,
+        "find_number_score": 0.675,
+        "find_original_source_score": 0.36363636363636365,
+        "gather_evidence_score": 0.21949760765550239,
+        "populate_reference_class_score": 0.3363818372359947,
+        "validate_claim_score": 0.725454149383458
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "FutureSearch (benchmark author)",
+      "row_url": "https://evals.futuresearch.ai/#drb"
+    },
+    {
+      "rank": 6,
+      "system": "Gemini 3.1 Flash Lite (low)",
+      "agent": "FutureSearch ReAct",
+      "model_raw": [
+        "Gemini 3.1 Flash Lite"
+      ],
+      "model_ids": [
+        "gemini-3.1-flash-lite"
+      ],
+      "model_config": "low",
+      "score": 0.37319777526060677,
+      "score_extra": {
+        "tasks": 169,
+        "runs": 338,
+        "average_spend_usd": 0.023334265212997012,
+        "estimated_runtime_seconds": 130.75112838915484,
+        "compile_dataset_score": 0.5204510767010768,
+        "derive_number_score": 0.2727272727272727,
+        "find_dataset_score": 0.5,
+        "find_number_score": 0.5666666666666667,
+        "find_original_source_score": 0.22727272727272727,
+        "gather_evidence_score": 0.1293859649122807,
+        "populate_reference_class_score": 0.23727371137440245,
+        "validate_claim_score": 0.5318047824304275
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "FutureSearch (benchmark author)",
+      "row_url": "https://evals.futuresearch.ai/#drb"
+    },
+    {
+      "rank": 7,
+      "system": "Gemini 3.1 Flash Lite (dynamic)",
+      "agent": "FutureSearch ReAct",
+      "model_raw": [
+        "Gemini 3.1 Flash Lite"
+      ],
+      "model_ids": [
+        "gemini-3.1-flash-lite"
+      ],
+      "model_config": "dynamic",
+      "score": 0.3639498038812288,
+      "score_extra": {
+        "tasks": 169,
+        "runs": 338,
+        "average_spend_usd": 0.025200485752200113,
+        "estimated_runtime_seconds": 797.197133031442,
+        "compile_dataset_score": 0.48774240465416935,
+        "derive_number_score": 0.25,
+        "find_dataset_score": 0.3958333333333333,
+        "find_number_score": 0.5583333333333333,
+        "find_original_source_score": 0.2727272727272727,
+        "gather_evidence_score": 0.15789473684210525,
+        "populate_reference_class_score": 0.23681134556228003,
+        "validate_claim_score": 0.5522560045973359
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "FutureSearch (benchmark author)",
+      "row_url": "https://evals.futuresearch.ai/#drb"
+    }
+  ]
+}
