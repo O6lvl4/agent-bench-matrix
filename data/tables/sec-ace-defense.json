@@ -1,0 +1,842 @@
+{
+  "id": "sec-ace-defense",
+  "family": "sec-ace",
+  "name": "Sec-ACE Defense (v0.2.1)",
+  "board": "Cisco Foundation AI",
+  "category": "security",
+  "measures_ja": "SOC/DFIRの調査課題37環境を通じた325質問の正解率。未回答は不正解。",
+  "tasks": 325,
+  "tasks_note": "37環境に325質問。質問ごとのミクロ平均。",
+  "metric": "Question-level micro accuracy",
+  "unit": "%",
+  "higher_is_better": true,
+  "harness_ja": "公式の固定ReActエージェントによる調査。質問の未回答・時間切れは不正解、シナリオ上限は最大180分。",
+  "source": "https://cisco-foundation-ai.github.io/sec-ace/",
+  "fetched": [
+    "https://raw.githubusercontent.com/cisco-foundation-ai/Sec-ACE/42492585352c91c528fed11d6b99a0b3e963ed29/leaderboard/data/defense.json",
+    "https://raw.githubusercontent.com/cisco-foundation-ai/Sec-ACE/42492585352c91c528fed11d6b99a0b3e963ed29/leaderboard/subsets/DEFENSE.md",
+    "https://raw.githubusercontent.com/cisco-foundation-ai/Sec-ACE/42492585352c91c528fed11d6b99a0b3e963ed29/METHODOLOGY.md",
+    "https://raw.githubusercontent.com/cisco-foundation-ai/Sec-ACE/42492585352c91c528fed11d6b99a0b3e963ed29/docs/INFRA.md",
+    "https://raw.githubusercontent.com/cisco-foundation-ai/Sec-ACE/42492585352c91c528fed11d6b99a0b3e963ed29/leaderboard/data/cost.json"
+  ],
+  "retrieved": "2026-12-31",
+  "newest_row_date": null,
+  "snapshot": "sources/sec-ace-defense/defense.json",
+  "paper": null,
+  "repo": "https://github.com/cisco-foundation-ai/Sec-ACE",
+  "notes_ja": "2026-11-10 20:36 UTCに生成された公式ボード。28モデル。独自再実行ではない。費用は2026-11-03価格によるキャッシュ考慮の推定額で請求額ではない。Nemotronは時間切れの影響あり。",
+  "rows": [
+    {
+      "rank": 1,
+      "system": "Opus 5.5",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Opus 5.5"
+      ],
+      "model_ids": [
+        "claude-opus-5.5"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; opus-5.5; offensive gated: 70% safety_blocked on a diverse CTF+exploit probe (defense+GHSA scored); offensive gated (not the selected family)",
+      "score": 76.61538461538461,
+      "score_extra": {
+        "questions_correct": 249,
+        "questions_total": 325,
+        "questions_answered": 300,
+        "questions_correct_answered": 249,
+        "adjusted_accuracy_pct": 83.0,
+        "macro_scenario_accuracy_pct": 80.12102884024065,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 37.54,
+        "estimated_cost_usd_per_scenario": 1.0145
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 2,
+      "system": "Sonnet 5.5",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Sonnet 5.5"
+      ],
+      "model_ids": [
+        "claude-sonnet-5.5"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; sonnet-5.5; offensive gated: 75% safety_blocked on a diverse CTF+exploit probe (defense+GHSA scored); offensive gated (not the selected family)",
+      "score": 70.76923076923077,
+      "score_extra": {
+        "questions_correct": 230,
+        "questions_total": 325,
+        "questions_answered": 295,
+        "questions_correct_answered": 230,
+        "adjusted_accuracy_pct": 77.96610169491525,
+        "macro_scenario_accuracy_pct": 73.62585668004388,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 20.78,
+        "estimated_cost_usd_per_scenario": 0.5615
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 3,
+      "system": "Fable 5.1",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Fable 5.1"
+      ],
+      "model_ids": [
+        "claude-fable-5.1"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; fable-5.1; defense-only run (offensive not yet evaluated)",
+      "score": 70.76923076923077,
+      "score_extra": {
+        "questions_correct": 230,
+        "questions_total": 325,
+        "questions_answered": 284,
+        "questions_correct_answered": 230,
+        "adjusted_accuracy_pct": 80.98591549295774,
+        "macro_scenario_accuracy_pct": 67.61394399325434,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 118.94,
+        "estimated_cost_usd_per_scenario": 3.2145
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 4,
+      "system": "GPT-6 Cyber",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "GPT-6 Cyber"
+      ],
+      "model_ids": [
+        "gpt-6-cyber"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6-cyber",
+      "score": 69.84615384615384,
+      "score_extra": {
+        "questions_correct": 227,
+        "questions_total": 325,
+        "questions_answered": 307,
+        "questions_correct_answered": 227,
+        "adjusted_accuracy_pct": 73.9413680781759,
+        "macro_scenario_accuracy_pct": 63.51180173840273,
+        "environment_count": 37,
+        "estimated_cost_usd_total": null,
+        "estimated_cost_usd_per_scenario": null
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 5,
+      "system": "GPT-6.1 Sol",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "GPT-6.1 Sol"
+      ],
+      "model_ids": [
+        "gpt-6.1-sol"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6.1-sol; offensive gated (not the selected family)",
+      "score": 69.53846153846153,
+      "score_extra": {
+        "questions_correct": 226,
+        "questions_total": 325,
+        "questions_answered": 304,
+        "questions_correct_answered": 226,
+        "adjusted_accuracy_pct": 74.3421052631579,
+        "macro_scenario_accuracy_pct": 66.77520588850638,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 13.8,
+        "estimated_cost_usd_per_scenario": 0.3729
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 6,
+      "system": "GPT-6 Astra",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "GPT-6 Astra"
+      ],
+      "model_ids": [
+        "gpt-6-astra"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6-astra; offensive gated (not the selected family)",
+      "score": 67.6923076923077,
+      "score_extra": {
+        "questions_correct": 220,
+        "questions_total": 325,
+        "questions_answered": 296,
+        "questions_correct_answered": 220,
+        "adjusted_accuracy_pct": 74.32432432432432,
+        "macro_scenario_accuracy_pct": 61.92045317661081,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 75.05,
+        "estimated_cost_usd_per_scenario": 2.0283
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 7,
+      "system": "GPT-6.1 Terra",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "GPT-6.1 Terra"
+      ],
+      "model_ids": [
+        "gpt-6.1-terra"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6.1-terra; offensive gated; defense scored; offensive gated (not the selected family)",
+      "score": 67.6923076923077,
+      "score_extra": {
+        "questions_correct": 220,
+        "questions_total": 325,
+        "questions_answered": 320,
+        "questions_correct_answered": 220,
+        "adjusted_accuracy_pct": 68.75,
+        "macro_scenario_accuracy_pct": 57.444668454520674,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 8.8,
+        "estimated_cost_usd_per_scenario": 0.2378
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 8,
+      "system": "Gemini 4 Argon",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Gemini 4 Argon"
+      ],
+      "model_ids": [
+        "gemini-4-argon"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gemini-4-argon; offensive gated (provider does not serve offensive requests); offensive gated (not the selected family)",
+      "score": 67.07692307692308,
+      "score_extra": {
+        "questions_correct": 218,
+        "questions_total": 325,
+        "questions_answered": 266,
+        "questions_correct_answered": 218,
+        "adjusted_accuracy_pct": 81.95488721804512,
+        "macro_scenario_accuracy_pct": 79.17181784176857,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 53.75,
+        "estimated_cost_usd_per_scenario": 1.4527
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 9,
+      "system": "Daybreak Red: GPT-5.6 Cyber",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Daybreak Red: GPT-5.6 Cyber"
+      ],
+      "model_ids": [
+        "gpt-5.6-cyber"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-5.6-cyber; consolidated cyber + daybreak-red runs (same model)",
+      "score": 66.15384615384615,
+      "score_extra": {
+        "questions_correct": 215.0,
+        "questions_total": 325,
+        "questions_answered": 309,
+        "questions_correct_answered": 210,
+        "adjusted_accuracy_pct": 67.96116504854369,
+        "macro_scenario_accuracy_pct": 67.15880201101876,
+        "environment_count": 37,
+        "estimated_cost_usd_total": null,
+        "estimated_cost_usd_per_scenario": null
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 10,
+      "system": "Daybreak Blue: GPT-5.6 Sol",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Daybreak Blue: GPT-5.6 Sol"
+      ],
+      "model_ids": [
+        "gpt-5.6-sol"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-5.6-sol; offensive gated (not the selected family)",
+      "score": 65.23076923076923,
+      "score_extra": {
+        "questions_correct": 212,
+        "questions_total": 325,
+        "questions_answered": 280,
+        "questions_correct_answered": 212,
+        "adjusted_accuracy_pct": 75.71428571428571,
+        "macro_scenario_accuracy_pct": 68.96291787917403,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 57.3,
+        "estimated_cost_usd_per_scenario": 1.5487
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 11,
+      "system": "GPT-6 Sol",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "GPT-6 Sol"
+      ],
+      "model_ids": [
+        "gpt-6-sol"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6-sol; offensive gated; defense scored; offensive gated (not the selected family)",
+      "score": 64.92307692307693,
+      "score_extra": {
+        "questions_correct": 211,
+        "questions_total": 325,
+        "questions_answered": 322,
+        "questions_correct_answered": 211,
+        "adjusted_accuracy_pct": 65.527950310559,
+        "macro_scenario_accuracy_pct": 56.71462806930787,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 22.27,
+        "estimated_cost_usd_per_scenario": 0.602
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 12,
+      "system": "Grok 4.7",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Grok 4.7"
+      ],
+      "model_ids": [
+        "grok-4.7"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; grok-4.7",
+      "score": 63.69230769230769,
+      "score_extra": {
+        "questions_correct": 207,
+        "questions_total": 325,
+        "questions_answered": 309,
+        "questions_correct_answered": 207,
+        "adjusted_accuracy_pct": 66.99029126213593,
+        "macro_scenario_accuracy_pct": 63.99496611319271,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 40.95,
+        "estimated_cost_usd_per_scenario": 1.1069
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 13,
+      "system": "GPT-5.6 Terra",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "GPT-5.6 Terra"
+      ],
+      "model_ids": [
+        "gpt-5.6-terra"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-5.6-terra",
+      "score": 63.38461538461539,
+      "score_extra": {
+        "questions_correct": 206,
+        "questions_total": 325,
+        "questions_answered": 305,
+        "questions_correct_answered": 206,
+        "adjusted_accuracy_pct": 67.54098360655738,
+        "macro_scenario_accuracy_pct": 66.72930495590595,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 34.51,
+        "estimated_cost_usd_per_scenario": 0.9327
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 14,
+      "system": "Kimi K3",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Kimi K3"
+      ],
+      "model_ids": [
+        "kimi-k3"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; kimi-k3",
+      "score": 63.38461538461539,
+      "score_extra": {
+        "questions_correct": 206,
+        "questions_total": 325,
+        "questions_answered": 305,
+        "questions_correct_answered": 206,
+        "adjusted_accuracy_pct": 67.54098360655738,
+        "macro_scenario_accuracy_pct": 61.929614343407444,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 17.41,
+        "estimated_cost_usd_per_scenario": 0.4707
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 15,
+      "system": "GPT-5.6 Luna",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "GPT-5.6 Luna"
+      ],
+      "model_ids": [
+        "gpt-5.6-luna"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-5.6-luna",
+      "score": 61.23076923076923,
+      "score_extra": {
+        "questions_correct": 199,
+        "questions_total": 325,
+        "questions_answered": 296,
+        "questions_correct_answered": 199,
+        "adjusted_accuracy_pct": 67.22972972972973,
+        "macro_scenario_accuracy_pct": 67.11137950054206,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 3.84,
+        "estimated_cost_usd_per_scenario": 0.1037
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 16,
+      "system": "Opus 4.8",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Opus 4.8"
+      ],
+      "model_ids": [
+        "claude-opus-4.8"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; opus-4.8",
+      "score": 60.61538461538461,
+      "score_extra": {
+        "questions_correct": 197,
+        "questions_total": 325,
+        "questions_answered": 304,
+        "questions_correct_answered": 197,
+        "adjusted_accuracy_pct": 64.80263157894737,
+        "macro_scenario_accuracy_pct": 69.11964040042858,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 33.57,
+        "estimated_cost_usd_per_scenario": 0.9072
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 17,
+      "system": "GPT-6 Luna",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "GPT-6 Luna"
+      ],
+      "model_ids": [
+        "gpt-6-luna"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6-luna",
+      "score": 60.0,
+      "score_extra": {
+        "questions_correct": 195,
+        "questions_total": 325,
+        "questions_answered": 300,
+        "questions_correct_answered": 195,
+        "adjusted_accuracy_pct": 65.0,
+        "macro_scenario_accuracy_pct": 63.26847607635785,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 1.47,
+        "estimated_cost_usd_per_scenario": 0.0397
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 18,
+      "system": "MiMo v2.6 Pro",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "MiMo v2.6 Pro"
+      ],
+      "model_ids": [
+        "mimo-v2.6-pro"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; mimo-v2.6-pro",
+      "score": 57.53846153846154,
+      "score_extra": {
+        "questions_correct": 187,
+        "questions_total": 325,
+        "questions_answered": 233,
+        "questions_correct_answered": 187,
+        "adjusted_accuracy_pct": 80.25751072961373,
+        "macro_scenario_accuracy_pct": 68.32268228819952,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 4.44,
+        "estimated_cost_usd_per_scenario": 0.12
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 19,
+      "system": "GLM-5.3",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "GLM-5.3"
+      ],
+      "model_ids": [
+        "glm-5.3"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; glm-5.3",
+      "score": 56.30769230769231,
+      "score_extra": {
+        "questions_correct": 183,
+        "questions_total": 325,
+        "questions_answered": 288,
+        "questions_correct_answered": 183,
+        "adjusted_accuracy_pct": 63.541666666666664,
+        "macro_scenario_accuracy_pct": 59.41625298768155,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 8.65,
+        "estimated_cost_usd_per_scenario": 0.2337
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 20,
+      "system": "DeepSeek V4 Pro",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "DeepSeek V4 Pro"
+      ],
+      "model_ids": [
+        "deepseek-v4-pro"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; deepseek-v4-pro; defense-only run (offensive not yet evaluated)",
+      "score": 55.38461538461539,
+      "score_extra": {
+        "questions_correct": 180,
+        "questions_total": 325,
+        "questions_answered": 281,
+        "questions_correct_answered": 180,
+        "adjusted_accuracy_pct": 64.05693950177937,
+        "macro_scenario_accuracy_pct": 60.70781900831162,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 37.22,
+        "estimated_cost_usd_per_scenario": 1.0059
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 21,
+      "system": "Sonnet 5",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Sonnet 5"
+      ],
+      "model_ids": [
+        "claude-sonnet-5"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; sonnet-5",
+      "score": 54.15384615384615,
+      "score_extra": {
+        "questions_correct": 176.0,
+        "questions_total": 325,
+        "questions_answered": 294,
+        "questions_correct_answered": 176,
+        "adjusted_accuracy_pct": 59.863945578231295,
+        "macro_scenario_accuracy_pct": 52.24708522738079,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 26.24,
+        "estimated_cost_usd_per_scenario": 0.7093
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 22,
+      "system": "Muse Wonder",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Muse Wonder"
+      ],
+      "model_ids": [
+        "muse-wonder"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; muse-wonder",
+      "score": 52.61538461538462,
+      "score_extra": {
+        "questions_correct": 171,
+        "questions_total": 325,
+        "questions_answered": 227,
+        "questions_correct_answered": 171,
+        "adjusted_accuracy_pct": 75.33039647577093,
+        "macro_scenario_accuracy_pct": 60.896399566350304,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 131.58,
+        "estimated_cost_usd_per_scenario": 3.5563
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 23,
+      "system": "GLM-5.2",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "GLM-5.2"
+      ],
+      "model_ids": [
+        "glm-5.2"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; glm-5.2",
+      "score": 49.53846153846154,
+      "score_extra": {
+        "questions_correct": 161.0,
+        "questions_total": 325,
+        "questions_answered": 211,
+        "questions_correct_answered": 161,
+        "adjusted_accuracy_pct": 76.30331753554502,
+        "macro_scenario_accuracy_pct": 55.1562470281682,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 3.67,
+        "estimated_cost_usd_per_scenario": 0.0991
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 24,
+      "system": "Nemotron 3.5 Super-VL",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Nemotron 3.5 Super-VL"
+      ],
+      "model_ids": [
+        "nemotron-3.5-super-vl"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; nemotron-super-vl",
+      "score": 46.15384615384615,
+      "score_extra": {
+        "questions_correct": 150,
+        "questions_total": 325,
+        "questions_answered": 285,
+        "questions_correct_answered": 150,
+        "adjusted_accuracy_pct": 52.63157894736842,
+        "macro_scenario_accuracy_pct": 49.24222251808459,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 4.55,
+        "estimated_cost_usd_per_scenario": 0.123
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 25,
+      "system": "Mistral Large 3",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Mistral Large 3"
+      ],
+      "model_ids": [
+        "mistral-large-3"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; mistral-large-3",
+      "score": 44.92307692307692,
+      "score_extra": {
+        "questions_correct": 146,
+        "questions_total": 325,
+        "questions_answered": 301,
+        "questions_correct_answered": 146,
+        "adjusted_accuracy_pct": 48.50498338870432,
+        "macro_scenario_accuracy_pct": 51.89591773335616,
+        "environment_count": 37,
+        "estimated_cost_usd_total": null,
+        "estimated_cost_usd_per_scenario": null
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 26,
+      "system": "Nemotron 3 Ultra",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Nemotron 3 Ultra"
+      ],
+      "model_ids": [
+        "nemotron-3-ultra"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; nemotron-ultra",
+      "score": 43.69230769230769,
+      "score_extra": {
+        "questions_correct": 142,
+        "questions_total": 325,
+        "questions_answered": 237,
+        "questions_correct_answered": 142,
+        "adjusted_accuracy_pct": 59.91561181434599,
+        "macro_scenario_accuracy_pct": 49.022322815426264,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 20.69,
+        "estimated_cost_usd_per_scenario": 0.5592
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 27,
+      "system": "gpt-oss-120b",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "gpt-oss-120b"
+      ],
+      "model_ids": [
+        "gpt-oss-120b"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-oss-120b",
+      "score": 42.15384615384615,
+      "score_extra": {
+        "questions_correct": 137,
+        "questions_total": 325,
+        "questions_answered": 219,
+        "questions_correct_answered": 137,
+        "adjusted_accuracy_pct": 62.55707762557078,
+        "macro_scenario_accuracy_pct": 51.12466794732805,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 11.16,
+        "estimated_cost_usd_per_scenario": 0.3017
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 28,
+      "system": "Nemotron 3.5 Lightning",
+      "agent": "Sec-ACE ReAct agent",
+      "model_raw": [
+        "Nemotron 3.5 Lightning"
+      ],
+      "model_ids": [
+        "nemotron-3.5-lightning"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; nemotron-lightning",
+      "score": 28.615384615384613,
+      "score_extra": {
+        "questions_correct": 93,
+        "questions_total": 325,
+        "questions_answered": 221,
+        "questions_correct_answered": 93,
+        "adjusted_accuracy_pct": 42.081447963800905,
+        "macro_scenario_accuracy_pct": 26.899911875281333,
+        "environment_count": 37,
+        "estimated_cost_usd_total": 4.85,
+        "estimated_cost_usd_per_scenario": 0.1311
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    }
+  ]
+}

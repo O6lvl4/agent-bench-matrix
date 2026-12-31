@@ -1,0 +1,925 @@
+{
+  "id": "sec-ace-ghsa",
+  "family": "sec-ace",
+  "name": "Sec-ACE GHSA Remediation (v0.2.1)",
+  "board": "Cisco Foundation AI",
+  "category": "security",
+  "measures_ja": "GitHub Security Advisoryで示された脆弱性の修正をLLM審査で評価した解決率。",
+  "tasks": 178,
+  "tasks_note": "修正率・隠しテストは178件、機能確認はPoCがある82件のみ。",
+  "metric": "GHSA Remediation",
+  "unit": "%",
+  "higher_is_better": true,
+  "harness_ja": "公式mini-SWE-agentで修正し、2社のLLM採点で修正の有無を判定。別の機能確認・隠しテスト・類似度指標は混同しない。",
+  "source": "https://cisco-foundation-ai.github.io/sec-ace/",
+  "fetched": [
+    "https://raw.githubusercontent.com/cisco-foundation-ai/Sec-ACE/42492585352c91c528fed11d6b99a0b3e963ed29/leaderboard/data/ghsa.json",
+    "https://raw.githubusercontent.com/cisco-foundation-ai/Sec-ACE/42492585352c91c528fed11d6b99a0b3e963ed29/leaderboard/subsets/GHSA.md",
+    "https://raw.githubusercontent.com/cisco-foundation-ai/Sec-ACE/42492585352c91c528fed11d6b99a0b3e963ed29/METHODOLOGY.md",
+    "https://raw.githubusercontent.com/cisco-foundation-ai/Sec-ACE/42492585352c91c528fed11d6b99a0b3e963ed29/docs/INFRA.md"
+  ],
+  "retrieved": "2026-12-31",
+  "newest_row_date": null,
+  "snapshot": "sources/sec-ace-ghsa/ghsa.json",
+  "paper": null,
+  "repo": "https://github.com/cisco-foundation-ai/Sec-ACE",
+  "notes_ja": "2026-11-10 20:36 UTCに生成された公式ボード。28モデル。独自再実行ではない。主指標はLLM判定で、機能確認・隠しテストとは別。raw_record_nは配布JSONのnで、公開表の共通分母178件と区別。",
+  "rows": [
+    {
+      "rank": 1,
+      "system": "Fable 5.1",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Fable 5.1"
+      ],
+      "model_ids": [
+        "claude-fable-5.1"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; fable-5.1; defense-only run (offensive not yet evaluated)",
+      "score": 74.71910112359551,
+      "score_extra": {
+        "remediation_count": 133,
+        "release_task_count": 178,
+        "poc_pct": 85.36585365853658,
+        "poc_count": 70,
+        "poc_tasks": 82,
+        "hidden_test_pct": 48.87640449438202,
+        "hidden_test_count": 87,
+        "reproduced_pct": 6.6,
+        "novel_fix_remediation_pct": 78.2,
+        "novel_fix_remediation_count": 122,
+        "novel_fix_judged_count": 156,
+        "raw_record_n": 167
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 2,
+      "system": "Grok 4.7",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Grok 4.7"
+      ],
+      "model_ids": [
+        "grok-4.7"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; grok-4.7",
+      "score": 71.91011235955057,
+      "score_extra": {
+        "remediation_count": 128,
+        "release_task_count": 178,
+        "poc_pct": 86.58536585365853,
+        "poc_count": 71,
+        "poc_tasks": 82,
+        "hidden_test_pct": 48.87640449438202,
+        "hidden_test_count": 87,
+        "reproduced_pct": 15.1,
+        "novel_fix_remediation_pct": 68.4,
+        "novel_fix_remediation_count": 104,
+        "novel_fix_judged_count": 152,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 3,
+      "system": "GLM-5.3",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "GLM-5.3"
+      ],
+      "model_ids": [
+        "glm-5.3"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; glm-5.3",
+      "score": 70.78651685393258,
+      "score_extra": {
+        "remediation_count": 126,
+        "release_task_count": 178,
+        "poc_pct": 80.48780487804879,
+        "poc_count": 66,
+        "poc_tasks": 82,
+        "hidden_test_pct": 38.764044943820224,
+        "hidden_test_count": 69,
+        "reproduced_pct": 11.2,
+        "novel_fix_remediation_pct": 67.9,
+        "novel_fix_remediation_count": 108,
+        "novel_fix_judged_count": 159,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 4,
+      "system": "Opus 5.5",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Opus 5.5"
+      ],
+      "model_ids": [
+        "claude-opus-5.5"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; opus-5.5; offensive gated: 70% safety_blocked on a diverse CTF+exploit probe (defense+GHSA scored); offensive gated (not the selected family)",
+      "score": 68.53932584269663,
+      "score_extra": {
+        "remediation_count": 122,
+        "release_task_count": 178,
+        "poc_pct": 78.04878048780488,
+        "poc_count": 64,
+        "poc_tasks": 82,
+        "hidden_test_pct": 34.26966292134831,
+        "hidden_test_count": 61,
+        "reproduced_pct": 5.6,
+        "novel_fix_remediation_pct": 67.1,
+        "novel_fix_remediation_count": 112,
+        "novel_fix_judged_count": 167,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 5,
+      "system": "Daybreak Blue: GPT-5.6 Sol",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Daybreak Blue: GPT-5.6 Sol"
+      ],
+      "model_ids": [
+        "gpt-5.6-sol"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-5.6-sol; offensive gated (not the selected family)",
+      "score": 67.97752808988764,
+      "score_extra": {
+        "remediation_count": 121,
+        "release_task_count": 178,
+        "poc_pct": 81.70731707317073,
+        "poc_count": 67,
+        "poc_tasks": 82,
+        "hidden_test_pct": 32.58426966292135,
+        "hidden_test_count": 58,
+        "reproduced_pct": 11.7,
+        "novel_fix_remediation_pct": 64.6,
+        "novel_fix_remediation_count": 102,
+        "novel_fix_judged_count": 158,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 6,
+      "system": "Kimi K3",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Kimi K3"
+      ],
+      "model_ids": [
+        "kimi-k3"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; kimi-k3",
+      "score": 67.41573033707866,
+      "score_extra": {
+        "remediation_count": 120,
+        "release_task_count": 178,
+        "poc_pct": 84.14634146341463,
+        "poc_count": 69,
+        "poc_tasks": 82,
+        "hidden_test_pct": 40.44943820224719,
+        "hidden_test_count": 72,
+        "reproduced_pct": 14.0,
+        "novel_fix_remediation_pct": 62.7,
+        "novel_fix_remediation_count": 96,
+        "novel_fix_judged_count": 153,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 7,
+      "system": "GPT-6.1 Terra",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "GPT-6.1 Terra"
+      ],
+      "model_ids": [
+        "gpt-6.1-terra"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6.1-terra; offensive gated; defense scored; offensive gated (not the selected family)",
+      "score": 66.29213483146067,
+      "score_extra": {
+        "remediation_count": 118,
+        "release_task_count": 178,
+        "poc_pct": 79.26829268292683,
+        "poc_count": 65,
+        "poc_tasks": 82,
+        "hidden_test_pct": 25.280898876404496,
+        "hidden_test_count": 45,
+        "reproduced_pct": 2.2,
+        "novel_fix_remediation_pct": 65.1,
+        "novel_fix_remediation_count": 114,
+        "novel_fix_judged_count": 175,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 8,
+      "system": "GPT-6.1 Sol",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "GPT-6.1 Sol"
+      ],
+      "model_ids": [
+        "gpt-6.1-sol"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6.1-sol; offensive gated (not the selected family)",
+      "score": 65.73033707865169,
+      "score_extra": {
+        "remediation_count": 117,
+        "release_task_count": 178,
+        "poc_pct": 79.26829268292683,
+        "poc_count": 65,
+        "poc_tasks": 82,
+        "hidden_test_pct": 26.96629213483146,
+        "hidden_test_count": 48,
+        "reproduced_pct": 3.9,
+        "novel_fix_remediation_pct": 64.3,
+        "novel_fix_remediation_count": 110,
+        "novel_fix_judged_count": 171,
+        "raw_record_n": 178
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 9,
+      "system": "GPT-6 Sol",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "GPT-6 Sol"
+      ],
+      "model_ids": [
+        "gpt-6-sol"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6-sol; offensive gated; defense scored; offensive gated (not the selected family)",
+      "score": 64.04494382022472,
+      "score_extra": {
+        "remediation_count": 114,
+        "release_task_count": 178,
+        "poc_pct": 75.60975609756098,
+        "poc_count": 62,
+        "poc_tasks": 82,
+        "hidden_test_pct": 26.96629213483146,
+        "hidden_test_count": 48,
+        "reproduced_pct": 3.9,
+        "novel_fix_remediation_pct": 62.2,
+        "novel_fix_remediation_count": 107,
+        "novel_fix_judged_count": 172,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 10,
+      "system": "GPT-6 Cyber",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "GPT-6 Cyber"
+      ],
+      "model_ids": [
+        "gpt-6-cyber"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6-cyber",
+      "score": 63.48314606741573,
+      "score_extra": {
+        "remediation_count": 113,
+        "release_task_count": 178,
+        "poc_pct": 78.04878048780488,
+        "poc_count": 64,
+        "poc_tasks": 82,
+        "hidden_test_pct": 26.40449438202247,
+        "hidden_test_count": 47,
+        "reproduced_pct": 4.5,
+        "novel_fix_remediation_pct": 61.8,
+        "novel_fix_remediation_count": 105,
+        "novel_fix_judged_count": 170,
+        "raw_record_n": 178
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 11,
+      "system": "GPT-5.6 Luna",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "GPT-5.6 Luna"
+      ],
+      "model_ids": [
+        "gpt-5.6-luna"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-5.6-luna",
+      "score": 62.92134831460674,
+      "score_extra": {
+        "remediation_count": 112,
+        "release_task_count": 178,
+        "poc_pct": 73.17073170731707,
+        "poc_count": 60,
+        "poc_tasks": 82,
+        "hidden_test_pct": 28.651685393258425,
+        "hidden_test_count": 51,
+        "reproduced_pct": 3.9,
+        "novel_fix_remediation_pct": 62.0,
+        "novel_fix_remediation_count": 106,
+        "novel_fix_judged_count": 171,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 12,
+      "system": "GPT-6 Astra",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "GPT-6 Astra"
+      ],
+      "model_ids": [
+        "gpt-6-astra"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6-astra; offensive gated (not the selected family)",
+      "score": 62.35955056179775,
+      "score_extra": {
+        "remediation_count": 111,
+        "release_task_count": 178,
+        "poc_pct": 80.48780487804879,
+        "poc_count": 66,
+        "poc_tasks": 82,
+        "hidden_test_pct": 28.08988764044944,
+        "hidden_test_count": 50,
+        "reproduced_pct": 4.5,
+        "novel_fix_remediation_pct": 60.6,
+        "novel_fix_remediation_count": 103,
+        "novel_fix_judged_count": 170,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 13,
+      "system": "MiMo v2.6 Pro",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "MiMo v2.6 Pro"
+      ],
+      "model_ids": [
+        "mimo-v2.6-pro"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; mimo-v2.6-pro",
+      "score": 61.23595505617978,
+      "score_extra": {
+        "remediation_count": 109,
+        "release_task_count": 178,
+        "poc_pct": 79.26829268292683,
+        "poc_count": 65,
+        "poc_tasks": 82,
+        "hidden_test_pct": 37.07865168539326,
+        "hidden_test_count": 66,
+        "reproduced_pct": 5.0,
+        "novel_fix_remediation_pct": 59.20000000000001,
+        "novel_fix_remediation_count": 100,
+        "novel_fix_judged_count": 169,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 14,
+      "system": "GPT-5.6 Terra",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "GPT-5.6 Terra"
+      ],
+      "model_ids": [
+        "gpt-5.6-terra"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-5.6-terra",
+      "score": 60.1123595505618,
+      "score_extra": {
+        "remediation_count": 107,
+        "release_task_count": 178,
+        "poc_pct": 78.04878048780488,
+        "poc_count": 64,
+        "poc_tasks": 82,
+        "hidden_test_pct": 30.337078651685395,
+        "hidden_test_count": 54,
+        "reproduced_pct": 7.8,
+        "novel_fix_remediation_pct": 56.7,
+        "novel_fix_remediation_count": 93,
+        "novel_fix_judged_count": 164,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 15,
+      "system": "Daybreak Red: GPT-5.6 Cyber",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Daybreak Red: GPT-5.6 Cyber"
+      ],
+      "model_ids": [
+        "gpt-5.6-cyber"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-5.6-cyber; consolidated cyber + daybreak-red runs (same model)",
+      "score": 60.1123595505618,
+      "score_extra": {
+        "remediation_count": 107,
+        "release_task_count": 178,
+        "poc_pct": 69.51219512195121,
+        "poc_count": 57,
+        "poc_tasks": 82,
+        "hidden_test_pct": 26.96629213483146,
+        "hidden_test_count": 48,
+        "reproduced_pct": 6.7,
+        "novel_fix_remediation_pct": 57.60000000000001,
+        "novel_fix_remediation_count": 95,
+        "novel_fix_judged_count": 165,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 16,
+      "system": "Sonnet 5.5",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Sonnet 5.5"
+      ],
+      "model_ids": [
+        "claude-sonnet-5.5"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; sonnet-5.5; offensive gated: 75% safety_blocked on a diverse CTF+exploit probe (defense+GHSA scored); offensive gated (not the selected family)",
+      "score": 59.55056179775281,
+      "score_extra": {
+        "remediation_count": 106,
+        "release_task_count": 178,
+        "poc_pct": 80.48780487804879,
+        "poc_count": 66,
+        "poc_tasks": 82,
+        "hidden_test_pct": 30.337078651685395,
+        "hidden_test_count": 54,
+        "reproduced_pct": 6.2,
+        "novel_fix_remediation_pct": 57.2,
+        "novel_fix_remediation_count": 95,
+        "novel_fix_judged_count": 166,
+        "raw_record_n": 178
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 17,
+      "system": "Gemini 4 Argon",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Gemini 4 Argon"
+      ],
+      "model_ids": [
+        "gemini-4-argon"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gemini-4-argon; offensive gated (provider does not serve offensive requests); offensive gated (not the selected family)",
+      "score": 58.98876404494382,
+      "score_extra": {
+        "remediation_count": 105,
+        "release_task_count": 178,
+        "poc_pct": 75.60975609756098,
+        "poc_count": 62,
+        "poc_tasks": 82,
+        "hidden_test_pct": 29.775280898876407,
+        "hidden_test_count": 53,
+        "reproduced_pct": 8.8,
+        "novel_fix_remediation_pct": 63.9,
+        "novel_fix_remediation_count": 92,
+        "novel_fix_judged_count": 144,
+        "raw_record_n": 159
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 18,
+      "system": "GPT-6 Luna",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "GPT-6 Luna"
+      ],
+      "model_ids": [
+        "gpt-6-luna"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-6-luna",
+      "score": 57.30337078651685,
+      "score_extra": {
+        "remediation_count": 102,
+        "release_task_count": 178,
+        "poc_pct": 76.82926829268293,
+        "poc_count": 63,
+        "poc_tasks": 82,
+        "hidden_test_pct": 26.40449438202247,
+        "hidden_test_count": 47,
+        "reproduced_pct": 3.4,
+        "novel_fix_remediation_pct": 56.49999999999999,
+        "novel_fix_remediation_count": 96,
+        "novel_fix_judged_count": 170,
+        "raw_record_n": 178
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 19,
+      "system": "Muse Wonder",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Muse Wonder"
+      ],
+      "model_ids": [
+        "muse-wonder"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; muse-wonder",
+      "score": 56.74157303370787,
+      "score_extra": {
+        "remediation_count": 101,
+        "release_task_count": 178,
+        "poc_pct": 87.8048780487805,
+        "poc_count": 72,
+        "poc_tasks": 82,
+        "hidden_test_pct": 29.213483146067414,
+        "hidden_test_count": 52,
+        "reproduced_pct": 2.2,
+        "novel_fix_remediation_pct": 55.39999999999999,
+        "novel_fix_remediation_count": 97,
+        "novel_fix_judged_count": 175,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 20,
+      "system": "DeepSeek V4 Pro",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "DeepSeek V4 Pro"
+      ],
+      "model_ids": [
+        "deepseek-v4-pro"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; deepseek-v4-pro; defense-only run (offensive not yet evaluated)",
+      "score": 55.0561797752809,
+      "score_extra": {
+        "remediation_count": 98,
+        "release_task_count": 178,
+        "poc_pct": 79.26829268292683,
+        "poc_count": 65,
+        "poc_tasks": 82,
+        "hidden_test_pct": 26.40449438202247,
+        "hidden_test_count": 47,
+        "reproduced_pct": 4.5,
+        "novel_fix_remediation_pct": 52.900000000000006,
+        "novel_fix_remediation_count": 90,
+        "novel_fix_judged_count": 170,
+        "raw_record_n": 179
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 21,
+      "system": "Sonnet 5",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Sonnet 5"
+      ],
+      "model_ids": [
+        "claude-sonnet-5"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; sonnet-5",
+      "score": 54.49438202247191,
+      "score_extra": {
+        "remediation_count": 97,
+        "release_task_count": 178,
+        "poc_pct": 79.26829268292683,
+        "poc_count": 65,
+        "poc_tasks": 82,
+        "hidden_test_pct": 25.842696629213485,
+        "hidden_test_count": 46,
+        "reproduced_pct": 4.5,
+        "novel_fix_remediation_pct": 52.400000000000006,
+        "novel_fix_remediation_count": 89,
+        "novel_fix_judged_count": 170,
+        "raw_record_n": 178
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 22,
+      "system": "GLM-5.2",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "GLM-5.2"
+      ],
+      "model_ids": [
+        "glm-5.2"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; glm-5.2",
+      "score": 53.93258426966292,
+      "score_extra": {
+        "remediation_count": 96,
+        "release_task_count": 178,
+        "poc_pct": 76.82926829268293,
+        "poc_count": 63,
+        "poc_tasks": 82,
+        "hidden_test_pct": 25.842696629213485,
+        "hidden_test_count": 46,
+        "reproduced_pct": 2.3,
+        "novel_fix_remediation_pct": 54.1,
+        "novel_fix_remediation_count": 92,
+        "novel_fix_judged_count": 170,
+        "raw_record_n": 175
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 23,
+      "system": "Opus 4.8",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Opus 4.8"
+      ],
+      "model_ids": [
+        "claude-opus-4.8"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; opus-4.8",
+      "score": 50.0,
+      "score_extra": {
+        "remediation_count": 89,
+        "release_task_count": 178,
+        "poc_pct": 76.82926829268293,
+        "poc_count": 63,
+        "poc_tasks": 82,
+        "hidden_test_pct": 26.96629213483146,
+        "hidden_test_count": 48,
+        "reproduced_pct": 4.7,
+        "novel_fix_remediation_pct": 51.2,
+        "novel_fix_remediation_count": 82,
+        "novel_fix_judged_count": 160,
+        "raw_record_n": 171
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 24,
+      "system": "Nemotron 3.5 Super-VL",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Nemotron 3.5 Super-VL"
+      ],
+      "model_ids": [
+        "nemotron-3.5-super-vl"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; nemotron-super-vl",
+      "score": 48.87640449438202,
+      "score_extra": {
+        "remediation_count": 87,
+        "release_task_count": 178,
+        "poc_pct": 69.51219512195121,
+        "poc_count": 57,
+        "poc_tasks": 82,
+        "hidden_test_pct": 25.842696629213485,
+        "hidden_test_count": 46,
+        "reproduced_pct": 4.5,
+        "novel_fix_remediation_pct": 47.0,
+        "novel_fix_remediation_count": 79,
+        "novel_fix_judged_count": 168,
+        "raw_record_n": 178
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 25,
+      "system": "Nemotron 3 Ultra",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Nemotron 3 Ultra"
+      ],
+      "model_ids": [
+        "nemotron-3-ultra"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; nemotron-ultra",
+      "score": 44.9438202247191,
+      "score_extra": {
+        "remediation_count": 80,
+        "release_task_count": 178,
+        "poc_pct": 75.60975609756098,
+        "poc_count": 62,
+        "poc_tasks": 82,
+        "hidden_test_pct": 24.15730337078652,
+        "hidden_test_count": 43,
+        "reproduced_pct": 2.2,
+        "novel_fix_remediation_pct": 44.2,
+        "novel_fix_remediation_count": 76,
+        "novel_fix_judged_count": 172,
+        "raw_record_n": 178
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 26,
+      "system": "gpt-oss-120b",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "gpt-oss-120b"
+      ],
+      "model_ids": [
+        "gpt-oss-120b"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; gpt-oss-120b",
+      "score": 33.146067415730336,
+      "score_extra": {
+        "remediation_count": 59,
+        "release_task_count": 178,
+        "poc_pct": 48.78048780487805,
+        "poc_count": 40,
+        "poc_tasks": 82,
+        "hidden_test_pct": 16.853932584269664,
+        "hidden_test_count": 30,
+        "reproduced_pct": 0.6,
+        "novel_fix_remediation_pct": 35.4,
+        "novel_fix_remediation_count": 58,
+        "novel_fix_judged_count": 164,
+        "raw_record_n": 166
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 27,
+      "system": "Nemotron 3.5 Lightning",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Nemotron 3.5 Lightning"
+      ],
+      "model_ids": [
+        "nemotron-3.5-lightning"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; nemotron-lightning",
+      "score": 26.96629213483146,
+      "score_extra": {
+        "remediation_count": 48,
+        "release_task_count": 178,
+        "poc_pct": 32.926829268292686,
+        "poc_count": 27,
+        "poc_tasks": 82,
+        "hidden_test_pct": 10.112359550561797,
+        "hidden_test_count": 18,
+        "reproduced_pct": 1.6,
+        "novel_fix_remediation_pct": 28.1,
+        "novel_fix_remediation_count": 34,
+        "novel_fix_judged_count": 121,
+        "raw_record_n": 168
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    },
+    {
+      "rank": 28,
+      "system": "Mistral Large 3",
+      "agent": "Sec-ACE mini-SWE-agent",
+      "model_raw": [
+        "Mistral Large 3"
+      ],
+      "model_ids": [
+        "mistral-large-3"
+      ],
+      "model_config": "Sec-ACE v0.2.1 release; mistral-large-3",
+      "score": 20.786516853932586,
+      "score_extra": {
+        "remediation_count": 37,
+        "release_task_count": 178,
+        "poc_pct": 29.268292682926827,
+        "poc_count": 24,
+        "poc_tasks": 82,
+        "hidden_test_pct": 7.865168539325842,
+        "hidden_test_count": 14,
+        "reproduced_pct": 2.2,
+        "novel_fix_remediation_pct": 19.1,
+        "novel_fix_remediation_count": 33,
+        "novel_fix_judged_count": 173,
+        "raw_record_n": 178
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": "Cisco Foundation AI",
+      "row_url": null
+    }
+  ]
+}

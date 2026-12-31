@@ -1,0 +1,14 @@
+{
+  "id": "source-refresh-2026-12-31",
+  "name": "公開ベンチマークの取得・比較条件の未確認（2026-12-31）",
+  "tried": [
+    "https://github.com/O6lvl4/agent-bench-matrix/blob/main/sources/audits/2026-12-31/source-check.json",
+    "https://huggingface.co/spaces/AssistantBench/leaderboard",
+    "https://swe-rebench.com/",
+    "https://osworld-v1.xlang.ai/",
+    "https://taubench.com/",
+    "https://taubench.com/assets/index-CySrBgFw.js"
+  ],
+  "reason_ja": "既存9分野170表のうち139表は同条件一致、31表は比較条件・取得状態未確認で保持（AssistantBench公式SpaceはRUNTIME_ERROR、GAIA2は503、τ系14表は公式データJSONが前回一致でもUI実装変更と旧JS 404により比較条件未確認）。新規6表の公開集計128行を追加。SWE Refactor BenchとFrontierHarnessは実行範囲の整合性確認が未了で保留。詳細は監査記録。",
+  "retrieved": "2026-12-31"
+}
