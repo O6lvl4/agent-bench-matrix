@@ -1,0 +1,15 @@
+{
+  "id": "source-refresh-2027-01-01",
+  "name": "公開ベンチマークの取得・比較条件の未確認（2027-01-01）",
+  "tried": [
+    "https://github.com/O6lvl4/agent-bench-matrix/blob/main/sources/audits/2027-01-01/source-check.json",
+    "https://huggingface.co/spaces/AssistantBench/leaderboard",
+    "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+    "https://swe-rebench.com/",
+    "https://osworld-v1.xlang.ai/",
+    "https://taubench.com/",
+    "https://taubench.com/voice-leaderboard.json"
+  ],
+  "reason_ja": "既存9分野176表のうち134表は同条件一致、1表APEXに同条件のGrok 5 maxを追加、40表は比較条件差等を保留、AssistantBenchは公式SpaceのRUNTIME_ERRORのため184行を保持。SWE-benchは公式ソースの既存行削除・タグ・値等の差があり同一範囲での更新を保留。SWE Live Go/Rustの新規量子化表記・分母は未確認。GAIA2は503、CyberGym等の比較条件差を保留。τ旧版では公式再計算による既存値変化を確認、比較条件の確認まで保留。別のτ³-Voice多言語v2は7構成のみ独立表として追加。詳細は監査記録。",
+  "retrieved": "2027-01-01"
+}

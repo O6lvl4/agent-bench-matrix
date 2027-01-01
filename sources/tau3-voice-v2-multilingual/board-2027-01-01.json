@@ -1,0 +1,2996 @@
+{
+  "source": "https://taubench.com/voice-leaderboard.json",
+  "retrieved": "2027-01-01",
+  "source_sha256": "164d9ee9cea471dcff9e228ed53d209aefb15c9b061bdd6d5662f84031e4d8ef",
+  "source_bytes": 158527,
+  "source_schema_version": 1,
+  "board_js": "https://taubench.com/assets/index-CySrBgFw.js",
+  "scope": "voice-v2 regional-release-data-v16; 18 equal-weight cells, 50 expected calls each; official displayed Task completion = 100 × summary.score; pass@1 macro average over cell scores. 7 admitted standard-scope configurations. Scores divide by cell scored_trials; infrastructure-error trials are recorded and not counted as failed scores. Original source has 9 merged packages; 8 overall, one overall pending standard classification excluded, one banking-only excluded. No row-level trace verification.",
+  "projection": [
+    {
+      "dir": "gpt-live-1_openai_2026-10-20",
+      "metadata": {
+        "model_name": "gpt-live-1",
+        "model_organization": "OpenAI",
+        "submitting_organization": "Sierra",
+        "submission_date": "2026-10-20",
+        "submission_type": "standard",
+        "references": [],
+        "notes": "Agent openai_live gpt-live-1 with the gpt-6-astra backend at medium reasoning effort, marin voice, provider-owned prompt templates. Frozen 2026-10-02 voice-v2 release calls (six languages, one trial per task, regular speech complexity), packaged from the saved export with the historical adapter. Caller simulator openai/gpt-5.5 (reasoning low).",
+        "schema_version": "benchmark-metadata-v1",
+        "agent_provider": "openai_live",
+        "agent_model": "gpt-live-1",
+        "evidence": "historical-voice-v2-2026-10-02",
+        "trajectories": "s3://sierra-tau-bench-public/submissions/gpt-live-1_openai_2026-10-20"
+      },
+      "submission": {
+        "frame": {
+          "benchmark_version": "voice-v2",
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline"
+            },
+            {
+              "language": "en",
+              "domain": "retail"
+            },
+            {
+              "language": "en",
+              "domain": "telecom"
+            },
+            {
+              "language": "es",
+              "domain": "airline"
+            },
+            {
+              "language": "es",
+              "domain": "retail"
+            },
+            {
+              "language": "es",
+              "domain": "telecom"
+            },
+            {
+              "language": "pt",
+              "domain": "airline"
+            },
+            {
+              "language": "pt",
+              "domain": "retail"
+            },
+            {
+              "language": "pt",
+              "domain": "telecom"
+            },
+            {
+              "language": "hi",
+              "domain": "airline"
+            },
+            {
+              "language": "hi",
+              "domain": "retail"
+            },
+            {
+              "language": "hi",
+              "domain": "telecom"
+            },
+            {
+              "language": "zh",
+              "domain": "airline"
+            },
+            {
+              "language": "zh",
+              "domain": "retail"
+            },
+            {
+              "language": "zh",
+              "domain": "telecom"
+            },
+            {
+              "language": "ko",
+              "domain": "airline"
+            },
+            {
+              "language": "ko",
+              "domain": "retail"
+            },
+            {
+              "language": "ko",
+              "domain": "telecom"
+            }
+          ]
+        },
+        "summary": {
+          "benchmark_version": "voice-v2",
+          "frame_revision": "regional-release-data-v16",
+          "condition_fingerprint": "b9cda6528787e2e2eb95e9aa13274aa9695ab3964105527e570cb4a9a84ed520",
+          "expected_trials": 900,
+          "scored_trials": 891,
+          "error_trials": 9,
+          "unscored_trials": 0,
+          "missing_trials": 0,
+          "complete": true,
+          "score": 0.7991257816257816,
+          "observed_score": 0.7991257816257816,
+          "by_language": {
+            "en": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8466666666666667,
+              "observed_score": 0.8466666666666667
+            },
+            "es": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            "pt": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7933333333333333,
+              "observed_score": 0.7933333333333333
+            },
+            "hi": {
+              "expected_trials": 150,
+              "scored_trials": 149,
+              "error_trials": 1,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.799047619047619,
+              "observed_score": 0.799047619047619
+            },
+            "zh": {
+              "expected_trials": 150,
+              "scored_trials": 142,
+              "error_trials": 8,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8023737373737373,
+              "observed_score": 0.8023737373737373
+            },
+            "ko": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7133333333333334,
+              "observed_score": 0.7133333333333334
+            }
+          },
+          "by_domain": {
+            "airline": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8333333333333333,
+              "observed_score": 0.8333333333333333
+            },
+            "retail": {
+              "expected_trials": 300,
+              "scored_trials": 298,
+              "error_trials": 2,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7286111111111111,
+              "observed_score": 0.7286111111111111
+            },
+            "telecom": {
+              "expected_trials": 300,
+              "scored_trials": 293,
+              "error_trials": 7,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8354329004329004,
+              "observed_score": 0.8354329004329004
+            }
+          },
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            {
+              "language": "en",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.74,
+              "observed_score": 0.74
+            },
+            {
+              "language": "en",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.94,
+              "observed_score": 0.94
+            },
+            {
+              "language": "es",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "es",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.72,
+              "observed_score": 0.72
+            },
+            {
+              "language": "es",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.96,
+              "observed_score": 0.96
+            },
+            {
+              "language": "pt",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            {
+              "language": "pt",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8,
+              "observed_score": 0.8
+            },
+            {
+              "language": "pt",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.72,
+              "observed_score": 0.72
+            },
+            {
+              "language": "hi",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "hi",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7,
+              "observed_score": 0.7
+            },
+            {
+              "language": "hi",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 49,
+              "error_trials": 1,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8571428571428571,
+              "observed_score": 0.8571428571428571
+            },
+            {
+              "language": "zh",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.82,
+              "observed_score": 0.82
+            },
+            {
+              "language": "zh",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 48,
+              "error_trials": 2,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7916666666666666,
+              "observed_score": 0.7916666666666666
+            },
+            {
+              "language": "zh",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 44,
+              "error_trials": 6,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7954545454545454,
+              "observed_score": 0.7954545454545454
+            },
+            {
+              "language": "ko",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.78,
+              "observed_score": 0.78
+            },
+            {
+              "language": "ko",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.62,
+              "observed_score": 0.62
+            },
+            {
+              "language": "ko",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.74,
+              "observed_score": 0.74
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dir": "grok-voice-think-fast-2-0_xai_2026-10-20",
+      "metadata": {
+        "model_name": "grok-voice-think-fast-2.0",
+        "model_organization": "xAI",
+        "submitting_organization": "Sierra",
+        "submission_date": "2026-10-20",
+        "submission_type": "standard",
+        "references": [],
+        "notes": "Agent xai grok-voice-think-fast-2.0 at high reasoning effort. Frozen 2026-10-02 voice-v2 release calls (six languages, one trial per task, regular speech complexity), packaged from the saved export with the historical adapter. Caller simulator openai/gpt-5.5 (reasoning low).",
+        "schema_version": "benchmark-metadata-v1",
+        "agent_provider": "xai",
+        "agent_model": "grok-voice-think-fast-2.0",
+        "evidence": "historical-voice-v2-2026-10-02",
+        "trajectories": "s3://sierra-tau-bench-public/submissions/grok-voice-think-fast-2-0_xai_2026-10-20"
+      },
+      "submission": {
+        "frame": {
+          "benchmark_version": "voice-v2",
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline"
+            },
+            {
+              "language": "en",
+              "domain": "retail"
+            },
+            {
+              "language": "en",
+              "domain": "telecom"
+            },
+            {
+              "language": "es",
+              "domain": "airline"
+            },
+            {
+              "language": "es",
+              "domain": "retail"
+            },
+            {
+              "language": "es",
+              "domain": "telecom"
+            },
+            {
+              "language": "pt",
+              "domain": "airline"
+            },
+            {
+              "language": "pt",
+              "domain": "retail"
+            },
+            {
+              "language": "pt",
+              "domain": "telecom"
+            },
+            {
+              "language": "hi",
+              "domain": "airline"
+            },
+            {
+              "language": "hi",
+              "domain": "retail"
+            },
+            {
+              "language": "hi",
+              "domain": "telecom"
+            },
+            {
+              "language": "zh",
+              "domain": "airline"
+            },
+            {
+              "language": "zh",
+              "domain": "retail"
+            },
+            {
+              "language": "zh",
+              "domain": "telecom"
+            },
+            {
+              "language": "ko",
+              "domain": "airline"
+            },
+            {
+              "language": "ko",
+              "domain": "retail"
+            },
+            {
+              "language": "ko",
+              "domain": "telecom"
+            }
+          ]
+        },
+        "summary": {
+          "benchmark_version": "voice-v2",
+          "frame_revision": "regional-release-data-v16",
+          "condition_fingerprint": "73cd0023129ad2c966c4b26883e8bad150c1d0c943dbe85eb56ce7bc1dca95b1",
+          "expected_trials": 900,
+          "scored_trials": 898,
+          "error_trials": 2,
+          "unscored_trials": 0,
+          "missing_trials": 0,
+          "complete": true,
+          "score": 0.7136961451247166,
+          "observed_score": 0.7136961451247166,
+          "by_language": {
+            "en": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.76,
+              "observed_score": 0.76
+            },
+            "es": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.76,
+              "observed_score": 0.76
+            },
+            "pt": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.6666666666666667,
+              "observed_score": 0.6666666666666667
+            },
+            "hi": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7333333333333334,
+              "observed_score": 0.7333333333333334
+            },
+            "zh": {
+              "expected_trials": 150,
+              "scored_trials": 148,
+              "error_trials": 2,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7421768707482993,
+              "observed_score": 0.7421768707482993
+            },
+            "ko": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.62,
+              "observed_score": 0.62
+            }
+          },
+          "by_domain": {
+            "airline": {
+              "expected_trials": 300,
+              "scored_trials": 299,
+              "error_trials": 1,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.6387755102040816,
+              "observed_score": 0.6387755102040816
+            },
+            "retail": {
+              "expected_trials": 300,
+              "scored_trials": 299,
+              "error_trials": 1,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.6123129251700681,
+              "observed_score": 0.6123129251700681
+            },
+            "telecom": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.89,
+              "observed_score": 0.89
+            }
+          },
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.66,
+              "observed_score": 0.66
+            },
+            {
+              "language": "en",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.72,
+              "observed_score": 0.72
+            },
+            {
+              "language": "en",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9,
+              "observed_score": 0.9
+            },
+            {
+              "language": "es",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7,
+              "observed_score": 0.7
+            },
+            {
+              "language": "es",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.74,
+              "observed_score": 0.74
+            },
+            {
+              "language": "es",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "pt",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.64,
+              "observed_score": 0.64
+            },
+            {
+              "language": "pt",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.44,
+              "observed_score": 0.44
+            },
+            {
+              "language": "pt",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.92,
+              "observed_score": 0.92
+            },
+            {
+              "language": "hi",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.68,
+              "observed_score": 0.68
+            },
+            {
+              "language": "hi",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.64,
+              "observed_score": 0.64
+            },
+            {
+              "language": "hi",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.88,
+              "observed_score": 0.88
+            },
+            {
+              "language": "zh",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 49,
+              "error_trials": 1,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.6326530612244898,
+              "observed_score": 0.6326530612244898
+            },
+            {
+              "language": "zh",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 49,
+              "error_trials": 1,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.6938775510204082,
+              "observed_score": 0.6938775510204082
+            },
+            {
+              "language": "zh",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9,
+              "observed_score": 0.9
+            },
+            {
+              "language": "ko",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.52,
+              "observed_score": 0.52
+            },
+            {
+              "language": "ko",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.44,
+              "observed_score": 0.44
+            },
+            {
+              "language": "ko",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9,
+              "observed_score": 0.9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dir": "gemini-3-8-live-extended-thinking_google_2026-10-07",
+      "metadata": {
+        "model_name": "gemini-3.8-live-extended-thinking",
+        "model_organization": "Google",
+        "submitting_organization": "Sierra",
+        "submission_date": "2026-10-07",
+        "submission_type": "standard",
+        "references": [],
+        "notes": "Agent gemini-3.8-live-extended-thinking at high thinking. Supersedes the 2026-10-09 draft of this entry: includes the later English telecom rerun and recovered infrastructure calls. Frozen 2026-10-02 voice-v2 release calls (six languages, one trial per task, regular speech complexity), packaged from the saved export with the historical adapter. Caller simulator openai/gpt-5.5 (reasoning low).",
+        "schema_version": "benchmark-metadata-v1",
+        "agent_provider": "gemini",
+        "agent_model": "gemini-3.8-live-extended-thinking",
+        "evidence": "historical-voice-v2-2026-10-02",
+        "trajectories": "s3://sierra-tau-bench-public/submissions/gemini-3-8-live-extended-thinking_google_2026-10-07"
+      },
+      "submission": {
+        "frame": {
+          "benchmark_version": "voice-v2",
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline"
+            },
+            {
+              "language": "en",
+              "domain": "retail"
+            },
+            {
+              "language": "en",
+              "domain": "telecom"
+            },
+            {
+              "language": "es",
+              "domain": "airline"
+            },
+            {
+              "language": "es",
+              "domain": "retail"
+            },
+            {
+              "language": "es",
+              "domain": "telecom"
+            },
+            {
+              "language": "pt",
+              "domain": "airline"
+            },
+            {
+              "language": "pt",
+              "domain": "retail"
+            },
+            {
+              "language": "pt",
+              "domain": "telecom"
+            },
+            {
+              "language": "hi",
+              "domain": "airline"
+            },
+            {
+              "language": "hi",
+              "domain": "retail"
+            },
+            {
+              "language": "hi",
+              "domain": "telecom"
+            },
+            {
+              "language": "zh",
+              "domain": "airline"
+            },
+            {
+              "language": "zh",
+              "domain": "retail"
+            },
+            {
+              "language": "zh",
+              "domain": "telecom"
+            },
+            {
+              "language": "ko",
+              "domain": "airline"
+            },
+            {
+              "language": "ko",
+              "domain": "retail"
+            },
+            {
+              "language": "ko",
+              "domain": "telecom"
+            }
+          ]
+        },
+        "summary": {
+          "benchmark_version": "voice-v2",
+          "frame_revision": "regional-release-data-v16",
+          "condition_fingerprint": "8a5ec17f0e8175231c0670f0dba0ba6eb261e233f3521f9f09bf584f5df22ea0",
+          "expected_trials": 900,
+          "scored_trials": 898,
+          "error_trials": 2,
+          "unscored_trials": 0,
+          "missing_trials": 0,
+          "complete": true,
+          "score": 0.6850793650793651,
+          "observed_score": 0.6850793650793651,
+          "by_language": {
+            "en": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8133333333333334,
+              "observed_score": 0.8133333333333334
+            },
+            "es": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7466666666666667,
+              "observed_score": 0.7466666666666667
+            },
+            "pt": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7666666666666666,
+              "observed_score": 0.7666666666666666
+            },
+            "hi": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7733333333333333,
+              "observed_score": 0.7733333333333333
+            },
+            "zh": {
+              "expected_trials": 150,
+              "scored_trials": 149,
+              "error_trials": 1,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.6029931972789115,
+              "observed_score": 0.6029931972789115
+            },
+            "ko": {
+              "expected_trials": 150,
+              "scored_trials": 149,
+              "error_trials": 1,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.40748299319727893,
+              "observed_score": 0.40748299319727893
+            }
+          },
+          "by_domain": {
+            "airline": {
+              "expected_trials": 300,
+              "scored_trials": 298,
+              "error_trials": 2,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.6252380952380953,
+              "observed_score": 0.6252380952380953
+            },
+            "retail": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.5833333333333334,
+              "observed_score": 0.5833333333333334
+            },
+            "telecom": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8466666666666667,
+              "observed_score": 0.8466666666666667
+            }
+          },
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8,
+              "observed_score": 0.8
+            },
+            {
+              "language": "en",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.74,
+              "observed_score": 0.74
+            },
+            {
+              "language": "en",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9,
+              "observed_score": 0.9
+            },
+            {
+              "language": "es",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.74,
+              "observed_score": 0.74
+            },
+            {
+              "language": "es",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.64,
+              "observed_score": 0.64
+            },
+            {
+              "language": "es",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            {
+              "language": "pt",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.82,
+              "observed_score": 0.82
+            },
+            {
+              "language": "pt",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.6,
+              "observed_score": 0.6
+            },
+            {
+              "language": "pt",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.88,
+              "observed_score": 0.88
+            },
+            {
+              "language": "hi",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.82,
+              "observed_score": 0.82
+            },
+            {
+              "language": "hi",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.66,
+              "observed_score": 0.66
+            },
+            {
+              "language": "hi",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "zh",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 49,
+              "error_trials": 1,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.4489795918367347,
+              "observed_score": 0.4489795918367347
+            },
+            {
+              "language": "zh",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.52,
+              "observed_score": 0.52
+            },
+            {
+              "language": "zh",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "ko",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 49,
+              "error_trials": 1,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.12244897959183673,
+              "observed_score": 0.12244897959183673
+            },
+            {
+              "language": "ko",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.34,
+              "observed_score": 0.34
+            },
+            {
+              "language": "ko",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.76,
+              "observed_score": 0.76
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dir": "ava-zero_avartha_2026-11-19",
+      "metadata": {
+        "model_name": "Ava Zero",
+        "model_organization": "Avartha",
+        "submitting_organization": "Avartha",
+        "submission_date": "2026-11-19",
+        "submission_type": "standard",
+        "references": [
+          {
+            "title": "Avartha Pipecat provider integration",
+            "url": "https://github.com/sierra-research/tau2-bench/pull/631",
+            "type": "github"
+          },
+          {
+            "title": "avartha_pipecat timing fixes",
+            "url": "https://github.com/sierra-research/tau2-bench/pull/758",
+            "type": "github"
+          },
+          {
+            "title": "avartha_pipecat cut attribution fixes",
+            "url": "https://github.com/sierra-research/tau2-bench/pull/770",
+            "type": "github"
+          },
+          {
+            "title": "Avartha",
+            "url": "https://avartha.ai",
+            "type": "other"
+          }
+        ],
+        "notes": "Standard Ava Zero evaluation through the avartha_pipecat adapter against a hosted Ava Zero agent on the Avartha Platform over WebRTC. We use GLM 5.3 as the frontend and DeepSeek v4.1 Flash 1017 as the backend worker at Max reasoning. voice-v2 frame (six languages, one trial per task, regular speech complexity), seed 300. Caller simulator openai/gpt-5.5 (reasoning low) with caller voices created by setup_voices.",
+        "schema_version": "benchmark-metadata-v1",
+        "agent_provider": "avartha_pipecat",
+        "agent_model": "avartha",
+        "evidence": "matrix",
+        "trajectories": "s3://sierra-tau-bench-public/submissions/ava-zero_avartha_2026-11-19"
+      },
+      "submission": {
+        "frame": {
+          "benchmark_version": "voice-v2",
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline"
+            },
+            {
+              "language": "en",
+              "domain": "retail"
+            },
+            {
+              "language": "en",
+              "domain": "telecom"
+            },
+            {
+              "language": "es",
+              "domain": "airline"
+            },
+            {
+              "language": "es",
+              "domain": "retail"
+            },
+            {
+              "language": "es",
+              "domain": "telecom"
+            },
+            {
+              "language": "pt",
+              "domain": "airline"
+            },
+            {
+              "language": "pt",
+              "domain": "retail"
+            },
+            {
+              "language": "pt",
+              "domain": "telecom"
+            },
+            {
+              "language": "hi",
+              "domain": "airline"
+            },
+            {
+              "language": "hi",
+              "domain": "retail"
+            },
+            {
+              "language": "hi",
+              "domain": "telecom"
+            },
+            {
+              "language": "zh",
+              "domain": "airline"
+            },
+            {
+              "language": "zh",
+              "domain": "retail"
+            },
+            {
+              "language": "zh",
+              "domain": "telecom"
+            },
+            {
+              "language": "ko",
+              "domain": "airline"
+            },
+            {
+              "language": "ko",
+              "domain": "retail"
+            },
+            {
+              "language": "ko",
+              "domain": "telecom"
+            }
+          ]
+        },
+        "summary": {
+          "benchmark_version": "voice-v2",
+          "frame_revision": "regional-release-data-v16",
+          "condition_fingerprint": "2db7110bf70a04d8203941aae2f11133384c7f1e6400f5af6f5ffc5a4631a5bb",
+          "expected_trials": 900,
+          "scored_trials": 900,
+          "error_trials": 0,
+          "unscored_trials": 0,
+          "missing_trials": 0,
+          "complete": true,
+          "score": 0.8733333333333333,
+          "observed_score": 0.8733333333333333,
+          "by_language": {
+            "en": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8533333333333334,
+              "observed_score": 0.8533333333333334
+            },
+            "es": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8666666666666667,
+              "observed_score": 0.8666666666666667
+            },
+            "pt": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            "hi": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8866666666666667,
+              "observed_score": 0.8866666666666667
+            },
+            "zh": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8933333333333333,
+              "observed_score": 0.8933333333333333
+            },
+            "ko": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.88,
+              "observed_score": 0.88
+            }
+          },
+          "by_domain": {
+            "airline": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            "retail": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8533333333333333,
+              "observed_score": 0.8533333333333333
+            },
+            "telecom": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9266666666666666,
+              "observed_score": 0.9266666666666666
+            }
+          },
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8,
+              "observed_score": 0.8
+            },
+            {
+              "language": "en",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "en",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.92,
+              "observed_score": 0.92
+            },
+            {
+              "language": "es",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.82,
+              "observed_score": 0.82
+            },
+            {
+              "language": "es",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.88,
+              "observed_score": 0.88
+            },
+            {
+              "language": "es",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9,
+              "observed_score": 0.9
+            },
+            {
+              "language": "pt",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.78,
+              "observed_score": 0.78
+            },
+            {
+              "language": "pt",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            {
+              "language": "pt",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.94,
+              "observed_score": 0.94
+            },
+            {
+              "language": "hi",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.88,
+              "observed_score": 0.88
+            },
+            {
+              "language": "hi",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            {
+              "language": "hi",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.92,
+              "observed_score": 0.92
+            },
+            {
+              "language": "zh",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9,
+              "observed_score": 0.9
+            },
+            {
+              "language": "zh",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "zh",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.94,
+              "observed_score": 0.94
+            },
+            {
+              "language": "ko",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            {
+              "language": "ko",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "ko",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.94,
+              "observed_score": 0.94
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dir": "phonic-1_phonic_2026-10-29",
+      "metadata": {
+        "model_name": "phonic-1",
+        "model_organization": "Phonic",
+        "submitting_organization": "Phonic",
+        "submission_date": "2026-10-29",
+        "submission_type": "standard",
+        "references": [],
+        "notes": "Phonic phonic-1 (intelligence level: high), full-duplex audio-native evaluation through the phonic adapter. voice-v2 frame (six languages, one trial per task, regular speech complexity). Caller simulator openai/gpt-5.5 (reasoning low). User-side voices are our own ElevenLabs voices, created with the same settings as tau2's setup_voices script; not Sierra-managed submission voices.",
+        "schema_version": "benchmark-metadata-v1",
+        "agent_provider": "phonic",
+        "agent_model": "phonic-1",
+        "evidence": "matrix",
+        "trajectories": "s3://sierra-tau-bench-public/submissions/phonic-1_phonic_2026-10-29"
+      },
+      "submission": {
+        "frame": {
+          "benchmark_version": "voice-v2",
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline"
+            },
+            {
+              "language": "en",
+              "domain": "retail"
+            },
+            {
+              "language": "en",
+              "domain": "telecom"
+            },
+            {
+              "language": "es",
+              "domain": "airline"
+            },
+            {
+              "language": "es",
+              "domain": "retail"
+            },
+            {
+              "language": "es",
+              "domain": "telecom"
+            },
+            {
+              "language": "pt",
+              "domain": "airline"
+            },
+            {
+              "language": "pt",
+              "domain": "retail"
+            },
+            {
+              "language": "pt",
+              "domain": "telecom"
+            },
+            {
+              "language": "hi",
+              "domain": "airline"
+            },
+            {
+              "language": "hi",
+              "domain": "retail"
+            },
+            {
+              "language": "hi",
+              "domain": "telecom"
+            },
+            {
+              "language": "zh",
+              "domain": "airline"
+            },
+            {
+              "language": "zh",
+              "domain": "retail"
+            },
+            {
+              "language": "zh",
+              "domain": "telecom"
+            },
+            {
+              "language": "ko",
+              "domain": "airline"
+            },
+            {
+              "language": "ko",
+              "domain": "retail"
+            },
+            {
+              "language": "ko",
+              "domain": "telecom"
+            }
+          ]
+        },
+        "summary": {
+          "benchmark_version": "voice-v2",
+          "frame_revision": "regional-release-data-v16",
+          "condition_fingerprint": "cabb6e7b03f3e8c963ff1c094ae3bb1c72a14ca4f75a3175694c3c65f317be7d",
+          "expected_trials": 900,
+          "scored_trials": 900,
+          "error_trials": 0,
+          "unscored_trials": 0,
+          "missing_trials": 0,
+          "complete": true,
+          "score": 0.8322222222222222,
+          "observed_score": 0.8322222222222222,
+          "by_language": {
+            "en": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8533333333333333,
+              "observed_score": 0.8533333333333333
+            },
+            "es": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9066666666666666,
+              "observed_score": 0.9066666666666666
+            },
+            "pt": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8933333333333333,
+              "observed_score": 0.8933333333333333
+            },
+            "hi": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7866666666666667,
+              "observed_score": 0.7866666666666667
+            },
+            "zh": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9066666666666666,
+              "observed_score": 0.9066666666666666
+            },
+            "ko": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.6466666666666667,
+              "observed_score": 0.6466666666666667
+            }
+          },
+          "by_domain": {
+            "airline": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8166666666666667,
+              "observed_score": 0.8166666666666667
+            },
+            "retail": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7066666666666667,
+              "observed_score": 0.7066666666666667
+            },
+            "telecom": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9733333333333334,
+              "observed_score": 0.9733333333333334
+            }
+          },
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "en",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.76,
+              "observed_score": 0.76
+            },
+            {
+              "language": "en",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.96,
+              "observed_score": 0.96
+            },
+            {
+              "language": "es",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.92,
+              "observed_score": 0.92
+            },
+            {
+              "language": "es",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.82,
+              "observed_score": 0.82
+            },
+            {
+              "language": "es",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.98,
+              "observed_score": 0.98
+            },
+            {
+              "language": "pt",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.82,
+              "observed_score": 0.82
+            },
+            {
+              "language": "pt",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            {
+              "language": "pt",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 1,
+              "observed_score": 1
+            },
+            {
+              "language": "hi",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8,
+              "observed_score": 0.8
+            },
+            {
+              "language": "hi",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.56,
+              "observed_score": 0.56
+            },
+            {
+              "language": "hi",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 1,
+              "observed_score": 1
+            },
+            {
+              "language": "zh",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            {
+              "language": "zh",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            {
+              "language": "zh",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 1,
+              "observed_score": 1
+            },
+            {
+              "language": "ko",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.66,
+              "observed_score": 0.66
+            },
+            {
+              "language": "ko",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.38,
+              "observed_score": 0.38
+            },
+            {
+              "language": "ko",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9,
+              "observed_score": 0.9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dir": "phonic-1-1_phonic_2026-11-23",
+      "metadata": {
+        "model_name": "phonic-1.1",
+        "model_organization": "Phonic",
+        "submitting_organization": "Phonic",
+        "submission_date": "2026-11-23",
+        "submission_type": "standard",
+        "references": [],
+        "notes": "Phonic phonic-1.1 (intelligence level: high), full-duplex audio-native evaluation through the phonic adapter. voice-v2 frame (six languages, one trial per task, regular speech complexity). Caller simulator openai/gpt-5.5 (reasoning low). User-side voices are our own ElevenLabs voices, created with the same settings as tau2's setup_voices script; not Sierra-managed submission voices.",
+        "schema_version": "benchmark-metadata-v1",
+        "agent_provider": "phonic",
+        "agent_model": "phonic-1.1",
+        "evidence": "matrix",
+        "trajectories": "s3://sierra-tau-bench-public/submissions/phonic-1-1_phonic_2026-11-23"
+      },
+      "submission": {
+        "frame": {
+          "benchmark_version": "voice-v2",
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline"
+            },
+            {
+              "language": "en",
+              "domain": "retail"
+            },
+            {
+              "language": "en",
+              "domain": "telecom"
+            },
+            {
+              "language": "es",
+              "domain": "airline"
+            },
+            {
+              "language": "es",
+              "domain": "retail"
+            },
+            {
+              "language": "es",
+              "domain": "telecom"
+            },
+            {
+              "language": "pt",
+              "domain": "airline"
+            },
+            {
+              "language": "pt",
+              "domain": "retail"
+            },
+            {
+              "language": "pt",
+              "domain": "telecom"
+            },
+            {
+              "language": "hi",
+              "domain": "airline"
+            },
+            {
+              "language": "hi",
+              "domain": "retail"
+            },
+            {
+              "language": "hi",
+              "domain": "telecom"
+            },
+            {
+              "language": "zh",
+              "domain": "airline"
+            },
+            {
+              "language": "zh",
+              "domain": "retail"
+            },
+            {
+              "language": "zh",
+              "domain": "telecom"
+            },
+            {
+              "language": "ko",
+              "domain": "airline"
+            },
+            {
+              "language": "ko",
+              "domain": "retail"
+            },
+            {
+              "language": "ko",
+              "domain": "telecom"
+            }
+          ]
+        },
+        "summary": {
+          "benchmark_version": "voice-v2",
+          "frame_revision": "regional-release-data-v16",
+          "condition_fingerprint": "31980dbcc863149f5aa5dca56364b672e39f6b2c20a8f21e42e81252027d641e",
+          "expected_trials": 900,
+          "scored_trials": 900,
+          "error_trials": 0,
+          "unscored_trials": 0,
+          "missing_trials": 0,
+          "complete": true,
+          "score": 0.8733333333333333,
+          "observed_score": 0.8733333333333333,
+          "by_language": {
+            "en": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8733333333333333,
+              "observed_score": 0.8733333333333333
+            },
+            "es": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9266666666666666,
+              "observed_score": 0.9266666666666666
+            },
+            "pt": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8733333333333333,
+              "observed_score": 0.8733333333333333
+            },
+            "hi": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9066666666666666,
+              "observed_score": 0.9066666666666666
+            },
+            "zh": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8866666666666666,
+              "observed_score": 0.8866666666666666
+            },
+            "ko": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7733333333333333,
+              "observed_score": 0.7733333333333333
+            }
+          },
+          "by_domain": {
+            "airline": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.82,
+              "observed_score": 0.82
+            },
+            "retail": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8099999999999999,
+              "observed_score": 0.8099999999999999
+            },
+            "telecom": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.99,
+              "observed_score": 0.99
+            }
+          },
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.88,
+              "observed_score": 0.88
+            },
+            {
+              "language": "en",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.78,
+              "observed_score": 0.78
+            },
+            {
+              "language": "en",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.96,
+              "observed_score": 0.96
+            },
+            {
+              "language": "es",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "es",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.94,
+              "observed_score": 0.94
+            },
+            {
+              "language": "es",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 1,
+              "observed_score": 1
+            },
+            {
+              "language": "pt",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.86,
+              "observed_score": 0.86
+            },
+            {
+              "language": "pt",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.78,
+              "observed_score": 0.78
+            },
+            {
+              "language": "pt",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.98,
+              "observed_score": 0.98
+            },
+            {
+              "language": "hi",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.88,
+              "observed_score": 0.88
+            },
+            {
+              "language": "hi",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "hi",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 1,
+              "observed_score": 1
+            },
+            {
+              "language": "zh",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "zh",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.82,
+              "observed_score": 0.82
+            },
+            {
+              "language": "zh",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 1,
+              "observed_score": 1
+            },
+            {
+              "language": "ko",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.62,
+              "observed_score": 0.62
+            },
+            {
+              "language": "ko",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.7,
+              "observed_score": 0.7
+            },
+            {
+              "language": "ko",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 1,
+              "observed_score": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dir": "gemini-live-1_google_2026-12-16",
+      "metadata": {
+        "model_name": "gemini-live-1",
+        "model_organization": "Google",
+        "submitting_organization": "Google",
+        "submission_date": "2026-12-16",
+        "submission_type": "standard",
+        "references": [],
+        "notes": "Agent gemini gemini-live-1 at high thinking over the Gemini API Live Interactions endpoint, default production configuration with no custom system instructions. voice-v2 frame (six languages, one trial per task, regular speech complexity), seed 300. Caller simulator openai/gpt-5.5 (reasoning low) with caller voices created by setup_voices.",
+        "schema_version": "benchmark-metadata-v1",
+        "agent_provider": "gemini",
+        "agent_model": "gemini-live-1",
+        "evidence": "matrix",
+        "trajectories": "s3://sierra-tau-bench-public/submissions/gemini-live-1_google_2026-12-16"
+      },
+      "submission": {
+        "frame": {
+          "benchmark_version": "voice-v2",
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline"
+            },
+            {
+              "language": "en",
+              "domain": "retail"
+            },
+            {
+              "language": "en",
+              "domain": "telecom"
+            },
+            {
+              "language": "es",
+              "domain": "airline"
+            },
+            {
+              "language": "es",
+              "domain": "retail"
+            },
+            {
+              "language": "es",
+              "domain": "telecom"
+            },
+            {
+              "language": "pt",
+              "domain": "airline"
+            },
+            {
+              "language": "pt",
+              "domain": "retail"
+            },
+            {
+              "language": "pt",
+              "domain": "telecom"
+            },
+            {
+              "language": "hi",
+              "domain": "airline"
+            },
+            {
+              "language": "hi",
+              "domain": "retail"
+            },
+            {
+              "language": "hi",
+              "domain": "telecom"
+            },
+            {
+              "language": "zh",
+              "domain": "airline"
+            },
+            {
+              "language": "zh",
+              "domain": "retail"
+            },
+            {
+              "language": "zh",
+              "domain": "telecom"
+            },
+            {
+              "language": "ko",
+              "domain": "airline"
+            },
+            {
+              "language": "ko",
+              "domain": "retail"
+            },
+            {
+              "language": "ko",
+              "domain": "telecom"
+            }
+          ]
+        },
+        "summary": {
+          "benchmark_version": "voice-v2",
+          "frame_revision": "regional-release-data-v16",
+          "condition_fingerprint": "3724df68ef5ae0357b2801ba06a90260901b0657d52c66573c6d3e2ceb5f7f7e",
+          "expected_trials": 900,
+          "scored_trials": 900,
+          "error_trials": 0,
+          "unscored_trials": 0,
+          "missing_trials": 0,
+          "complete": true,
+          "score": 0.88,
+          "observed_score": 0.88,
+          "by_language": {
+            "en": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8666666666666667,
+              "observed_score": 0.8666666666666667
+            },
+            "es": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.92,
+              "observed_score": 0.92
+            },
+            "pt": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9333333333333333,
+              "observed_score": 0.9333333333333333
+            },
+            "hi": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8533333333333334,
+              "observed_score": 0.8533333333333334
+            },
+            "zh": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8533333333333334,
+              "observed_score": 0.8533333333333334
+            },
+            "ko": {
+              "expected_trials": 150,
+              "scored_trials": 150,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8533333333333333,
+              "observed_score": 0.8533333333333333
+            }
+          },
+          "by_domain": {
+            "airline": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8333333333333334,
+              "observed_score": 0.8333333333333334
+            },
+            "retail": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8400000000000001,
+              "observed_score": 0.8400000000000001
+            },
+            "telecom": {
+              "expected_trials": 300,
+              "scored_trials": 300,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9666666666666667,
+              "observed_score": 0.9666666666666667
+            }
+          },
+          "cells": [
+            {
+              "language": "en",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.82,
+              "observed_score": 0.82
+            },
+            {
+              "language": "en",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8,
+              "observed_score": 0.8
+            },
+            {
+              "language": "en",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.98,
+              "observed_score": 0.98
+            },
+            {
+              "language": "es",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.88,
+              "observed_score": 0.88
+            },
+            {
+              "language": "es",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.92,
+              "observed_score": 0.92
+            },
+            {
+              "language": "es",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.96,
+              "observed_score": 0.96
+            },
+            {
+              "language": "pt",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9,
+              "observed_score": 0.9
+            },
+            {
+              "language": "pt",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.9,
+              "observed_score": 0.9
+            },
+            {
+              "language": "pt",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 1,
+              "observed_score": 1
+            },
+            {
+              "language": "hi",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.8,
+              "observed_score": 0.8
+            },
+            {
+              "language": "hi",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.78,
+              "observed_score": 0.78
+            },
+            {
+              "language": "hi",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.98,
+              "observed_score": 0.98
+            },
+            {
+              "language": "zh",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.76,
+              "observed_score": 0.76
+            },
+            {
+              "language": "zh",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.88,
+              "observed_score": 0.88
+            },
+            {
+              "language": "zh",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.92,
+              "observed_score": 0.92
+            },
+            {
+              "language": "ko",
+              "domain": "airline",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.84,
+              "observed_score": 0.84
+            },
+            {
+              "language": "ko",
+              "domain": "retail",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.76,
+              "observed_score": 0.76
+            },
+            {
+              "language": "ko",
+              "domain": "telecom",
+              "expected_trials": 50,
+              "scored_trials": 50,
+              "error_trials": 0,
+              "unscored_trials": 0,
+              "missing_trials": 0,
+              "complete": true,
+              "score": 0.96,
+              "observed_score": 0.96
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "held": [
+    {
+      "dir": "gpt-live-1-2_openai_2026-12-13",
+      "model_name": "gpt-live-1.2",
+      "reason": "Standard classification explicitly pending; altered caller reviewer/retry protocol",
+      "published_score": 0.8833333333333333,
+      "metadata_notes": "We request Standard classification, pending Sierra review. GPT Live used High reasoning, priority processing and native audio. We used Sierra’s v1.1 user simulator with GPT-5.5 Low as caller, two ElevenLabs v3 voices per language, regular speech and seed 300. We lacked access to Claude Opus 4.5, so GPT-5.5 Low reviewed simulated callers for hallucinations. This check can trigger new attempts and change which call we retain. We kept session prompts, review instructions and task grading unchanged. We tested many instructions on public tasks from this evaluation and fixed our choices for the run. After an interruption, we preserved 272 grades and restarted only ungraded calls. Worker failure may reset the three-retry allowance. Local preparation stopped because Gemini hit its output limit on 27 of 18,891 speech-fidelity clips (0.143%), above the 0.1% ceiling."
+    },
+    {
+      "dir": "gemini-live-duplex-1_google_2026-12-16_banking",
+      "model_name": "gemini-live-duplex-1",
+      "reason": "no multilingual overall frame (banking-only)",
+      "published_score": null,
+      "metadata_notes": "Agent gemini gemini-live-duplex-1 (Preview) at medium thinking, full-duplex audio-native over the Gemini API Live Interactions endpoint, default production configuration. voice-v2 frame (six languages, one trial per task, regular speech complexity), seed 300. Caller simulator openai/gpt-5.5 (reasoning low) with caller voices created by setup_voices."
+    }
+  ],
+  "errors": []
+}

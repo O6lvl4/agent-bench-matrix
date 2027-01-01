@@ -23,8 +23,11 @@
   "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-8-live-extended-thinking_google_2026-10-07_banking/benchmark-metadata.json",
   "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-8-live-extended-thinking_google_2026-10-07_banking/benchmark-submission.json",
   "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-8-live-extended-thinking_google_2026-10-07_entity/benchmark-metadata.json",
-  "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-8-live-extended-thinking_google_2026-10-07_entity/benchmark-submission.json"
+  "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-8-live-extended-thinking_google_2026-10-07_entity/benchmark-submission.json",
+  "https://taubench.com/voice-leaderboard.json",
+  "https://taubench.com/assets/index-CySrBgFw.js",
+  "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json"
  ],
- "reason_ja": "公式manifestのvoice-v2総合5件・domain別6件について、正しいbenchmark-metadata.json／benchmark-submission.jsonの22原データを取得。旧submission.json経路の404は経路変更によるもので、取得不能ではない。voice-v2は旧voice v1と評価枠が異なるため既存表へ混在させない。版・revision・試行・集計値・完全性表示をsources/audits/2026-11-09/tau-voice-v2-extract.jsonに保存したが、新版の独立表・条件定義は未整備のため未採録。",
- "retrieved": "2026-11-09"
+ "reason_ja": "旧voice v1と混在させず、新版 voice-v2 / regional-release-data-v16の公開9パッケージを現行公式UIのschema_version=1スナップショットから取得。うちOverall標準条件7構成（18セル・900予定試行）のみ独立表 tau3-voice-v2-multilingual に採録。GPT Live 1.2 (公開Overall 88.33%) はStandard分類の承認待ち・caller幻覚レビュー差異と再試行条件が記載されるため未採録。Gemini Live Duplex 1はBanking-onlyでOverall対象外。Banking / Intakeの別スコープは今回未採録。残りpackageの追加には同一比較条件および公開定義の確認が必要。",
+ "retrieved": "2027-01-01"
 }
