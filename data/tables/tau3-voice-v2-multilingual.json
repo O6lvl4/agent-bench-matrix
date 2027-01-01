@@ -1,0 +1,221 @@
+{
+  "id": "tau3-voice-v2-multilingual",
+  "family": "tau-bench",
+  "name": "τ³-Voice (Multilingual v2, Overall)",
+  "board": "taubench.com",
+  "category": "tool-use",
+  "measures_ja": "6言語（英・西・葡・ヒンディー・中・韓）×航空・小売・通信の顧客サポートを音声対話で解決できるか。",
+  "tasks": 900,
+  "tasks_note": "各言語×ドメイン18セル×50予定試行、1問1試行。同一問題の言語版を含むため900件の独立した意味内容とは主張しない。採点済み・エラー試行を各行に分記。",
+  "metric": "Task completion (Pass@1, language-domain cell macro average)",
+  "unit": "%",
+  "higher_is_better": true,
+  "harness_ja": "voice-v2 / regional-release-data-v16 における通常音声条件・GPT-5.5 Low callerによる1試行/タスク。各提出の音声設定・エージェント実装等の違いをmodel_configに記録。",
+  "source": "https://taubench.com/leaderboard",
+  "fetched": [
+    "https://taubench.com/voice-leaderboard.json",
+    "https://taubench.com/assets/index-CySrBgFw.js",
+    "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/manifest.json"
+  ],
+  "retrieved": "2027-01-01",
+  "newest_row_date": "2026-12-16",
+  "snapshot": "sources/tau3-voice-v2-multilingual/board-2027-01-01.json",
+  "paper": null,
+  "repo": "https://github.com/sierra-research/tau2-bench",
+  "notes_ja": "英語のみ旧版278問とは別のvoice-v2多言語フレーム。公式UIのTask completion（18セル等重み）を再計算。error試行は採点分母に含まれず、expected/scored/errorを分記。rankは比較可能な標準条件7行の保存用順位で公式全体順位ではない。GPT Live 1.2はStandard分類の承認待ち・callerレビュー及び再試行条件の変更が明示されているため保留。Gemini Live Duplex 1はBankingのみで対象外。Banking/IntakeはOverallに含めない。",
+  "rows": [
+    {
+      "rank": 1,
+      "system": "gemini-live-1",
+      "agent": null,
+      "model_raw": [
+        "gemini-live-1"
+      ],
+      "model_ids": [
+        "gemini-live-1"
+      ],
+      "model_config": "voice-v2; agent_provider: gemini; agent_model: gemini-live-1; submission_type: standard; Agent gemini gemini-live-1 at high thinking over the Gemini API Live Interactions endpoint, default production configuration with no custom system instructions. voice-v2 frame (six languages, one trial per task, regular speech complexity), seed 300. Caller simulator openai/gpt-5.5 (reasoning low) with caller voices created by setup_voices.",
+      "score": 88.0,
+      "score_extra": {
+        "expected_trials": 900,
+        "scored_trials": 900,
+        "error_trials": 0,
+        "missing_trials": 0,
+        "unscored_trials": 0,
+        "frame_revision": "regional-release-data-v16",
+        "condition_fingerprint": "3724df68ef5ae0357b2801ba06a90260901b0657d52c66573c6d3e2ceb5f7f7e"
+      },
+      "date": "2026-12-16",
+      "verified": null,
+      "open_source": null,
+      "org": "Google",
+      "row_url": "https://taubench.com/voice-leaderboard.json"
+    },
+    {
+      "rank": 2,
+      "system": "Ava Zero",
+      "agent": "Ava Zero",
+      "model_raw": [
+        "GLM 5.3",
+        "DeepSeek v4.1 Flash 1017"
+      ],
+      "model_ids": [
+        "glm-5.3",
+        "deepseek-v4.1-flash-1017"
+      ],
+      "model_config": "voice-v2; agent_provider: avartha_pipecat; agent_model: avartha; submission_type: standard; Standard Ava Zero evaluation through the avartha_pipecat adapter against a hosted Ava Zero agent on the Avartha Platform over WebRTC. We use GLM 5.3 as the frontend and DeepSeek v4.1 Flash 1017 as the backend worker at Max reasoning. voice-v2 frame (six languages, one trial per task, regular speech complexity), seed 300. Caller simulator openai/gpt-5.5 (reasoning low) with caller voices created by setup_voices.",
+      "score": 87.33333333333333,
+      "score_extra": {
+        "expected_trials": 900,
+        "scored_trials": 900,
+        "error_trials": 0,
+        "missing_trials": 0,
+        "unscored_trials": 0,
+        "frame_revision": "regional-release-data-v16",
+        "condition_fingerprint": "2db7110bf70a04d8203941aae2f11133384c7f1e6400f5af6f5ffc5a4631a5bb"
+      },
+      "date": "2026-11-19",
+      "verified": null,
+      "open_source": null,
+      "org": "Avartha",
+      "row_url": "https://taubench.com/voice-leaderboard.json"
+    },
+    {
+      "rank": 2,
+      "system": "phonic-1.1",
+      "agent": null,
+      "model_raw": [
+        "phonic-1.1"
+      ],
+      "model_ids": [
+        "phonic-1.1"
+      ],
+      "model_config": "voice-v2; agent_provider: phonic; agent_model: phonic-1.1; submission_type: standard; Phonic phonic-1.1 (intelligence level: high), full-duplex audio-native evaluation through the phonic adapter. voice-v2 frame (six languages, one trial per task, regular speech complexity). Caller simulator openai/gpt-5.5 (reasoning low). User-side voices are our own ElevenLabs voices, created with the same settings as tau2's setup_voices script; not Sierra-managed submission voices.",
+      "score": 87.33333333333333,
+      "score_extra": {
+        "expected_trials": 900,
+        "scored_trials": 900,
+        "error_trials": 0,
+        "missing_trials": 0,
+        "unscored_trials": 0,
+        "frame_revision": "regional-release-data-v16",
+        "condition_fingerprint": "31980dbcc863149f5aa5dca56364b672e39f6b2c20a8f21e42e81252027d641e"
+      },
+      "date": "2026-11-23",
+      "verified": null,
+      "open_source": null,
+      "org": "Phonic",
+      "row_url": "https://taubench.com/voice-leaderboard.json"
+    },
+    {
+      "rank": 4,
+      "system": "phonic-1",
+      "agent": null,
+      "model_raw": [
+        "phonic-1"
+      ],
+      "model_ids": [
+        "phonic-1"
+      ],
+      "model_config": "voice-v2; agent_provider: phonic; agent_model: phonic-1; submission_type: standard; Phonic phonic-1 (intelligence level: high), full-duplex audio-native evaluation through the phonic adapter. voice-v2 frame (six languages, one trial per task, regular speech complexity). Caller simulator openai/gpt-5.5 (reasoning low). User-side voices are our own ElevenLabs voices, created with the same settings as tau2's setup_voices script; not Sierra-managed submission voices.",
+      "score": 83.22222222222221,
+      "score_extra": {
+        "expected_trials": 900,
+        "scored_trials": 900,
+        "error_trials": 0,
+        "missing_trials": 0,
+        "unscored_trials": 0,
+        "frame_revision": "regional-release-data-v16",
+        "condition_fingerprint": "cabb6e7b03f3e8c963ff1c094ae3bb1c72a14ca4f75a3175694c3c65f317be7d"
+      },
+      "date": "2026-10-29",
+      "verified": null,
+      "open_source": null,
+      "org": "Phonic",
+      "row_url": "https://taubench.com/voice-leaderboard.json"
+    },
+    {
+      "rank": 5,
+      "system": "gpt-live-1",
+      "agent": null,
+      "model_raw": [
+        "gpt-live-1",
+        "GPT-6 Astra"
+      ],
+      "model_ids": [
+        "gpt-live-1",
+        "gpt-6-astra"
+      ],
+      "model_config": "voice-v2; agent_provider: openai_live; agent_model: gpt-live-1; submission_type: standard; Agent openai_live gpt-live-1 with the gpt-6-astra backend at medium reasoning effort, marin voice, provider-owned prompt templates. Frozen 2026-10-02 voice-v2 release calls (six languages, one trial per task, regular speech complexity), packaged from the saved export with the historical adapter. Caller simulator openai/gpt-5.5 (reasoning low).",
+      "score": 79.91257816257816,
+      "score_extra": {
+        "expected_trials": 900,
+        "scored_trials": 891,
+        "error_trials": 9,
+        "missing_trials": 0,
+        "unscored_trials": 0,
+        "frame_revision": "regional-release-data-v16",
+        "condition_fingerprint": "b9cda6528787e2e2eb95e9aa13274aa9695ab3964105527e570cb4a9a84ed520"
+      },
+      "date": "2026-10-20",
+      "verified": null,
+      "open_source": null,
+      "org": "OpenAI",
+      "row_url": "https://taubench.com/voice-leaderboard.json"
+    },
+    {
+      "rank": 6,
+      "system": "grok-voice-think-fast-2.0",
+      "agent": null,
+      "model_raw": [
+        "grok-voice-think-fast-2.0"
+      ],
+      "model_ids": [
+        "grok-voice-think-fast-2.0"
+      ],
+      "model_config": "voice-v2; agent_provider: xai; agent_model: grok-voice-think-fast-2.0; submission_type: standard; Agent xai grok-voice-think-fast-2.0 at high reasoning effort. Frozen 2026-10-02 voice-v2 release calls (six languages, one trial per task, regular speech complexity), packaged from the saved export with the historical adapter. Caller simulator openai/gpt-5.5 (reasoning low).",
+      "score": 71.36961451247166,
+      "score_extra": {
+        "expected_trials": 900,
+        "scored_trials": 898,
+        "error_trials": 2,
+        "missing_trials": 0,
+        "unscored_trials": 0,
+        "frame_revision": "regional-release-data-v16",
+        "condition_fingerprint": "73cd0023129ad2c966c4b26883e8bad150c1d0c943dbe85eb56ce7bc1dca95b1"
+      },
+      "date": "2026-10-20",
+      "verified": null,
+      "open_source": null,
+      "org": "xAI",
+      "row_url": "https://taubench.com/voice-leaderboard.json"
+    },
+    {
+      "rank": 7,
+      "system": "gemini-3.8-live-extended-thinking",
+      "agent": null,
+      "model_raw": [
+        "gemini-3.8-live-extended-thinking"
+      ],
+      "model_ids": [
+        "gemini-3.8-live-extended-thinking"
+      ],
+      "model_config": "voice-v2; agent_provider: gemini; agent_model: gemini-3.8-live-extended-thinking; submission_type: standard; Agent gemini-3.8-live-extended-thinking at high thinking. Supersedes the 2026-10-09 draft of this entry: includes the later English telecom rerun and recovered infrastructure calls. Frozen 2026-10-02 voice-v2 release calls (six languages, one trial per task, regular speech complexity), packaged from the saved export with the historical adapter. Caller simulator openai/gpt-5.5 (reasoning low).",
+      "score": 68.5079365079365,
+      "score_extra": {
+        "expected_trials": 900,
+        "scored_trials": 898,
+        "error_trials": 2,
+        "missing_trials": 0,
+        "unscored_trials": 0,
+        "frame_revision": "regional-release-data-v16",
+        "condition_fingerprint": "8a5ec17f0e8175231c0670f0dba0ba6eb261e233f3521f9f09bf584f5df22ea0"
+      },
+      "date": "2026-10-07",
+      "verified": null,
+      "open_source": null,
+      "org": "Google",
+      "row_url": "https://taubench.com/voice-leaderboard.json"
+    }
+  ]
+}
