@@ -1,0 +1,43 @@
+{
+  "checked": "2027-01-02",
+  "offering_source": "https://docs.grok.com/developers/grok-5-beta",
+  "fetched": "https://docs.grok.com/developers/grok-5-beta.md",
+  "snapshot": "sources/audits/2027-01-02/grok-5-beta.md",
+  "sha256": "a04658bcc09205fab8ae58afcf705ab37c983cab0a5f705c53268b6661b5a96d",
+  "announcement": "https://spacexsi.com/news/grok-5",
+  "announcement_html_sha256": "407087ed5bb63c81325ce0467489e3b9331480c0d71c89c4725f998f09a98253",
+  "endpoint_id": "grok-5-beta",
+  "availability": "selected enterprise teams only",
+  "efforts": [
+    "low",
+    "medium",
+    "high",
+    "max"
+  ],
+  "default_effort": "medium",
+  "context_total_tokens": 576000,
+  "output_limit_default_including_reasoning_and_tools": 128000,
+  "beta_discount": 0.5,
+  "currency": "USD per 1M tokens",
+  "price_tiers": [
+    {
+      "prompt_tokens": "<256000",
+      "beta_input": 1,
+      "beta_cached": 0.1,
+      "beta_output": 3,
+      "list_input": 2,
+      "list_cached": 0.2,
+      "list_output": 6
+    },
+    {
+      "prompt_tokens": ">=256000",
+      "beta_input": 2,
+      "beta_cached": 0.2,
+      "beta_output": 6,
+      "list_input": 4,
+      "list_cached": 0.4,
+      "list_output": 12
+    }
+  ],
+  "notes_ja": "正式APIの提供条件を確認。Maxは推論量であり独立エンドポイントではない。Mercor測定ビルド・一般提供・重み公開の証拠ではない。公式発表の84.0%はAPEXの既存Pass@1と一致し、独立実測ではない。現在の提供層は条件付き期間限定かつ企業限定の価格を表現できないため、価格投影と戦闘力は変更しない。"
+}

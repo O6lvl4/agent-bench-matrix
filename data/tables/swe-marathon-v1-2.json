@@ -1,0 +1,427 @@
+{
+  "id": "swe-marathon-v1-2",
+  "family": "swe-marathon",
+  "name": "SWE-Marathon v1.2",
+  "board": "swe-marathon.org",
+  "category": "long-horizon",
+  "measures_ja": "ライブラリ再実装・フルスタックのクローン・ML 実験など、人間なら数十〜数百時間かかる超長丁場の開発タスクを完遂できるか。",
+  "tasks": 20,
+  "tasks_note": "公式の current v1.2 / collection efd3ab8c。20タスク、比較対象の16構成は各6試行（120試行）。v1.1と同名14タスクのdigestがすべて異なるため別版として扱う。",
+  "metric": "Resolution rate (pass@1)",
+  "unit": "%",
+  "higher_is_better": true,
+  "harness_ja": "各社のエージェント（Codex、Claude Code、Antigravity CLI等）の構成ごとに20タスク×6試行。各試行のreward>=1を成功とし、公開試行集計から再計算した。",
+  "source": "https://www.swe-marathon.org/",
+  "fetched": [
+    "https://www.swe-marathon.org/",
+    "https://www.swe-marathon.org/assets/index-DjPS0HkG.js"
+  ],
+  "retrieved": "2027-01-02",
+  "newest_row_date": null,
+  "snapshot": "sources/swe-marathon-v1-2/leaderboard-v1.2-2027-01-02.json",
+  "paper": null,
+  "repo": "https://github.com/abundant-ai/swe-marathon",
+  "notes_ja": "公式ページにあるbase16構成の全1,920試行をタスク別に集計してpass@1を照合した。公式UIはさらに3構成（Grok 5 Beta 85%、MiniMax M4 44%、Baidu Ernie 5.5 Flash Preview 25%）を集計行として追加するが、元データct.tasksに全20タスクの試行別記録がなく、同一条件を確認できないためこの表の順位・推定には入れない。表内順位は照合済16構成に限定。費用はv1.2のUIでは非表示; tokAvgは公式集計値。",
+  "rows": [
+    {
+      "rank": 1,
+      "system": "GPT-6.3 Astra (max) / Codex",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT-6.3 Astra"
+      ],
+      "model_ids": [
+        "gpt-6.3-astra"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=openai/gpt-6.3-astra@max",
+      "score": 81.66666666666666,
+      "score_extra": {
+        "trials": 120,
+        "passes": 98,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 14.665
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 2,
+      "system": "GPT-6.2 Astra (max) / Codex",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT-6.2 Astra"
+      ],
+      "model_ids": [
+        "gpt-6.2-astra"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=openai/gpt-6.2-astra@max",
+      "score": 80.83333333333334,
+      "score_extra": {
+        "trials": 120,
+        "passes": 97,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 21.832
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 3,
+      "system": "Claude Fable 5.2 (max) / Claude Code",
+      "agent": "Claude Code",
+      "model_raw": [
+        "Claude Fable 5.2"
+      ],
+      "model_ids": [
+        "claude-fable-5.2"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=anthropic/claude-fable-5-2@max",
+      "score": 73.33333333333333,
+      "score_extra": {
+        "trials": 120,
+        "passes": 88,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 270.596
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 4,
+      "system": "Claude Opus 5.5 (max) / Claude Code",
+      "agent": "Claude Code",
+      "model_raw": [
+        "Claude Opus 5.5"
+      ],
+      "model_ids": [
+        "claude-opus-5.5"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=anthropic/claude-opus-5-5@max",
+      "score": 72.5,
+      "score_extra": {
+        "trials": 120,
+        "passes": 87,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 212.462
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 5,
+      "system": "GPT-6.2 Sol (max) / Codex",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT-6.2 Sol"
+      ],
+      "model_ids": [
+        "gpt-6.2-sol"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=openai/gpt-6.2-sol@max",
+      "score": 69.16666666666667,
+      "score_extra": {
+        "trials": 120,
+        "passes": 83,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 20.919
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 6,
+      "system": "Claude Sonnet 5.5 (max) / Claude Code",
+      "agent": "Claude Code",
+      "model_raw": [
+        "Claude Sonnet 5.5"
+      ],
+      "model_ids": [
+        "claude-sonnet-5.5"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=anthropic/claude-sonnet-5-5@max",
+      "score": 62.5,
+      "score_extra": {
+        "trials": 120,
+        "passes": 75,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 574.201
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 7,
+      "system": "Gemini 4 Neon (xhigh) / Antigravity CLI",
+      "agent": "Antigravity CLI",
+      "model_raw": [
+        "Gemini 4 Neon"
+      ],
+      "model_ids": [
+        "gemini-4-neon"
+      ],
+      "model_config": "reasoning_effort=xhigh; model_variant=gemini/gemini-4-neon@xhigh",
+      "score": 58.33333333333333,
+      "score_extra": {
+        "trials": 120,
+        "passes": 70,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 26.662
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 8,
+      "system": "GPT-6 Astra (max) / Codex",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT-6 Astra"
+      ],
+      "model_ids": [
+        "gpt-6-astra"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=openai/gpt-6-astra@max",
+      "score": 57.5,
+      "score_extra": {
+        "trials": 120,
+        "passes": 69,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 30.95
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 9,
+      "system": "GPT-6.1 Sol (max) / Codex",
+      "agent": "Codex",
+      "model_raw": [
+        "GPT-6.1 Sol"
+      ],
+      "model_ids": [
+        "gpt-6.1-sol"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=openai/gpt-6.1-sol@max",
+      "score": 56.66666666666667,
+      "score_extra": {
+        "trials": 120,
+        "passes": 68,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 35.729
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 10,
+      "system": "Gemini 4 Carbon (high) / Antigravity CLI",
+      "agent": "Antigravity CLI",
+      "model_raw": [
+        "Gemini 4 Carbon"
+      ],
+      "model_ids": [
+        "gemini-4-carbon"
+      ],
+      "model_config": "reasoning_effort=high; model_variant=gemini/gemini-4-carbon@high",
+      "score": 55.83333333333333,
+      "score_extra": {
+        "trials": 120,
+        "passes": 67,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 24.615
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 11,
+      "system": "Gemini 4 Argon (high) / Antigravity CLI",
+      "agent": "Antigravity CLI",
+      "model_raw": [
+        "Gemini 4 Argon"
+      ],
+      "model_ids": [
+        "gemini-4-argon"
+      ],
+      "model_config": "reasoning_effort=high; model_variant=gemini/gemini-4-argon@high",
+      "score": 48.33333333333333,
+      "score_extra": {
+        "trials": 120,
+        "passes": 58,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 32.424
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 12,
+      "system": "Gemini 4 Hydrogen (xhigh) / Antigravity CLI",
+      "agent": "Antigravity CLI",
+      "model_raw": [
+        "Gemini 4 Hydrogen"
+      ],
+      "model_ids": [
+        "gemini-4-hydrogen"
+      ],
+      "model_config": "reasoning_effort=xhigh; model_variant=gemini/gemini-4-hydrogen@xhigh",
+      "score": 46.66666666666667,
+      "score_extra": {
+        "trials": 120,
+        "passes": 56,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 40.753
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 13,
+      "system": "Claude Haiku 5.5 (max) / Claude Code",
+      "agent": "Claude Code",
+      "model_raw": [
+        "Claude Haiku 5.5"
+      ],
+      "model_ids": [
+        "claude-haiku-5.5"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=anthropic/claude-haiku-5-5@max",
+      "score": 43.33333333333333,
+      "score_extra": {
+        "trials": 120,
+        "passes": 52,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 104.315
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 14,
+      "system": "Kimi K3.1 Pro (max) / Claude Code",
+      "agent": "Claude Code",
+      "model_raw": [
+        "Kimi K3.1 Pro"
+      ],
+      "model_ids": [
+        "kimi-k3.1-pro"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=moonshotai/kimi-k3.1-pro@max",
+      "score": 39.166666666666664,
+      "score_extra": {
+        "trials": 120,
+        "passes": 47,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 49.861
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 15,
+      "system": "Muse Wonder (max) / Muse Code",
+      "agent": "Muse Code",
+      "model_raw": [
+        "Muse Wonder"
+      ],
+      "model_ids": [
+        "muse-wonder"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=meta/muse-wonder-1.0@max",
+      "score": 30,
+      "score_extra": {
+        "trials": 120,
+        "passes": 36,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 71.822
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 16,
+      "system": "DeepSeek V4.1 Flash (max) / Claude Code",
+      "agent": "Claude Code",
+      "model_raw": [
+        "DeepSeek V4.1 Flash"
+      ],
+      "model_ids": [
+        "deepseek-v4.1-flash"
+      ],
+      "model_config": "reasoning_effort=max; model_variant=deepseek/deepseek-v4.1-flash@max",
+      "score": 29.166666666666664,
+      "score_extra": {
+        "trials": 120,
+        "passes": 35,
+        "tasks": 20,
+        "min_trials_per_task": 6,
+        "tokens_avg_m": 110.814
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    }
+  ]
+}

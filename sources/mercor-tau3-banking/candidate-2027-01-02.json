@@ -1,0 +1,1115 @@
+{
+  "source": "https://www.mercor.com/apex/partner-benchmarks/tau-3-banking-leaderboard/",
+  "retrieved": "2027-01-02",
+  "html_sha256": "02ccbfc0c5421f8e1db267ceecf173865303de7697ae77de851b2e309dab9d67",
+  "source_scope": {
+    "stats": [
+      {
+        "label": "Public tasks",
+        "value": "97"
+      },
+      {
+        "label": "Highest score",
+        "value": "64.3%"
+      }
+    ],
+    "passes": [
+      {
+        "label": "Pass@1",
+        "unit": null,
+        "value": "pass-1"
+      }
+    ],
+    "description": "τ³-Banking is the fintech customer-support domain of the τ-Knowledge framework, designed to evaluate whether conversational agents can complete real work in knowledge-intensive banking scenarios. \n\nThe benchmark comprises ~700 interconnected policy documents (≈195K tokens) across 21 product categories, from product selection to dispute resolution to account management. Agents are graded against backend database state outcomes, such as whether a dispute was actually filed, a credit issue resolved, or an account opened correctly, rather than matching reference answers. \n\nExample tasks include cash-back card recommendations, dispute resolution with competing policies, and business account selection with conflicting promotions. The benchmark was published in collaboration with Sierra AI and includes an open-source dataset and execution harness.\n",
+    "links": [
+      {
+        "label": "Blog",
+        "href": ""
+      },
+      {
+        "label": "Paper",
+        "href": "https://arxiv.org/abs/2603.04370",
+        "external": true
+      },
+      {
+        "label": "Data",
+        "href": "",
+        "external": true
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/sierra-research/tau2-bench",
+        "external": true
+      },
+      {
+        "label": "Website",
+        "href": "",
+        "external": true
+      },
+      {
+        "label": "Sample task",
+        "href": "/apex/partner-benchmarks/tau-3-banking-leaderboard/sample-task"
+      }
+    ]
+  },
+  "methodology_source": "https://www.mercor.com/apex/methodology/",
+  "methodology_html_sha256": "2ebe7912432da882626890e36b42c2a8f8c2c5cd93635f8cd72cedb2bf88420c",
+  "methodology_ja": "公式methodology: tau2-bench v1.0.1、GPT-5.2 low user simulator、offline bm25_grep、半二重エージェント（200 max steps、10 tool error、3時間）、名目3試行。",
+  "rows": [
+    {
+      "model_name": "Fable 5.1",
+      "model_id": "claude-fable-5.1",
+      "score": {
+        "pass-1": 54,
+        "mean-score": 54
+      },
+      "error": {
+        "pass-1": 8.9,
+        "mean-score": 8.9
+      },
+      "effort": "max",
+      "company": "claude",
+      "providerName": "Anthropic",
+      "release_date": "2026-09-01",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Opus 5",
+      "model_id": "claude-opus-5",
+      "score": {
+        "pass-1": 44,
+        "mean-score": 44
+      },
+      "error": {
+        "pass-1": 8.1,
+        "mean-score": 8.1
+      },
+      "effort": "max",
+      "company": "claude",
+      "providerName": "Anthropic",
+      "release_date": "2026-07-24",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Gemini 3.8 Flash",
+      "model_id": "gemini-3.8-flash",
+      "score": {
+        "pass-1": 48.8,
+        "mean-score": 48.8
+      },
+      "error": {
+        "pass-1": 8.8,
+        "mean-score": 8.8
+      },
+      "effort": "high",
+      "company": "google",
+      "providerName": "Google",
+      "release_date": "2026-09-02",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GLM-5.3",
+      "model_id": "glm-5-3",
+      "score": {
+        "pass-1": 40.5,
+        "mean-score": 40.5
+      },
+      "error": {
+        "pass-1": 8.1,
+        "mean-score": 8.1
+      },
+      "effort": "max",
+      "company": "zhipu",
+      "providerName": "Zhipu",
+      "release_date": "2026-08-14",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Grok 4.6",
+      "model_id": "grok-4-6-xhigh",
+      "score": {
+        "pass-1": 45.7,
+        "mean-score": 45.7
+      },
+      "error": {
+        "pass-1": 8.2,
+        "mean-score": 8.2
+      },
+      "effort": "xhigh",
+      "company": "xai",
+      "providerName": "SpaceX",
+      "release_date": "2026-08-12",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-6 Astra",
+      "model_id": "gpt-6-astra-max",
+      "score": {
+        "pass-1": 46.7,
+        "mean-score": 46.7
+      },
+      "error": {
+        "pass-1": 9.1,
+        "mean-score": 9.1
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "release_date": "2026-09-03",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-6 Luna",
+      "model_id": "gpt-6-luna",
+      "score": {
+        "pass-1": 40.2,
+        "mean-score": 40.2
+      },
+      "error": {
+        "pass-1": 8.2,
+        "mean-score": 8.2
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "release_date": "2026-09-22",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-6 Sol",
+      "model_id": "gpt-6-sol",
+      "score": {
+        "pass-1": 43,
+        "mean-score": 43
+      },
+      "error": {
+        "pass-1": 8.6,
+        "mean-score": 8.6
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "release_date": "2026-09-22",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Kimi K3",
+      "model_id": "kimi-k3",
+      "score": {
+        "pass-1": 34.7,
+        "mean-score": 34.7
+      },
+      "error": {
+        "pass-1": 7.6,
+        "mean-score": 7.6
+      },
+      "effort": "max",
+      "company": "kimi",
+      "providerName": "Kimi",
+      "release_date": "2026-07-27",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-5.6 Sol",
+      "model_id": "gpt-5-6-sol-max-pro",
+      "score": {
+        "pass-1": 43,
+        "mean-score": 43
+      },
+      "error": {
+        "pass-1": 8.2,
+        "mean-score": 8.2
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "descriptors": [
+        "Pro"
+      ],
+      "release_date": "2026-07-09",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Opus 5.5",
+      "model_id": "claude-opus-5-5",
+      "score": {
+        "pass-1": 55,
+        "mean-score": 55
+      },
+      "error": {
+        "pass-1": 8.2,
+        "mean-score": 8.2
+      },
+      "effort": "max",
+      "company": "claude",
+      "providerName": "Anthropic",
+      "release_date": "2026-09-22",
+      "n_samples": 291
+    },
+    {
+      "model_name": "DeepSeek-V4-Pro-0813",
+      "model_id": "deepseek-v4-pro-08-13",
+      "score": {
+        "pass-1": 40.2,
+        "mean-score": 40.2
+      },
+      "error": {
+        "pass-1": 8.1,
+        "mean-score": 8.1
+      },
+      "effort": "max",
+      "company": "deepseek",
+      "providerName": "DeepSeek",
+      "release_date": "2026-08-13",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-5.6 Luna",
+      "model_id": "gpt-5.6-luna-max",
+      "score": {
+        "pass-1": 35.7,
+        "mean-score": 35.7
+      },
+      "error": {
+        "pass-1": 7.9,
+        "mean-score": 7.9
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "release_date": "2026-07-09",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Inkling",
+      "model_id": "inkling",
+      "score": {
+        "pass-1": 15.5,
+        "mean-score": 15.5
+      },
+      "error": {
+        "pass-1": 5.8,
+        "mean-score": 5.8
+      },
+      "effort": "high",
+      "company": "thinking-machines",
+      "providerName": "Thinking Machines",
+      "release_date": "2026-07-15",
+      "n_samples": 291
+    },
+    {
+      "model_name": "MiniMax-M3",
+      "model_id": "minimax-m3",
+      "score": {
+        "pass-1": 21,
+        "mean-score": 21
+      },
+      "error": {
+        "pass-1": 6.2,
+        "mean-score": 6.2
+      },
+      "effort": "high",
+      "company": "minimax",
+      "providerName": "MiniMax",
+      "release_date": "2026-06-01",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GLM-5.3-Flash",
+      "model_id": "glm-5-3-flash",
+      "score": {
+        "pass-1": 37.8,
+        "mean-score": 37.8
+      },
+      "error": {
+        "pass-1": 7.6,
+        "mean-score": 7.6
+      },
+      "effort": "max",
+      "company": "zhipu",
+      "providerName": "Zhipu",
+      "release_date": "2026-08-26",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-5.6 Terra",
+      "model_id": "gpt-5.6-terra-max",
+      "score": {
+        "pass-1": 38.8,
+        "mean-score": 38.8
+      },
+      "error": {
+        "pass-1": 8.1,
+        "mean-score": 8.1
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "release_date": "2026-07-09",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Gemini 3.5 Flash Lite",
+      "model_id": "gemini-3-5-flash-lite",
+      "score": {
+        "pass-1": 18.6,
+        "mean-score": 18.6
+      },
+      "error": {
+        "pass-1": 6,
+        "mean-score": 6
+      },
+      "effort": "high",
+      "company": "google",
+      "providerName": "Google",
+      "release_date": "2026-08-31",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Grok 4.7",
+      "model_id": "grok-4.7",
+      "score": {
+        "pass-1": 32.6,
+        "mean-score": 32.6
+      },
+      "error": {
+        "pass-1": 7.6,
+        "mean-score": 7.6
+      },
+      "effort": "xhigh",
+      "company": "xai",
+      "providerName": "SpaceX",
+      "release_date": "2026-09-21",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Nemotron 3 Ultra",
+      "model_id": "nemotron-3-ultra-nvfp4",
+      "score": {
+        "pass-1": 18.6,
+        "mean-score": 18.6
+      },
+      "error": {
+        "pass-1": 6,
+        "mean-score": 6
+      },
+      "effort": "high",
+      "company": "nvidia",
+      "providerName": "NVIDIA",
+      "release_date": "2026-06-04",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-6.1 Sol",
+      "model_id": "gpt-6-1-sol",
+      "score": {
+        "pass-1": 43,
+        "mean-score": 43
+      },
+      "error": {
+        "pass-1": 8.9,
+        "mean-score": 8.9
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "release_date": "2026-09-29",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Sonnet 5.5",
+      "model_id": "claude-sonnet-5-5",
+      "score": {
+        "pass-1": 54,
+        "mean-score": 54
+      },
+      "error": {
+        "pass-1": 8.9,
+        "mean-score": 8.9
+      },
+      "effort": "max",
+      "company": "claude",
+      "providerName": "Anthropic",
+      "release_date": "2026-09-28",
+      "n_samples": 291
+    },
+    {
+      "model_name": "DeepSeek-V4.1-Flash",
+      "model_id": "deepseek-v4-1-flash",
+      "score": {
+        "pass-1": 37.8,
+        "mean-score": 37.8
+      },
+      "error": {
+        "pass-1": 8.4,
+        "mean-score": 8.4
+      },
+      "effort": "max",
+      "company": "deepseek",
+      "providerName": "DeepSeek",
+      "release_date": "2026-09-09",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Qwen3.8-Max",
+      "model_id": "qwen-3-8-max-xhigh",
+      "score": {
+        "pass-1": 46.7,
+        "mean-score": 46.7
+      },
+      "error": {
+        "pass-1": 8.4,
+        "mean-score": 8.4
+      },
+      "effort": "xhigh",
+      "company": "alibaba",
+      "providerName": "Alibaba",
+      "release_date": "2026-08-02",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Haiku 5.5",
+      "model_id": "claude-haiku-5-5",
+      "score": {
+        "pass-1": 43,
+        "mean-score": 43
+      },
+      "error": {
+        "pass-1": 8.6,
+        "mean-score": 8.6
+      },
+      "effort": "max",
+      "company": "claude",
+      "providerName": "Anthropic",
+      "release_date": "2026-10-07",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Muse Spark 1.3",
+      "model_id": "muse-spark-1-3",
+      "score": {
+        "pass-1": 52.2,
+        "mean-score": 52.2
+      },
+      "error": {
+        "pass-1": 8.6,
+        "mean-score": 8.6
+      },
+      "effort": "xhigh",
+      "company": "meta",
+      "providerName": "Meta",
+      "release_date": "2026-09-02",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Mercury 3",
+      "model_id": "inception/mercury-3",
+      "score": {
+        "pass-1": 40.5,
+        "mean-score": 40.5
+      },
+      "error": {
+        "pass-1": 8.1,
+        "mean-score": 8.1
+      },
+      "effort": "high",
+      "company": "inception",
+      "providerName": "Inception",
+      "release_date": "2026-10-19",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Gemini 4 Argon",
+      "model_id": "gemini-4-argon",
+      "score": {
+        "pass-1": 58.1,
+        "mean-score": 58.1
+      },
+      "error": {
+        "pass-1": 8.9,
+        "mean-score": 8.9
+      },
+      "effort": "high",
+      "company": "google",
+      "providerName": "Google",
+      "release_date": "2026-09-30",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Beam",
+      "model_id": "beam-1-0-max",
+      "score": {
+        "pass-1": 33,
+        "mean-score": 33
+      },
+      "error": {
+        "pass-1": 8.1,
+        "mean-score": 8.1
+      },
+      "effort": "max",
+      "company": "reflection",
+      "providerName": "Reflection",
+      "release_date": "2026-10-05",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Nemotron 3.5 Super VL",
+      "model_id": "nemotron-3-5-super-vl",
+      "score": {
+        "pass-1": 19.2,
+        "mean-score": 19.2
+      },
+      "error": {
+        "pass-1": 6.4,
+        "mean-score": 6.4
+      },
+      "effort": "high",
+      "company": "nvidia",
+      "providerName": "NVIDIA",
+      "release_date": "2026-10-14",
+      "n_samples": 291
+    },
+    {
+      "model_name": "MiniMax-M3.1-Flash",
+      "model_id": "minimax-m3p1-flash",
+      "score": {
+        "pass-1": 36.1,
+        "mean-score": 36.1
+      },
+      "error": {
+        "pass-1": 7.9,
+        "mean-score": 7.9
+      },
+      "effort": "max",
+      "company": "minimax",
+      "providerName": "MiniMax",
+      "release_date": "",
+      "n_samples": 291
+    },
+    {
+      "model_name": "DeepSeek-V4.1-Flash-1017",
+      "model_id": "deepseek-v4-1-flash-1017",
+      "score": {
+        "pass-1": 41.6,
+        "mean-score": 41.6
+      },
+      "error": {
+        "pass-1": 8.1,
+        "mean-score": 8.1
+      },
+      "effort": "max",
+      "company": "deepseek",
+      "providerName": "DeepSeek",
+      "release_date": "",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Muse Wonder 1.0",
+      "model_id": "muse-wonder-1-0-max",
+      "score": {
+        "pass-1": 51.9,
+        "mean-score": 51.9
+      },
+      "error": {
+        "pass-1": 8.2,
+        "mean-score": 8.2
+      },
+      "effort": "max",
+      "company": "meta",
+      "providerName": "Meta",
+      "release_date": "2026-10-12",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-6.1 Terra",
+      "model_id": "gpt-6-1-terra",
+      "score": {
+        "pass-1": 37.1,
+        "mean-score": 37.1
+      },
+      "error": {
+        "pass-1": 8.2,
+        "mean-score": 8.2
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "release_date": "2026-10-26",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Nemotron 3.5 Bolt",
+      "model_id": "nemotron-3-5-bolt",
+      "score": {
+        "pass-1": 16.5,
+        "mean-score": 16.5
+      },
+      "error": {
+        "pass-1": 6,
+        "mean-score": 6
+      },
+      "effort": "high",
+      "company": "nvidia",
+      "providerName": "NVIDIA",
+      "release_date": "",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Muse Spark Open",
+      "model_id": "muse-spark-open",
+      "score": {
+        "pass-1": 29.9,
+        "mean-score": 29.9
+      },
+      "error": {
+        "pass-1": 7.5,
+        "mean-score": 7.5
+      },
+      "effort": "xhigh",
+      "company": "meta",
+      "providerName": "Meta",
+      "release_date": "",
+      "n_samples": 194
+    },
+    {
+      "model_name": "Gemini 4 Carbon",
+      "model_id": "gemini-4-carbon",
+      "score": {
+        "pass-1": 55.7,
+        "mean-score": 55.7
+      },
+      "error": {
+        "pass-1": 9.1,
+        "mean-score": 9.1
+      },
+      "effort": "high",
+      "company": "google",
+      "providerName": "Google",
+      "release_date": "2026-11-10",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Kimi K3.1 Pro",
+      "model_id": "kimi-k3.1-pro",
+      "score": {
+        "pass-1": 59.8,
+        "mean-score": 59.8
+      },
+      "error": {
+        "pass-1": 8.1,
+        "mean-score": 8.1
+      },
+      "effort": "max",
+      "company": "kimi",
+      "providerName": "Kimi",
+      "release_date": "2026-10-23",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Hy4",
+      "model_id": "tencent/hy4",
+      "score": {
+        "pass-1": 48.1,
+        "mean-score": 48.1
+      },
+      "error": {
+        "pass-1": 7.9,
+        "mean-score": 7.9
+      },
+      "effort": "high",
+      "company": "tencent",
+      "providerName": "Tencent",
+      "release_date": "2026-11-04",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Fable 5.2",
+      "model_id": "claude-fable-5-2",
+      "score": {
+        "pass-1": 55.7,
+        "mean-score": 55.7
+      },
+      "error": {
+        "pass-1": 8.6,
+        "mean-score": 8.6
+      },
+      "effort": "max",
+      "company": "claude",
+      "providerName": "Anthropic",
+      "release_date": "2026-11-09",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Muse Ember",
+      "model_id": "muse-ember",
+      "score": {
+        "pass-1": 53.3,
+        "mean-score": 53.3
+      },
+      "error": {
+        "pass-1": 8.6,
+        "mean-score": 8.6
+      },
+      "effort": "max",
+      "company": "meta",
+      "providerName": "Meta",
+      "release_date": "2026-11-09",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Inkling 2 Small",
+      "model_id": "inkling-small-1102-rc17",
+      "score": {
+        "pass-1": 39.9,
+        "mean-score": 39.9
+      },
+      "error": {
+        "pass-1": 8.4,
+        "mean-score": 8.4
+      },
+      "company": "thinking-machines",
+      "providerName": "Thinking Machines",
+      "release_date": "2026-11-05",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Gemini 4 Hydrogen",
+      "model_id": "gemini/gemini-4-hydrogen-eap",
+      "score": {
+        "pass-1": 57,
+        "mean-score": 57
+      },
+      "error": {
+        "pass-1": 8.9,
+        "mean-score": 8.9
+      },
+      "effort": "xhigh",
+      "company": "google",
+      "providerName": "Google",
+      "release_date": "2026-11-12",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-6.2 Sol",
+      "model_id": "responses/halo-alpha",
+      "score": {
+        "pass-1": 48.5,
+        "mean-score": 48.5
+      },
+      "error": {
+        "pass-1": 9.1,
+        "mean-score": 9.1
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "release_date": "2026-11-17",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-6.2 Astra",
+      "model_id": "responses/aurora-alpha",
+      "score": {
+        "pass-1": 52.1,
+        "mean-score": 52.1
+      },
+      "error": {
+        "pass-1": 8.6,
+        "mean-score": 8.6
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "release_date": "2026-11-17",
+      "n_samples": 290
+    },
+    {
+      "model_name": "Hy4 Flash",
+      "model_id": "tencent/hy4-flash",
+      "score": {
+        "pass-1": 42.3,
+        "mean-score": 42.3
+      },
+      "error": {
+        "pass-1": 7.9,
+        "mean-score": 7.9
+      },
+      "effort": "high",
+      "company": "tencent",
+      "providerName": "Tencent",
+      "release_date": "2026-11-04",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Gemini 4 Neon",
+      "model_id": "gemini-4-neon",
+      "score": {
+        "pass-1": 53.3,
+        "mean-score": 53.3
+      },
+      "error": {
+        "pass-1": 8.9,
+        "mean-score": 8.9
+      },
+      "effort": "xhigh",
+      "company": "google",
+      "providerName": "Google",
+      "release_date": "2026-11-18",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Gemini 4 Neon",
+      "model_id": "gemini-4-neon-high",
+      "score": {
+        "pass-1": 59.5,
+        "mean-score": 59.5
+      },
+      "error": {
+        "pass-1": 9.1,
+        "mean-score": 9.1
+      },
+      "effort": "high",
+      "company": "google",
+      "providerName": "Google",
+      "release_date": "2026-11-18",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Inkling 2 Mini",
+      "model_id": "thinkingmachines/inkling-2-mini",
+      "score": {
+        "pass-1": 35.1,
+        "mean-score": 35.1
+      },
+      "error": {
+        "pass-1": 7.3,
+        "mean-score": 7.3
+      },
+      "effort": "max",
+      "company": "thinking-machines",
+      "providerName": "Thinking Machines",
+      "release_date": "",
+      "n_samples": 388
+    },
+    {
+      "model_name": "Qwen4-Max",
+      "model_id": "qwen4-max",
+      "score": {
+        "pass-1": 47.9,
+        "mean-score": 47.9
+      },
+      "error": {
+        "pass-1": 8,
+        "mean-score": 8
+      },
+      "effort": "xhigh",
+      "company": "alibaba",
+      "providerName": "Alibaba",
+      "release_date": "2026-11-15",
+      "n_samples": 388
+    },
+    {
+      "model_name": "GLM-5.4",
+      "model_id": "glm-5-4",
+      "score": {
+        "pass-1": 43,
+        "mean-score": 43
+      },
+      "error": {
+        "pass-1": 7.2,
+        "mean-score": 7.2
+      },
+      "effort": "max",
+      "company": "zhipu",
+      "providerName": "Zhipu",
+      "release_date": "",
+      "n_samples": 291
+    },
+    {
+      "model_name": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra-max",
+      "score": {
+        "pass-1": 52.6,
+        "mean-score": 52.6
+      },
+      "error": {
+        "pass-1": 9.1,
+        "mean-score": 9.1
+      },
+      "effort": "max",
+      "company": "gpt",
+      "providerName": "OpenAI",
+      "release_date": "2026-12-11",
+      "n_samples": 291
+    },
+    {
+      "model_name": "DeepSeek-V4.1-Flash-1214",
+      "model_id": "deepseek-v4-1-flash-1214",
+      "score": {
+        "pass-1": 47.1,
+        "mean-score": 47.1
+      },
+      "error": {
+        "pass-1": 8.2,
+        "mean-score": 8.2
+      },
+      "effort": "max",
+      "company": "deepseek",
+      "providerName": "DeepSeek",
+      "release_date": "2026-12-14",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Mistral 5 Flash",
+      "model_id": "mistral-5-flash",
+      "score": {
+        "pass-1": 52.6,
+        "mean-score": 52.6
+      },
+      "error": {
+        "pass-1": 8.6,
+        "mean-score": 8.6
+      },
+      "effort": "high",
+      "company": "mistral",
+      "providerName": "Mistral",
+      "release_date": "2026-12-17",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Mistral 5 Nano",
+      "model_id": "mistral-5-nano",
+      "score": {
+        "pass-1": 41.6,
+        "mean-score": 41.6
+      },
+      "error": {
+        "pass-1": 7.9,
+        "mean-score": 7.9
+      },
+      "effort": "high",
+      "company": "mistral",
+      "providerName": "Mistral",
+      "release_date": "2026-12-17",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Gemini 4 Helium",
+      "model_id": "gemini-4-helium",
+      "score": {
+        "pass-1": 58.8,
+        "mean-score": 58.8
+      },
+      "error": {
+        "pass-1": 8.8,
+        "mean-score": 8.8
+      },
+      "effort": "xhigh",
+      "company": "google",
+      "providerName": "Google",
+      "release_date": "2026-12-18",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Opus 5.6",
+      "model_id": "claude-opus-5-6",
+      "score": {
+        "pass-1": 59.8,
+        "mean-score": 59.8
+      },
+      "error": {
+        "pass-1": 8.8,
+        "mean-score": 8.8
+      },
+      "effort": "max",
+      "company": "claude",
+      "providerName": "Anthropic",
+      "release_date": "2026-12-21",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Sonnet 5.6",
+      "model_id": "claude-sonnet-5-6",
+      "score": {
+        "pass-1": 52.2,
+        "mean-score": 52.2
+      },
+      "error": {
+        "pass-1": 8.8,
+        "mean-score": 8.8
+      },
+      "effort": "max",
+      "company": "claude",
+      "providerName": "Anthropic",
+      "release_date": "2026-12-21",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Kimi K3.2 Flash",
+      "model_id": "kimi-k3.2-flash",
+      "score": {
+        "pass-1": 56.7,
+        "mean-score": 56.7
+      },
+      "error": {
+        "pass-1": 8.4,
+        "mean-score": 8.4
+      },
+      "effort": "max",
+      "company": "kimi",
+      "providerName": "Kimi",
+      "release_date": "2026-12-22",
+      "n_samples": 291
+    },
+    {
+      "model_name": "Grok 5",
+      "model_id": "grok-5",
+      "score": {
+        "pass-1": 64.3,
+        "mean-score": 64.3
+      },
+      "error": {
+        "pass-1": 8.8,
+        "mean-score": 8.8
+      },
+      "effort": "max",
+      "company": "xai",
+      "providerName": "SpaceX",
+      "release_date": "2026-12-31",
+      "n_samples": 291
+    }
+  ],
+  "sample_counts": {
+    "291": 56,
+    "194": 1,
+    "290": 1,
+    "388": 2
+  },
+  "sierra_overlap_examples": [
+    {
+      "mercor_model": "Opus 5",
+      "mercor_effort": "max",
+      "mercor_pass1": 44,
+      "sierra_model": "Claude Opus 5",
+      "sierra_config": "reasoning: max; user sim: gpt-5.2; retrieval: alltools; submission type: standard",
+      "sierra_pass1": 48.71134020618557
+    },
+    {
+      "mercor_model": "Kimi K3",
+      "mercor_effort": "max",
+      "mercor_pass1": 34.7,
+      "sierra_model": "Kimi K3",
+      "sierra_config": "reasoning: max; user sim: gpt-5.2; retrieval: alltools; submission type: standard",
+      "sierra_pass1": 37.11340206185567
+    },
+    {
+      "mercor_model": "GPT-5.6 Sol",
+      "mercor_effort": "max",
+      "mercor_pass1": 43,
+      "sierra_model": "GPT-5.6-sol",
+      "sierra_config": "reasoning: xhigh; user sim: gpt-5.2; retrieval: alltools; submission type: standard",
+      "sierra_pass1": 46.90721649484536
+    }
+  ],
+  "disposition": "hold: same 97 task domain as Sierra τ³-Banking, differences in retrieval and actual evaluations; nominal k=3 only 56/60, existing Sierra scores/configs not identical. Independence and exact all-row conditions not established; not appended or weighted twice."
+}
