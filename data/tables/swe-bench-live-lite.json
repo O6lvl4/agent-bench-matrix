@@ -19,14 +19,15 @@
     "https://github.com/SWE-bench-Live/swe-bench-live.github.io/commit/a2c177e944c77a9cfef273013426c392afad1f8a",
     "https://github.com/SWE-bench-Live/submission/pull/89",
     "https://github.com/SWE-bench-Live/submission/pull/90",
-    "https://github.com/SWE-bench-Live/submission/pull/91"
+    "https://github.com/SWE-bench-Live/submission/pull/91",
+    "https://raw.githubusercontent.com/SWE-bench-Live/submission/main/submissions/lite/bothy/deepseek-v4.1-flash/README.md"
   ],
-  "retrieved": "2026-12-29",
-  "newest_row_date": "2026-09-09",
-  "snapshot": "sources/swe-bench-live-lite/reports-0605_lite_2026-12-29.json",
+  "retrieved": "2027-01-02",
+  "newest_row_date": "2027-01-01",
+  "snapshot": "sources/swe-bench-live-lite/reports-0605_lite_2027-01-02.json",
   "paper": "https://arxiv.org/abs/2505.23419",
   "repo": "https://github.com/microsoft/SWE-bench-Live",
-  "notes_ja": "score はボードと同じく resolved / total を小数1桁に丸めた値。total が行ごとに違う表では分母が揃っていない。verified は 2026-08 以降の検証済み提出に付く Verified タグ。 2026-12-28 に公式ボードが撤回済み3行を削除したため除外し、残存行を保持して順位を再計算（出典: https://github.com/SWE-bench-Live/swe-bench-live.github.io/commit/a2c177e944c77a9cfef273013426c392afad1f8a）。",
+  "notes_ja": "score はボードと同じく resolved / total を小数1桁に丸めた値。total が行ごとに違う表では分母が揃っていない。verified は 2026-08 以降の検証済み提出に付く Verified タグ。 2026-12-28 に公式ボードが撤回済み3行を削除したため除外し、残存行を保持して順位を再計算（出典: https://github.com/SWE-bench-Live/swe-bench-live.github.io/commit/a2c177e944c77a9cfef273013426c392afad1f8a）。 2027-01-02にBothy + DeepSeek-V4.1-Flash-1214を追加。300問中129問解決、2問はローカル評価未完了を未解決として分母に含む。267問の別投稿は含めない。",
   "rows": [
     {
       "rank": 1,
@@ -74,6 +75,28 @@
     },
     {
       "rank": 3,
+      "system": "Bothy + DeepSeek-V4.1-Flash-1214",
+      "agent": "Bothy",
+      "model_raw": [
+        "DeepSeek-V4.1-Flash-1214"
+      ],
+      "model_ids": [
+        "deepseek-v4.1-flash-1214"
+      ],
+      "model_config": "reasoning_effort=max; pass@1",
+      "score": 43.0,
+      "score_extra": {
+        "resolved_count": 129,
+        "num_valid_inst": 300
+      },
+      "date": "2027-01-01",
+      "verified": true,
+      "open_source": null,
+      "org": null,
+      "row_url": "https://github.com/SWE-bench-Live/submission/tree/main/submissions/lite/bothy/deepseek-v4.1-flash"
+    },
+    {
+      "rank": 4,
       "system": "SWE-agent + Claude-4.5-Sonnet",
       "agent": "SWE-agent",
       "model_raw": [
@@ -95,7 +118,7 @@
       "row_url": null
     },
     {
-      "rank": 4,
+      "rank": 5,
       "system": "AiWork.Code + Claude-4.8-Opus (xhigh)",
       "agent": "AiWork.Code",
       "model_raw": [
@@ -117,7 +140,7 @@
       "row_url": "https://github.com/SWE-bench-Live/submission/tree/main/submissions/lite/aiwork-code/20260909-opus-4-8-xhigh"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "system": "Slingshot-v3.1.0 + Claude-4.6-Opus",
       "agent": "Slingshot-v3.1.0",
       "model_raw": [
@@ -139,7 +162,7 @@
       "row_url": "https://github.com/SWE-bench-Live/submission/tree/main/submissions/lite/sapient-slingshot-agent/v3.1.0/20260817-opus-4-6"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "system": "OpenHands + Qwen3-Coder-480B-A35B",
       "agent": "OpenHands",
       "model_raw": [
@@ -161,7 +184,7 @@
       "row_url": null
     },
     {
-      "rank": 7,
+      "rank": 8,
       "system": "SWE-agent + GPT5-Thinking (Medium)",
       "agent": "SWE-agent",
       "model_raw": [
@@ -183,7 +206,7 @@
       "row_url": null
     },
     {
-      "rank": 8,
+      "rank": 9,
       "system": "MIT-IBM Agent (BOAD) + SWE-Agent + Seed-OSS-36B",
       "agent": "MIT-IBM Agent (BOAD) + SWE-Agent",
       "model_raw": [
@@ -205,7 +228,7 @@
       "row_url": "https://github.com/SWE-bench-Live/submission/tree/main/submissions/lite/20251221-MITIBM-agent-seedoss36b"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "system": "SWE-agent + Claude 3.7 Sonnet",
       "agent": "SWE-agent",
       "model_raw": [
@@ -227,7 +250,7 @@
       "row_url": null
     },
     {
-      "rank": 10,
+      "rank": 11,
       "system": "OpenHands + Claude 3.7 Sonnet",
       "agent": "OpenHands",
       "model_raw": [
@@ -249,7 +272,7 @@
       "row_url": null
     },
     {
-      "rank": 11,
+      "rank": 12,
       "system": "SWE-agent + GPT 4.1",
       "agent": "SWE-agent",
       "model_raw": [
@@ -271,7 +294,7 @@
       "row_url": null
     },
     {
-      "rank": 12,
+      "rank": 13,
       "system": "SWE-agent + DeepSeek V3",
       "agent": "SWE-agent",
       "model_raw": [
@@ -293,7 +316,7 @@
       "row_url": null
     },
     {
-      "rank": 13,
+      "rank": 14,
       "system": "Agentless + DeepSeek V3",
       "agent": "Agentless",
       "model_raw": [
@@ -315,7 +338,7 @@
       "row_url": null
     },
     {
-      "rank": 14,
+      "rank": 15,
       "system": "OpenHands + DeepSeek V3",
       "agent": "OpenHands",
       "model_raw": [
@@ -337,7 +360,7 @@
       "row_url": null
     },
     {
-      "rank": 15,
+      "rank": 16,
       "system": "Slingshot-v2.6.0 + Claude-4.5-Sonnet",
       "agent": "Slingshot-v2.6.0",
       "model_raw": [
@@ -359,7 +382,7 @@
       "row_url": "https://github.com/SWE-bench-Live/submission/tree/main/submissions/lite/sapient-slingshot-agent/v2.6.0/20260629-claude-4.5"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "system": "Agentless + GPT 4.1",
       "agent": "Agentless",
       "model_raw": [
@@ -381,7 +404,7 @@
       "row_url": null
     },
     {
-      "rank": 17,
+      "rank": 18,
       "system": "Agentless + GPT 4o",
       "agent": "Agentless",
       "model_raw": [
@@ -403,7 +426,7 @@
       "row_url": null
     },
     {
-      "rank": 18,
+      "rank": 19,
       "system": "Agentless + Claude 3.7 Sonnet",
       "agent": "Agentless",
       "model_raw": [
@@ -425,7 +448,7 @@
       "row_url": null
     },
     {
-      "rank": 19,
+      "rank": 20,
       "system": "OpenHands + GPT 4.1",
       "agent": "OpenHands",
       "model_raw": [
@@ -447,7 +470,7 @@
       "row_url": null
     },
     {
-      "rank": 20,
+      "rank": 21,
       "system": "SWE-agent + GPT 4o",
       "agent": "SWE-agent",
       "model_raw": [
@@ -469,7 +492,7 @@
       "row_url": null
     },
     {
-      "rank": 21,
+      "rank": 22,
       "system": "OpenHands + GPT 4o",
       "agent": "OpenHands",
       "model_raw": [

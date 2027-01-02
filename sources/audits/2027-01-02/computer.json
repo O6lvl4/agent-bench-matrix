@@ -1,0 +1,863 @@
+{
+  "tables": {
+    "venusbench-mobile": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json"
+      ],
+      "snapshot": "sources/venusbench-mobile/venusbench-mobile.json",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 11
+    },
+    "osworld-verified": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/osworld_verified_results.xlsx"
+      ],
+      "snapshot": "sources/osworld-verified/osworld_verified_results.sheet.json",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 110
+    },
+    "osworld-self-reported-set-of-mark": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "snapshot": "sources/osworld-self-reported-set-of-mark/self_reported_results.Set-of-Mark.json",
+      "saved_retrieved": "2026-10-05",
+      "held_rows": [],
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 11
+    },
+    "osworld-self-reported-screenshot": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "reason_ja": "2026-12-30監査に一致。公式ワークブックのSHA256が12/29照合済み（12/28に実施）の全8列照合・範囲外行確認済み取得物と完全一致。公式ワークブックのScreenshotシート64行中、保存56行は全8列完全一致。未収録8行は360/361問かつ部分点を含む等、369問Success rate表と比較条件が異なるため保留。既存gapsを維持。 2027-01-01も公式ワークブックのSHA256完全一致。対象外の行は引き続き比較保留。 2027-01-02も公式xlsx SHA256同一。範囲外行を保留。",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "snapshot": "sources/osworld-self-reported-screenshot/self_reported_results.Screenshot.json",
+      "saved_retrieved": "2026-10-05",
+      "held_rows": [
+        {
+          "model": "AnyAgent w/ Kimi K3.1 Pro + Qwen3.8-27B (100 steps, 360 tasks, GUI + shell)",
+          "score": 94.9,
+          "details": "Self-reported by AnyAgent. Mean score including partial credit was 341.68/360 (94.9%). Of the 360 tasks, 332 received full credit, 10 received partial credit and 18 scored zero. The team ran each task once on Dec 15, 2026 using OSWorld 5123bfdbbc34b947bcffcff564abc62d0ab7072d, test_nogdrive.json and Docker. The agent used screenshots and shell tools without accessibility tree data. Kimi K3.1 Pro handled reasoning and Qwen3.8-27B handled grounding and safety checks. The team reports using application notes and instructions on OSWorld scoring."
+        },
+        {
+          "model": "openJiuwen w/ Claude Opus 5 (100 steps, 361 tasks)",
+          "score": 93.5,
+          "details": "Self-reported; not independently verified by the OSWorld team. Agent: openJiuwen with Claude Opus 5 (claude-opus-5). Task set: OSWorld-Verified, 361 tasks excluding the 8 Google Drive tasks. Reported score: 93.5% (337.71 / 361), scored using the official OSWorld evaluators. Step limit: 100. OSWorld commit: b138d348256078fa634fc3b73567a7337c793e6b (2026-09-14). Per submitters, their fork adds only agent code and does not modify desktop_env or evaluation_examples. Run dates: 2026-10-26 to 2026-11-04. Link points to the project website; no public technical report or trajectory URL was supplied."
+        },
+        {
+          "model": "Super Powers AI + Gemini Neon (65 steps, 361 tasks, GUI + guest Bash)",
+          "score": 91.6,
+          "details": "Self-reported by Super Powers AI. Mean score including partial credit across 361 tasks in test_nogdrive.json. The date shown is the submission date."
+        },
+        {
+          "model": "NVIDIA NOCA w/ Claude Opus 5.5 (100 steps, 360 tasks, GUI + terminal)",
+          "score": 90.8,
+          "details": "Self-reported by NVIDIA. NVIDIA Open Computer Agent (NOCA), using Claude Opus 5.5. Mean task score 90.8% (326.93/360), including partial credit. Full credit on 317/360 tasks (88.1%). OSWorld 9466ba2, full 360-task no-GDrive manifest, 100-step limit, one counted result per task. Screenshot observations, PyAutoGUI and an in-VM terminal, proxy off. Evaluated Nov 10–11, 2026 UTC."
+        },
+        {
+          "model": "Ouroboros v6.87.0 w/ Claude Opus 5 (100 steps, 361 tasks, GUI + guest shell)",
+          "score": 90.69,
+          "details": "Self-reported by Ouroboros. Mean score including partial credit across all 361 no-Drive tasks on OSWorld 091f5ef. One rollout with screenshot observations. Each step corresponds to one policy turn, which can include multiple actions. The 100 policy turns include the feasibility check. The team developed the prompt with feedback from prior runs. Evaluated Jul 31, 2026 UTC."
+        },
+        {
+          "model": "Ouroboros v6.86.0 w/ Claude Sonnet 4.6 (100 steps, 361 tasks, GUI + guest shell)",
+          "score": 83.27,
+          "details": "Self-reported by Ouroboros. Mean score including partial credit across all 361 no-Drive tasks on OSWorld 091f5ef. The evaluator scored 360 tasks. One unscored task counted as zero. One rollout with screenshot observations. Each step corresponds to one policy turn, which can include multiple actions. The 100 policy turns include the feasibility check. The team developed the prompt with feedback from prior runs. Evaluated Jul 30–31, 2026 UTC."
+        },
+        {
+          "model": "GUI-WEdit-4B (50 steps, 361 tasks, partial credit)",
+          "score": 48.02,
+          "details": "Self-reported. OSWorld 1.0; 361 tasks excluding the 8 Google Drive tasks. Mean task score including partial credit. Maximum 50 steps per task. Run date: 2026-11-27. Base model: GUI-Owl-1.5-4B-Instruct. OSWorld commit: not provided. Development used feedback from public OSWorld tasks; systems frozen for the reported evaluation."
+        },
+        {
+          "model": "GUI-SkillEvo-2B (50 steps, 361 tasks, partial credit)",
+          "score": 45.47,
+          "details": "Self-reported. OSWorld 1.0; 361 tasks excluding the 8 Google Drive tasks. Mean task score including partial credit. Maximum 50 steps per task. Run date: 2026-11-27. Base model: GUI-Owl-1.5-2B-Instruct. OSWorld commit: not provided. Development used feedback from public OSWorld tasks; systems frozen for the reported evaluation. Technical report Table 1: runner max_steps 75; agent max_trajectory_length 50 with a 50-response termination rule."
+        }
+      ],
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 56
+    },
+    "osworld-self-reported-screenshot-a11y-tree": {
+      "category": "computer-use",
+      "state": "comparison_unverified",
+      "reason_ja": "2026-12-30監査に一致。公式ワークブックのSHA256が12/29照合済み（12/28に実施）の全8列照合・範囲外行確認済み取得物と完全一致。公式ワークブックのScreenshot_A11y_treeシート19行中、保存18行は全8列完全一致。未収録1行は360/361問かつ部分点を含む等、369問Success rate表と比較条件が異なるため保留。既存gapsを維持。 2027-01-01も公式ワークブックのSHA256完全一致。対象外の行は引き続き比較保留。 2027-01-02も公式xlsx SHA256同一。範囲外行を保留。",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "snapshot": "sources/osworld-self-reported-screenshot-a11y-tree/self_reported_results.Screenshot_A11y_tree.json",
+      "saved_retrieved": "2026-10-05",
+      "held_rows": [
+        {
+          "model": "Kestrel K1 w/ Claude Opus 5.6 (50 steps configured, 360 tasks, GUI + terminal)",
+          "score": 83.84,
+          "details": "Self-reported by Yooz Labs. Mean score including partial credit across all 360 no-Drive tasks on OSWorld ecd798ee4e88. Full credit on 295 tasks (81.94%). One rollout with adaptive thinking, screenshots, the accessibility tree and OCR. Kestrel used the GUI and terminal with no browser API access. Configured for 50 steps. Two tasks logged 51 steps. The median was 10 steps. Evaluated Dec 22, 2026 UTC. Per-task scores are available at https://yooz.live/assets/kestrel/osworld-v1-360-scores.json"
+        }
+      ],
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 18
+    },
+    "osworld-self-reported-a11y-tree": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx"
+      ],
+      "snapshot": "sources/osworld-self-reported-a11y-tree/self_reported_results.A11y_tree.json",
+      "saved_retrieved": "2026-10-05",
+      "held_rows": [],
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 15
+    },
+    "osworld-mcp": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-mcp.github.io/"
+      ],
+      "snapshot": "sources/osworld-mcp/leaderboard_table.html",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 22
+    },
+    "osworld-2-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/"
+      ],
+      "snapshot": "sources/osworld-2-public-agents-full-450steps/official-results.json",
+      "saved_retrieved": "2026-10-18",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 1
+    },
+    "osworld-2-offline-500steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "snapshot": "sources/osworld-2-offline-500steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 11
+    },
+    "osworld-2-full-500steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "snapshot": "sources/osworld-2-full-500steps/official-results_2026-12-25.json",
+      "saved_retrieved": "2026-12-25",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 17
+    },
+    "osworld-2-full-300steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "snapshot": "sources/osworld-2-full-300steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 7
+    },
+    "osworld-2-full-150steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "snapshot": "sources/osworld-2-full-150steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 6
+    },
+    "osworld-2-1-public-agents-full-500steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/",
+        "https://arxiv.org/abs/2612.29645",
+        "https://github.com/NVIDIA/NOCA",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1",
+        "https://raw.githubusercontent.com/StartupBros-com/osworld-agent/8b8002bf61c2ca79403d0269481b63d39ed98a90/results/2026-12-26/per_task.csv"
+      ],
+      "snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results_2026-12-28.json",
+      "saved_retrieved": "2026-12-28",
+      "new_snapshot": "sources/osworld-2-1-public-agents-full-500steps/official-results_2026-12-28.json",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 4
+    },
+    "osworld-2-1-public-agents-full-450steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/"
+      ],
+      "snapshot": "sources/osworld-2-1-public-agents-full-450steps/official-results.json",
+      "saved_retrieved": "2026-10-18",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 1
+    },
+    "osworld-2-1-offline-500steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1"
+      ],
+      "snapshot": "sources/osworld-2-1-offline-500steps/official-results.json",
+      "saved_retrieved": "2026-10-07",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 5
+    },
+    "osworld-2-1-full-500steps": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10",
+        "https://osworld-v2.xlang.ai/"
+      ],
+      "snapshot": "sources/osworld-2-1-full-500steps/official-results.json",
+      "saved_retrieved": "2026-10-29",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 7
+    },
+    "osuniverse": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://agentsea.github.io/osuniverse/"
+      ],
+      "snapshot": "sources/osuniverse/agent_performance_table.html",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 8
+    },
+    "mobileworld": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。 ColorGUI-27Bのdownloads/likesのみ変更、モデルの識別子・版・重みの条件は維持。",
+      "requests": [
+        "https://tongyi-mai.github.io/MobileWorld/leaderboard.json",
+        "https://huggingface.co/api/models/MadeAgents/ColorGUI-27B"
+      ],
+      "snapshot": "sources/mobileworld/leaderboard_2026-12-23.json",
+      "saved_retrieved": "2026-12-23",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 45
+    },
+    "macagentbench": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://jetastra.github.io/MacAgentBench/data/models/index.json"
+      ],
+      "snapshot": "sources/macagentbench/index.json",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 30
+    },
+    "cua-bench-eda-kicad": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。 保存table HTML、25問、200ステップ、脚注2件が直接一致。",
+      "requests": [
+        "https://cua.ai/cuabench/leaderboard"
+      ],
+      "snapshot": "sources/cua-bench-eda-kicad/leaderboard_table.html",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 10
+    },
+    "androidworld": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=0"
+      ],
+      "snapshot": "sources/androidworld/androidworld_gid0_2026-12-24.csv",
+      "saved_retrieved": "2026-12-24",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 49
+    },
+    "androidworld-mobileminiwob": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。",
+      "requests": [
+        "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=1078963525"
+      ],
+      "snapshot": "sources/androidworld-mobileminiwob/androidworld_gid1078963525.csv",
+      "saved_retrieved": "2026-10-05",
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched",
+      "rows": 4
+    },
+    "memgui-bench": {
+      "category": "computer-use",
+      "state": "aggregate_exact",
+      "reason_ja": "2027-01-01の取得物と再取得時のSHA256が一致、又は比較対象の内容が直接一致。保存snapshot・全行を維持。 公式画面・config・leaderboard JS・indexと29 agent JSONの33取得物すべてSHA256一致。Qwen-UI-Agent p@3・長期関連値は引き続き比較条件不明。",
+      "requests": [
+        "https://memgui-bench.github.io/",
+        "https://memgui-bench.github.io/js/config.js",
+        "https://memgui-bench.github.io/js/leaderboard.js",
+        "https://memgui-bench.github.io/data/index.json",
+        "https://memgui-bench.github.io/data/agents/agent-s2.json",
+        "https://memgui-bench.github.io/data/agents/appagent.json",
+        "https://memgui-bench.github.io/data/agents/cogagent.json",
+        "https://memgui-bench.github.io/data/agents/gui-owl-7b.json",
+        "https://memgui-bench.github.io/data/agents/m3a.json",
+        "https://memgui-bench.github.io/data/agents/mobile-agent-e.json",
+        "https://memgui-bench.github.io/data/agents/mobile-agent-v2.json",
+        "https://memgui-bench.github.io/data/agents/seeact.json",
+        "https://memgui-bench.github.io/data/agents/t3a.json",
+        "https://memgui-bench.github.io/data/agents/ui-tars-1.5-7b.json",
+        "https://memgui-bench.github.io/data/agents/ui-venus-7b.json",
+        "https://memgui-bench.github.io/data/agents/qwen3-vl-8b-instruct.json",
+        "https://memgui-bench.github.io/data/agents/memgui-8b-sft.json",
+        "https://memgui-bench.github.io/data/agents/qwen3-vl-32b-instruct.json",
+        "https://memgui-bench.github.io/data/agents/qwen3-vl-235b-a22b-instruct.json",
+        "https://memgui-bench.github.io/data/agents/qwen3-vl-235b-a22b-thinking.json",
+        "https://memgui-bench.github.io/data/agents/memgui-agent-235b.json",
+        "https://memgui-bench.github.io/data/agents/gui-owl-1.5-8b-instruct.json",
+        "https://memgui-bench.github.io/data/agents/gui-owl-1.5-32b-instruct.json",
+        "https://memgui-bench.github.io/data/agents/kimi-k2-6.json",
+        "https://memgui-bench.github.io/data/agents/seed-2.0-pro.json",
+        "https://memgui-bench.github.io/data/agents/gemini-3.1-pro-preview.json",
+        "https://memgui-bench.github.io/data/agents/gemini-3.6-flash.json",
+        "https://memgui-bench.github.io/data/agents/gpt-5.5.json",
+        "https://memgui-bench.github.io/data/agents/qwen3.8-max.json",
+        "https://memgui-bench.github.io/data/agents/gpt-5.6-luna.json",
+        "https://memgui-bench.github.io/data/agents/qwen-ui-agent.json",
+        "https://memgui-bench.github.io/data/agents/ui-venus-2-9b.json",
+        "https://memgui-bench.github.io/data/agents/ui-venus-2-27b.json"
+      ],
+      "snapshot": "sources/memgui-bench/official-data-2026-12-31.json",
+      "saved_retrieved": "2026-12-31",
+      "rows": 29,
+      "comparison_baseline": "2027-01-01 verified receipt hashes, plus direct CUA table/footnote and ColorGUI model snapshot comparisons; additional historical reference URLs fetched"
+    }
+  },
+  "requests": {
+    "https://tongyi-mai.github.io/MobileWorld/leaderboard.json": {
+      "status": 200,
+      "sha256": "94d7fae4f408d48666aa1f20c6372fd35c31bac1d1a6c80e25c8947322383f2e",
+      "bytes": 22370,
+      "error": null,
+      "previous_sha256": "94d7fae4f408d48666aa1f20c6372fd35c31bac1d1a6c80e25c8947322383f2e",
+      "final_url": "https://tongyi-mai.github.io/MobileWorld/leaderboard.json",
+      "comparison": "exact"
+    },
+    "https://osworld-v2.xlang.ai/": {
+      "status": 200,
+      "sha256": "67ff99d548c4519591b61d950f294ab349337372d15df1d5814253b08b1dddb0",
+      "bytes": 88334,
+      "error": null,
+      "previous_sha256": "67ff99d548c4519591b61d950f294ab349337372d15df1d5814253b08b1dddb0",
+      "final_url": "https://osworld-v2.xlang.ai/",
+      "comparison": "exact"
+    },
+    "https://jetastra.github.io/MacAgentBench/data/models/index.json": {
+      "status": 200,
+      "sha256": "20d9e2f8ede68266a3e60f2f20c4ff5644a4bb06bd9a46af8688413c7b3ca9e0",
+      "bytes": 8538,
+      "error": null,
+      "previous_sha256": "20d9e2f8ede68266a3e60f2f20c4ff5644a4bb06bd9a46af8688413c7b3ca9e0",
+      "final_url": "https://jetastra.github.io/MacAgentBench/data/models/index.json",
+      "comparison": "exact"
+    },
+    "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json": {
+      "status": 200,
+      "sha256": "078ec9962b1ff73db9836f8f24ecf90cfd85598336219a41e660e4d0082cf9de",
+      "bytes": 10426,
+      "error": null,
+      "previous_sha256": "078ec9962b1ff73db9836f8f24ecf90cfd85598336219a41e660e4d0082cf9de",
+      "final_url": "https://ui-venus.github.io/VenusBench-Mobile-Leaderboard/results/venusbench-mobile.json",
+      "comparison": "exact"
+    },
+    "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1": {
+      "status": 200,
+      "sha256": "e1b60240db1617c0ca4b20434888c337bb6233c2181f5268a05f84f1a9b69a6f",
+      "bytes": 18832,
+      "error": null,
+      "previous_sha256": "e1b60240db1617c0ca4b20434888c337bb6233c2181f5268a05f84f1a9b69a6f",
+      "final_url": "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-v21-v1",
+      "comparison": "exact"
+    },
+    "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx": {
+      "status": 200,
+      "sha256": "359b9b01b927d95c511be6af61078b6cfc5a605836152a759538c042c39e6245",
+      "bytes": 27012,
+      "error": null,
+      "previous_sha256": "359b9b01b927d95c511be6af61078b6cfc5a605836152a759538c042c39e6245",
+      "final_url": "https://osworld-v1.xlang.ai/static/data/self_reported_results.xlsx",
+      "comparison": "exact"
+    },
+    "https://cua.ai/cuabench/leaderboard": {
+      "status": 200,
+      "sha256": "db7c272f195b5bf9709701c2ad2c074fab61d3693baa2f7dd5b685839c1e6c76",
+      "bytes": 50762,
+      "error": null,
+      "previous_sha256": "2f4a77542e0baf2b9e8b41df9a90bc5f14dd2f44b0450c6a32e37b4ed1d65457",
+      "final_url": "https://cua.ai/cuabench/leaderboard",
+      "comparison": "Exact table HTML (all cells and hrefs), 25-task scope, 200-step budget and saved footnotes; surrounding page wrapper changed.",
+      "equivalent": true
+    },
+    "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10": {
+      "status": 200,
+      "sha256": "501acd511408116014f11c1fe27ead01e57efebc19dbfbf598a6e7e91c4b0088",
+      "bytes": 25612,
+      "error": null,
+      "previous_sha256": "501acd511408116014f11c1fe27ead01e57efebc19dbfbf598a6e7e91c4b0088",
+      "final_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json?v=leaderboard-musespark-v10",
+      "comparison": "exact"
+    },
+    "https://agentsea.github.io/osuniverse/": {
+      "status": 200,
+      "sha256": "15a1befde1c86308d65975b01495d0718e2598589994e8ffc83e585c1f0922b3",
+      "bytes": 22800,
+      "error": null,
+      "previous_sha256": "15a1befde1c86308d65975b01495d0718e2598589994e8ffc83e585c1f0922b3",
+      "final_url": "https://agentsea.github.io/osuniverse/",
+      "comparison": "exact"
+    },
+    "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=0": {
+      "status": 200,
+      "sha256": "fd98cdc12e97b61957439a3f769666d290377de88319029b56d138444e88198f",
+      "bytes": 9428,
+      "error": null,
+      "previous_sha256": "fd98cdc12e97b61957439a3f769666d290377de88319029b56d138444e88198f",
+      "final_url": "https://doc-04-10-sheets.googleusercontent.com/export/2plit517she982ovllbgk7mlc8/mpslsl322su6e2ejolq5her1sc/1798850225000/106503711661754615063/*/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo?format=csv&gid=0",
+      "comparison": "exact"
+    },
+    "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=csv&gid=1078963525": {
+      "status": 200,
+      "sha256": "d022affe1a8ec99cfc940bf645e85a089b2aa3afc123d59dafc3d8fa021c0b22",
+      "bytes": 457,
+      "error": null,
+      "previous_sha256": "d022affe1a8ec99cfc940bf645e85a089b2aa3afc123d59dafc3d8fa021c0b22",
+      "final_url": "https://doc-04-10-sheets.googleusercontent.com/export/2plit517she982ovllbgk7mlc8/mpslsl322su6e2ejolq5her1sc/1798850225000/106503711661754615063/*/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo?format=csv&gid=1078963525",
+      "comparison": "exact"
+    },
+    "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json": {
+      "status": 200,
+      "sha256": "501acd511408116014f11c1fe27ead01e57efebc19dbfbf598a6e7e91c4b0088",
+      "bytes": 25612,
+      "error": null,
+      "previous_sha256": "501acd511408116014f11c1fe27ead01e57efebc19dbfbf598a6e7e91c4b0088",
+      "final_url": "https://osworld-v2.xlang.ai/static/data/leaderboard/official-results.json",
+      "comparison": "exact"
+    },
+    "https://osworld-mcp.github.io/": {
+      "status": 200,
+      "sha256": "181cb1fa9d2c373fec67db088dfd380b52d4d323fa9cc380cc44b15e4ceaa4b4",
+      "bytes": 42986,
+      "error": null,
+      "previous_sha256": "181cb1fa9d2c373fec67db088dfd380b52d4d323fa9cc380cc44b15e4ceaa4b4",
+      "final_url": "https://osworld-mcp.github.io/",
+      "comparison": "exact"
+    },
+    "https://osworld-v1.xlang.ai/static/data/osworld_verified_results.xlsx": {
+      "status": 200,
+      "sha256": "cf6b4b67eed566ddcd5a8b7ad2d89013157978dad0eea76ea12d2377471efc09",
+      "bytes": 113066,
+      "error": null,
+      "previous_sha256": "cf6b4b67eed566ddcd5a8b7ad2d89013157978dad0eea76ea12d2377471efc09",
+      "final_url": "https://osworld-v1.xlang.ai/static/data/osworld_verified_results.xlsx",
+      "comparison": "exact"
+    },
+    "https://raw.githubusercontent.com/StartupBros-com/osworld-agent/8b8002bf61c2ca79403d0269481b63d39ed98a90/results/2026-12-26/per_task.csv": {
+      "status": 200,
+      "sha256": "2df2840e0c2b37e1844fe249319308d7d6752b1e8791749e59ba21f3883ba01b",
+      "bytes": 2595,
+      "error": null,
+      "previous_sha256": "2df2840e0c2b37e1844fe249319308d7d6752b1e8791749e59ba21f3883ba01b",
+      "final_url": "https://raw.githubusercontent.com/StartupBros-com/osworld-agent/8b8002bf61c2ca79403d0269481b63d39ed98a90/results/2026-12-26/per_task.csv",
+      "comparison": "exact"
+    },
+    "https://huggingface.co/api/models/MadeAgents/ColorGUI-27B": {
+      "status": 200,
+      "sha256": "1518962fbc134ba9a9c21a7e23ae2f05b8d331397f4d78198f9124a47a1459ca",
+      "bytes": 11099,
+      "error": null,
+      "previous_sha256": "85791ca23342a2441c7b1eeec1e2f1e8b6e6984cdaf68214580eae764e4bfa8f",
+      "final_url": "https://huggingface.co/api/models/MadeAgents/ColorGUI-27B",
+      "comparison": "All model metadata matches preserved 2026-12-23 evidence except downloads and likes.",
+      "equivalent": true
+    },
+    "https://memgui-bench.github.io/data/index.json": {
+      "status": 200,
+      "sha256": "1b95471f1fcf1940cda427e7f62a2f0e203409839bee00af81287fc797e548e3",
+      "bytes": 723,
+      "error": null,
+      "previous_sha256": "1b95471f1fcf1940cda427e7f62a2f0e203409839bee00af81287fc797e548e3",
+      "final_url": "https://memgui-bench.github.io/data/index.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/agent-s2.json": {
+      "status": 200,
+      "sha256": "a1f151c5dd39ed0fcb469be3d8e7b7d184c6cd23250d6e882b0c77f07654b3dc",
+      "bytes": 1075,
+      "error": null,
+      "previous_sha256": "a1f151c5dd39ed0fcb469be3d8e7b7d184c6cd23250d6e882b0c77f07654b3dc",
+      "final_url": "https://memgui-bench.github.io/data/agents/agent-s2.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/appagent.json": {
+      "status": 200,
+      "sha256": "48faa5c7c668eeccaa5b29d04e393981fd3bcc110aafe0ccbb430939bb014c0e",
+      "bytes": 1022,
+      "error": null,
+      "previous_sha256": "48faa5c7c668eeccaa5b29d04e393981fd3bcc110aafe0ccbb430939bb014c0e",
+      "final_url": "https://memgui-bench.github.io/data/agents/appagent.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/cogagent.json": {
+      "status": 200,
+      "sha256": "fa6cdc91383c19d4d8cdf6dc96a18805581bd26a68e0359fe516446c880be1fb",
+      "bytes": 1001,
+      "error": null,
+      "previous_sha256": "fa6cdc91383c19d4d8cdf6dc96a18805581bd26a68e0359fe516446c880be1fb",
+      "final_url": "https://memgui-bench.github.io/data/agents/cogagent.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/gui-owl-7b.json": {
+      "status": 200,
+      "sha256": "01ad77d234c30d9ce18b91711545cfe8a09c53fbfac687ae94780df9efc9bd33",
+      "bytes": 1045,
+      "error": null,
+      "previous_sha256": "01ad77d234c30d9ce18b91711545cfe8a09c53fbfac687ae94780df9efc9bd33",
+      "final_url": "https://memgui-bench.github.io/data/agents/gui-owl-7b.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/m3a.json": {
+      "status": 200,
+      "sha256": "c735f6958567e389f91e523dbbe59934458a54fd45650f03701cd6bd2f477006",
+      "bytes": 1088,
+      "error": null,
+      "previous_sha256": "c735f6958567e389f91e523dbbe59934458a54fd45650f03701cd6bd2f477006",
+      "final_url": "https://memgui-bench.github.io/data/agents/m3a.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/mobile-agent-e.json": {
+      "status": 200,
+      "sha256": "f7285af38b644a2d115cc33faf6056b7c04b8ca70b97c2a2c37a1e2ade66bb03",
+      "bytes": 1078,
+      "error": null,
+      "previous_sha256": "f7285af38b644a2d115cc33faf6056b7c04b8ca70b97c2a2c37a1e2ade66bb03",
+      "final_url": "https://memgui-bench.github.io/data/agents/mobile-agent-e.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/mobile-agent-v2.json": {
+      "status": 200,
+      "sha256": "681a5a305b6050a110104b0f73cf50cb8fa6d9d8fc3cb756809ef4ad57e967ed",
+      "bytes": 1022,
+      "error": null,
+      "previous_sha256": "681a5a305b6050a110104b0f73cf50cb8fa6d9d8fc3cb756809ef4ad57e967ed",
+      "final_url": "https://memgui-bench.github.io/data/agents/mobile-agent-v2.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/seeact.json": {
+      "status": 200,
+      "sha256": "1358779a6ec49088aabd616b68b7f8e8f574cf16c8d03ea1440b129d5349f75a",
+      "bytes": 1016,
+      "error": null,
+      "previous_sha256": "1358779a6ec49088aabd616b68b7f8e8f574cf16c8d03ea1440b129d5349f75a",
+      "final_url": "https://memgui-bench.github.io/data/agents/seeact.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/t3a.json": {
+      "status": 200,
+      "sha256": "b4a6ab8bb2fc935eeb6ed653c3b953d892fae6b3329f0f7933f9bc85f491a10f",
+      "bytes": 1081,
+      "error": null,
+      "previous_sha256": "b4a6ab8bb2fc935eeb6ed653c3b953d892fae6b3329f0f7933f9bc85f491a10f",
+      "final_url": "https://memgui-bench.github.io/data/agents/t3a.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/ui-tars-1.5-7b.json": {
+      "status": 200,
+      "sha256": "77d7bfd7e049ae7989ab0ecd740aca22a37e5014b19cb51dfbd59dfc97ca81d2",
+      "bytes": 1014,
+      "error": null,
+      "previous_sha256": "77d7bfd7e049ae7989ab0ecd740aca22a37e5014b19cb51dfbd59dfc97ca81d2",
+      "final_url": "https://memgui-bench.github.io/data/agents/ui-tars-1.5-7b.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/ui-venus-7b.json": {
+      "status": 200,
+      "sha256": "9aad0d4cd12a00bb179fc6ca7789393343061386a15745aeb3ec334ac0470a19",
+      "bytes": 1011,
+      "error": null,
+      "previous_sha256": "9aad0d4cd12a00bb179fc6ca7789393343061386a15745aeb3ec334ac0470a19",
+      "final_url": "https://memgui-bench.github.io/data/agents/ui-venus-7b.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/qwen3-vl-8b-instruct.json": {
+      "status": 200,
+      "sha256": "98355d0c1b4eeb572085637faa3faf95dcf7977e60ee73fb8ae2b6779a0b8a34",
+      "bytes": 1239,
+      "error": null,
+      "previous_sha256": "98355d0c1b4eeb572085637faa3faf95dcf7977e60ee73fb8ae2b6779a0b8a34",
+      "final_url": "https://memgui-bench.github.io/data/agents/qwen3-vl-8b-instruct.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/memgui-8b-sft.json": {
+      "status": 200,
+      "sha256": "6d42a2c894dac60598699cc48810e14374d8c6b35723b9ce8ed7afc433533b15",
+      "bytes": 1254,
+      "error": null,
+      "previous_sha256": "6d42a2c894dac60598699cc48810e14374d8c6b35723b9ce8ed7afc433533b15",
+      "final_url": "https://memgui-bench.github.io/data/agents/memgui-8b-sft.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/qwen3-vl-32b-instruct.json": {
+      "status": 200,
+      "sha256": "35f15508668c7eb30104f51cea524ce2872e4edce40b024e376504c73cb7efab",
+      "bytes": 1199,
+      "error": null,
+      "previous_sha256": "35f15508668c7eb30104f51cea524ce2872e4edce40b024e376504c73cb7efab",
+      "final_url": "https://memgui-bench.github.io/data/agents/qwen3-vl-32b-instruct.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/qwen3-vl-235b-a22b-instruct.json": {
+      "status": 200,
+      "sha256": "3ea4095bd05622efcc44c4daf276d7e331c618dac30d13283012d54d55a50911",
+      "bytes": 1203,
+      "error": null,
+      "previous_sha256": "3ea4095bd05622efcc44c4daf276d7e331c618dac30d13283012d54d55a50911",
+      "final_url": "https://memgui-bench.github.io/data/agents/qwen3-vl-235b-a22b-instruct.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/qwen3-vl-235b-a22b-thinking.json": {
+      "status": 200,
+      "sha256": "72bf024b4d568262f1e20387f0700cd17dedd332324cbc4da89418239f783c8d",
+      "bytes": 1263,
+      "error": null,
+      "previous_sha256": "72bf024b4d568262f1e20387f0700cd17dedd332324cbc4da89418239f783c8d",
+      "final_url": "https://memgui-bench.github.io/data/agents/qwen3-vl-235b-a22b-thinking.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/memgui-agent-235b.json": {
+      "status": 200,
+      "sha256": "9f6cce7ac1454c1b2048af8337a51a17d183a2e4f6873d5580e6d87e6efc58a8",
+      "bytes": 1268,
+      "error": null,
+      "previous_sha256": "9f6cce7ac1454c1b2048af8337a51a17d183a2e4f6873d5580e6d87e6efc58a8",
+      "final_url": "https://memgui-bench.github.io/data/agents/memgui-agent-235b.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/gui-owl-1.5-8b-instruct.json": {
+      "status": 200,
+      "sha256": "e9af4d3293724ba94e6494539da92ad95db29cedf29cf3264e2b3f571ab499b0",
+      "bytes": 1194,
+      "error": null,
+      "previous_sha256": "e9af4d3293724ba94e6494539da92ad95db29cedf29cf3264e2b3f571ab499b0",
+      "final_url": "https://memgui-bench.github.io/data/agents/gui-owl-1.5-8b-instruct.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/gui-owl-1.5-32b-instruct.json": {
+      "status": 200,
+      "sha256": "9df2e14b99526661d68e87cc8fb69eb4236e7b7f490d8a44f30b30c71c944bca",
+      "bytes": 1200,
+      "error": null,
+      "previous_sha256": "9df2e14b99526661d68e87cc8fb69eb4236e7b7f490d8a44f30b30c71c944bca",
+      "final_url": "https://memgui-bench.github.io/data/agents/gui-owl-1.5-32b-instruct.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/kimi-k2-6.json": {
+      "status": 200,
+      "sha256": "24a8d190e805ffb2b1dca0c1ed389c8a6ee11a9c1a6f2c351fa162cc5ea1b6b2",
+      "bytes": 1255,
+      "error": null,
+      "previous_sha256": "24a8d190e805ffb2b1dca0c1ed389c8a6ee11a9c1a6f2c351fa162cc5ea1b6b2",
+      "final_url": "https://memgui-bench.github.io/data/agents/kimi-k2-6.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/seed-2.0-pro.json": {
+      "status": 200,
+      "sha256": "dc0bdf0f1c52f3f96fdc9165f4e359a4c35adff71138efcc80ecaec3571e2847",
+      "bytes": 1245,
+      "error": null,
+      "previous_sha256": "dc0bdf0f1c52f3f96fdc9165f4e359a4c35adff71138efcc80ecaec3571e2847",
+      "final_url": "https://memgui-bench.github.io/data/agents/seed-2.0-pro.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/gemini-3.1-pro-preview.json": {
+      "status": 200,
+      "sha256": "d5a905dd146e928baa79e1af1ccb493a32083ade6a01a91ce96fb99805273edf",
+      "bytes": 1272,
+      "error": null,
+      "previous_sha256": "d5a905dd146e928baa79e1af1ccb493a32083ade6a01a91ce96fb99805273edf",
+      "final_url": "https://memgui-bench.github.io/data/agents/gemini-3.1-pro-preview.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/gemini-3.6-flash.json": {
+      "status": 200,
+      "sha256": "c1613775b535817c49ac892d2269b064f529900387813ef20680446864b9b29d",
+      "bytes": 1414,
+      "error": null,
+      "previous_sha256": "c1613775b535817c49ac892d2269b064f529900387813ef20680446864b9b29d",
+      "final_url": "https://memgui-bench.github.io/data/agents/gemini-3.6-flash.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/gpt-5.5.json": {
+      "status": 200,
+      "sha256": "76a2d8f341af78fc14ca72a322146a0c86c63cb19b1527c94fc10df4f2a75705",
+      "bytes": 1271,
+      "error": null,
+      "previous_sha256": "76a2d8f341af78fc14ca72a322146a0c86c63cb19b1527c94fc10df4f2a75705",
+      "final_url": "https://memgui-bench.github.io/data/agents/gpt-5.5.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/qwen3.8-max.json": {
+      "status": 200,
+      "sha256": "5c5f0faf4312e5a99100d86ee3b1f349ef4c4d0aa9b98a4008fa0cf9545fe218",
+      "bytes": 1229,
+      "error": null,
+      "previous_sha256": "5c5f0faf4312e5a99100d86ee3b1f349ef4c4d0aa9b98a4008fa0cf9545fe218",
+      "final_url": "https://memgui-bench.github.io/data/agents/qwen3.8-max.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/gpt-5.6-luna.json": {
+      "status": 200,
+      "sha256": "fdf3f7ecf1cf228c242a8b868c5ce7f96ab479ba82b20c05627e2b311bd6b87d",
+      "bytes": 1257,
+      "error": null,
+      "previous_sha256": "fdf3f7ecf1cf228c242a8b868c5ce7f96ab479ba82b20c05627e2b311bd6b87d",
+      "final_url": "https://memgui-bench.github.io/data/agents/gpt-5.6-luna.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/qwen-ui-agent.json": {
+      "status": 200,
+      "sha256": "78640c7396e20ac59736d42a0659907101577f8fc7a46e61303532c4cd30ddd0",
+      "bytes": 1051,
+      "error": null,
+      "previous_sha256": "78640c7396e20ac59736d42a0659907101577f8fc7a46e61303532c4cd30ddd0",
+      "final_url": "https://memgui-bench.github.io/data/agents/qwen-ui-agent.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/ui-venus-2-9b.json": {
+      "status": 200,
+      "sha256": "c496edecd58f62e45168e762ba3f5b6ce7bc3b7aa08bc020a17022c26b0437ee",
+      "bytes": 1318,
+      "error": null,
+      "previous_sha256": "c496edecd58f62e45168e762ba3f5b6ce7bc3b7aa08bc020a17022c26b0437ee",
+      "final_url": "https://memgui-bench.github.io/data/agents/ui-venus-2-9b.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/data/agents/ui-venus-2-27b.json": {
+      "status": 200,
+      "sha256": "37f08a7f9426084d05f76b74b06284c64198c8b3e01eff417f61c76310e1a201",
+      "bytes": 1318,
+      "error": null,
+      "previous_sha256": "37f08a7f9426084d05f76b74b06284c64198c8b3e01eff417f61c76310e1a201",
+      "final_url": "https://memgui-bench.github.io/data/agents/ui-venus-2-27b.json",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/": {
+      "status": 200,
+      "sha256": "3f63d9b5068d214da66e8c97f79ac6e35e9c24bc894619aabf7e816725374c39",
+      "bytes": 10186,
+      "error": null,
+      "previous_sha256": "3f63d9b5068d214da66e8c97f79ac6e35e9c24bc894619aabf7e816725374c39",
+      "final_url": "https://memgui-bench.github.io/",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/js/config.js": {
+      "status": 200,
+      "sha256": "8ee629e20aae6805dbee3e1acbcf4dc78def2ea103f0c17779c26d1abd1633c0",
+      "bytes": 4562,
+      "error": null,
+      "previous_sha256": "8ee629e20aae6805dbee3e1acbcf4dc78def2ea103f0c17779c26d1abd1633c0",
+      "final_url": "https://memgui-bench.github.io/js/config.js",
+      "comparison": "exact"
+    },
+    "https://memgui-bench.github.io/js/leaderboard.js": {
+      "status": 200,
+      "sha256": "f7c126d6d48e0bab200cbeaa35e596d74bcdfd1ecd313ddfeb932528de26f7a4",
+      "bytes": 40977,
+      "error": null,
+      "previous_sha256": "f7c126d6d48e0bab200cbeaa35e596d74bcdfd1ecd313ddfeb932528de26f7a4",
+      "final_url": "https://memgui-bench.github.io/js/leaderboard.js",
+      "comparison": "exact"
+    },
+    "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10": {
+      "status": 200,
+      "sha256": "e1b60240db1617c0ca4b20434888c337bb6233c2181f5268a05f84f1a9b69a6f",
+      "bytes": 18832,
+      "error": null,
+      "final_url": "https://osworld-v2.xlang.ai/static/js/leaderboard.js?v=leaderboard-musespark-v10",
+      "comparison": "exact (same JS bytes as the verified alternate query)",
+      "previous_sha256": "e1b60240db1617c0ca4b20434888c337bb6233c2181f5268a05f84f1a9b69a6f"
+    },
+    "https://arxiv.org/abs/2612.29645": {
+      "status": 200,
+      "sha256": "57c7c4165f837f10f0ca5deb81bcd5d4110f344485a6e6271abedbe14912012a",
+      "bytes": 43465,
+      "error": null,
+      "final_url": "https://arxiv.org/abs/2612.29645",
+      "comparison": "supplemental reference retrieved; not used for row changes"
+    },
+    "https://github.com/NVIDIA/NOCA": {
+      "status": 200,
+      "sha256": "38ea936242c186bfa84733dfc843a0493a10f27fb7a30650c1a454d21539843c",
+      "bytes": 440413,
+      "error": null,
+      "final_url": "https://github.com/NVIDIA/NOCA",
+      "comparison": "supplemental reference retrieved; not used for row changes"
+    }
+  },
+  "checked": "2027-01-02",
+  "checked_at_utc": "2027-01-02T00:38:01.953947+00:00",
+  "base": "271f6b21d50b641c4572ed3d584ffda233b518ae",
+  "summary": {
+    "aggregate_exact": 21,
+    "comparison_unverified": 2,
+    "sources_http200": 52,
+    "raw_exact": 48,
+    "equivalent": 2,
+    "supplemental_references": 2
+  },
+  "new_candidates": {}
+}

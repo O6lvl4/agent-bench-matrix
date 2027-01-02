@@ -1,0 +1,13 @@
+{
+  "id": "source-refresh-2027-01-02",
+  "name": "公開ベンチマークの取得・比較条件の未確認（2027-01-02）",
+  "tried": [
+    "https://github.com/O6lvl4/agent-bench-matrix/blob/main/sources/audits/2027-01-02/source-check.json",
+    "https://huggingface.co/spaces/AssistantBench/leaderboard",
+    "https://www.swe-marathon.org/",
+    "https://www.mercor.com/apex/partner-benchmarks/tau-3-banking-leaderboard/",
+    "https://artificialanalysis.ai/evaluations/aa-briefcase?results=elo"
+  ],
+  "reason_ja": "既存177表のうち124表は同条件一致、3表は照合済み更新、47表は比較条件・取得差等で保留、3表は取得不可。HALの一部は503、AgentCompanyは取得制限、AssistantBenchはRUNTIME_ERRORで保存184行を保持。GAIA上位100件の入れ替わりを境界同点として確認、SWE-Live LiteとSWE-Marathon v1.1を各1行追加、v1.2は独立16構成追加。Grok 5等の追加集計3構成は試行別記録未確認。Mercor Banking全60構成のうち4構成は291試行以外、Sierraと検索条件が異なり重複評価の扱い未確定。AA-Briefcaseの分母未確認。Grok 5限定提供は公式資料確認、APEXの既存Pass@1と重複計上せず。詳細は監査記録。",
+  "retrieved": "2027-01-02"
+}

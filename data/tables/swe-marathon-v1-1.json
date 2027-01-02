@@ -14,14 +14,14 @@
   "source": "https://www.swe-marathon.org/",
   "fetched": [
     "https://www.swe-marathon.org/",
-    "https://www.swe-marathon.org/assets/index-DKfRJv_D.js"
+    "https://www.swe-marathon.org/assets/index-DjPS0HkG.js"
   ],
-  "retrieved": "2026-11-12",
+  "retrieved": "2027-01-02",
   "newest_row_date": null,
-  "snapshot": "sources/swe-marathon-v1-1/task_results_trimmed-2026-11-12.json",
+  "snapshot": "sources/swe-marathon-v1-1/task_results_trimmed-2027-01-02.json",
   "paper": null,
   "repo": "https://github.com/abundant-ai/swe-marathon",
-  "notes_ja": "表はサイトの JS に埋め込まれたタスク別試行データから、サイト自身の集計式(reward>=1 の試行割合、表示対象の推論量のみ)で再計算した。行ごとの日付は無く、試行開始時刻の最新は 2026-11-07。サイトの明示的なモデル除外と推論量フィルタを適用し、現在表示される構成だけを含める。過去の行が表示対象から外れたことは性能低下を意味しない。",
+  "notes_ja": "表はサイトの JS に埋め込まれたタスク別試行データから、サイト自身の集計式(reward>=1 の試行割合、表示対象の推論量のみ)で再計算した。行ごとの日付は無く、試行開始時刻の最新は 2026-11-10。サイトの明示的なモデル除外と推論量フィルタを適用し、現在表示される構成だけを含める。過去の行が表示対象から外れたことは性能低下を意味しない。 2027-01-02: 旧19構成の全3,040試行（保存した全フィールド）を照合し、新たに表示されたGemini 4 Hydrogen (xhigh) / Antigravity CLIの20タスク×8試行（79合格/160試行）を追加。",
   "rows": [
     {
       "rank": 1,
@@ -147,6 +147,30 @@
     },
     {
       "rank": 6,
+      "system": "Gemini 4 Hydrogen (xhigh) / Antigravity CLI",
+      "agent": "Antigravity CLI",
+      "model_raw": [
+        "Gemini 4 Hydrogen"
+      ],
+      "model_ids": [
+        "gemini-4-hydrogen"
+      ],
+      "model_config": "reasoning_effort=xhigh",
+      "score": 49.375,
+      "score_extra": {
+        "partial_avg_pct": 84.475,
+        "trials": 160,
+        "cost_trials": 0,
+        "tokens_avg_m": 60.118353325
+      },
+      "date": null,
+      "verified": null,
+      "open_source": null,
+      "org": null,
+      "row_url": null
+    },
+    {
+      "rank": 7,
       "system": "Kimi K3 (max) / Claude Code",
       "agent": "Claude Code",
       "model_raw": [
@@ -171,7 +195,7 @@
       "row_url": null
     },
     {
-      "rank": 7,
+      "rank": 8,
       "system": "Muse Spark 1.3 (max) / Muse Code",
       "agent": "Muse Code",
       "model_raw": [
@@ -196,7 +220,7 @@
       "row_url": null
     },
     {
-      "rank": 8,
+      "rank": 9,
       "system": "Claude Opus 5.5 (max) / Claude Code",
       "agent": "Claude Code",
       "model_raw": [
@@ -221,7 +245,7 @@
       "row_url": null
     },
     {
-      "rank": 9,
+      "rank": 10,
       "system": "Claude Fable 5.1 (max) / Claude Code",
       "agent": "Claude Code",
       "model_raw": [
@@ -246,7 +270,7 @@
       "row_url": null
     },
     {
-      "rank": 10,
+      "rank": 11,
       "system": "Grok 4.7 (high) / Grok Build",
       "agent": "Grok Build",
       "model_raw": [
@@ -270,7 +294,7 @@
       "row_url": null
     },
     {
-      "rank": 11,
+      "rank": 12,
       "system": "Gemini 4 Argon (high) / Gemini CLI",
       "agent": "Gemini CLI",
       "model_raw": [
@@ -295,7 +319,7 @@
       "row_url": null
     },
     {
-      "rank": 12,
+      "rank": 13,
       "system": "GPT-6-astra (max) / Codex",
       "agent": "Codex",
       "model_raw": [
@@ -320,7 +344,7 @@
       "row_url": null
     },
     {
-      "rank": 13,
+      "rank": 14,
       "system": "GLM 5.3 (max) / Claude Code",
       "agent": "Claude Code",
       "model_raw": [
@@ -345,7 +369,7 @@
       "row_url": null
     },
     {
-      "rank": 14,
+      "rank": 15,
       "system": "GPT-6.1 Sol (max) / Codex",
       "agent": "Codex",
       "model_raw": [
@@ -370,7 +394,7 @@
       "row_url": null
     },
     {
-      "rank": 15,
+      "rank": 16,
       "system": "Inkling 2 Small (xhigh) / Claude Code",
       "agent": "Claude Code",
       "model_raw": [
@@ -395,7 +419,7 @@
       "row_url": null
     },
     {
-      "rank": 16,
+      "rank": 17,
       "system": "GLM 5.3 Flash (max) / Claude Code",
       "agent": "Claude Code",
       "model_raw": [
@@ -420,7 +444,7 @@
       "row_url": null
     },
     {
-      "rank": 17,
+      "rank": 18,
       "system": "GPT-6 Luna (max) / Codex",
       "agent": "Codex",
       "model_raw": [
@@ -445,7 +469,7 @@
       "row_url": null
     },
     {
-      "rank": 18,
+      "rank": 19,
       "system": "Gemini 3.7 Flash (max) / OpenCode",
       "agent": "OpenCode",
       "model_raw": [
@@ -470,7 +494,7 @@
       "row_url": null
     },
     {
-      "rank": 19,
+      "rank": 20,
       "system": "DeepSeek V4 Pro (max) / Mini-SWE-Agent",
       "agent": "Mini-SWE-Agent",
       "model_raw": [
